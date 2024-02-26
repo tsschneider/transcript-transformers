@@ -1,5 +1,8 @@
 .App {
-  text-align: center;
+  display: flex; 
+  justify-content: center; 
+  align-items: center; 
+  min-height: 100vh; 
 }
 
 .App-logo {
@@ -27,6 +30,20 @@
 .App-link {
   color: #61dafb;
 }
+
+.MainComponent {
+  width: 200px; 
+  height: 200px; 
+  background-color: #C8CDFF; 
+  border-radius: 10px; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
 
 @keyframes App-logo-spin {
   from {
