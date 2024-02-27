@@ -1,45 +1,46 @@
 const fs = require('fs');
+const captions = require('node-captions');
 
-// Function to convert SCC to HTML
-// Note: This function assumes you have a way to parse SCC files in JavaScript
-function sccToHtml(inputFile, outputFile) {
+function sccToSrt(sccFilePath, srtFilePath, callback) {
+    captions.scc.read(sccFilePath, {}, function (err, data) {
+        if (err) {
+            return callback(err);
+        }
+        const srtData = captions.srt.generate(captions.scc.toJSON(data));
+        fs.writeFile(srtFilePath, srtData, (err) => {
+            if (err) {
+                return callback(err);
+            }
+            console.log('SRT file has been saved.');
+            callback(null, srtFilePath);
+        });
+    });
+}
+
+function srtToHtml(inputFile, outputFile) {
     fs.readFile(inputFile, 'utf8', (err, data) => {
         if (err) {
             console.error("Error reading file:", err);
             return;
         }
 
-        // Parse the SCC data
-        // This is where you need to implement or use a library for SCC parsing
-        const captions = parseSccData(data);
+        const captions = parseSrtData(data);
+        let htmlContent = '<html>\n<head><meta charset="UTF-8"></head>\n<body>\n';
 
-        // Start writing the HTML content
-        let htmlContent = '<html>\n<body>\n';
-
-        // Loop through captions and append them to the HTML content
-        captions.forEach(caption => {
-            htmlContent += `<p>${caption.text}</p>\n`;
+        captions.forEach(({ timecode, text }) => {
+            htmlContent += `<p>${timecode}<br>${text}</p>\n`;
         });
 
         htmlContent += '</body>\n</html>';
 
-        // Write the HTML content to a file
         fs.writeFile(outputFile, htmlContent, 'utf8', (err) => {
             if (err) {
                 console.error("Error writing file:", err);
                 return;
             }
-            console.log('File has been saved.');
+            console.log('HTML File has been saved.');
         });
     });
-}
-
-// Placeholder for SCC parsing function
-// You'll need to implement this based on your specific requirements or find a suitable library
-function parseSccData(sccData) {
-    // Implement SCC parsing logic here
-    // For now, this is a placeholder that returns an empty array
-    return [];
 }
 
 function parseSrtData(srtData) {
@@ -59,35 +60,19 @@ function parseSrtData(srtData) {
     }).filter(Boolean); // Remove any null entries
 }
 
-function srtToHtml(inputFile, outputFile) {
-    fs.readFile(inputFile, 'utf8', (err, data) => {
-        if (err) {
-            console.error("Error reading file:", err);
-            return;
-        }
+// test usage
+const inputFile_srt = "2BAW0101HDST.srt";
+const outputFile_srt = "sample1_srt.html";
+srtToHtml(inputFile_srt, outputFile_srt);
 
-        const captions = parseSrtData(data);
-        let htmlContent = '<html>\n<body>\n';
-
-        captions.forEach(({ timecode, text }) => {
-            htmlContent += `<p>${timecode}<br>${text}</p>\n`;
-        });
-
-        htmlContent += '</body>\n</html>';
-
-        fs.writeFile(outputFile, htmlContent, 'utf8', (err) => {
-            if (err) {
-                console.error("Error writing file:", err);
-                return;
-            }
-            console.log('File has been saved.');
-        });
-    });
-}
-
-// Example usage
-const inputFile = "2BAW0101HDST.srt";
-const outputFile = "sample1_srt.html";
-
-//sccToHtml(inputFile, outputFile);
-srtToHtml(inputFile, outputFile);
+// test usage
+const inputFile_scc = "2BAW0101HDST.scc";
+const intermedFile_srt = "2BAW0101HDST_copy.srt";
+const outputFile_scc = "sample1_scc.html";
+sccToSrt(inputFile_scc, intermedFile_srt, (err, srtFilePath) => {
+    if (err) {
+        console.error("Error converting SCC to SRT:", err);
+        return;
+    }
+    srtToHtml(srtFilePath, outputFile_scc);
+});

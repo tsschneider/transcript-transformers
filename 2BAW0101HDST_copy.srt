@@ -1,0 +1,6088 @@
+1
+00:00:01,034 --> 00:00:02,168
+- Announcer:
+The following program
+
+2
+00:00:02,268 --> 00:00:04,838
+is a PBS Wisconsin
+original production.
+
+3
+00:00:06,239 --> 00:00:08,508
+[gentle, dramatic music]
+
+4
+00:00:11,044 --> 00:00:12,746
+- Reverend Greg Lewis:
+We have to talk about
+
+5
+00:00:12,846 --> 00:00:14,014
+that elephant in the room.
+
+6
+00:00:17,183 --> 00:00:18,685
+- Reggie Jackson:
+Racism has been a part
+
+7
+00:00:18,785 --> 00:00:21,187
+of Wisconsin history
+since the beginning as a state.
+
+8
+00:00:23,189 --> 00:00:24,491
+- Alex Lindenmeyer:
+Gosh, as white folks,
+
+9
+00:00:24,591 --> 00:00:25,792
+we have so much to learn.
+
+10
+00:00:28,628 --> 00:00:30,730
+[somber music]
+
+11
+00:00:30,830 --> 00:00:32,732
+- Dr. Christy Clark-Pujara:
+History can help us understand
+
+12
+00:00:32,832 --> 00:00:34,234
+why we are where we are.
+
+13
+00:00:35,402 --> 00:00:37,037
+[gentle music]
+
+14
+00:00:37,137 --> 00:00:40,206
+- Announcer: Funding for
+<i>Wisconsin in Black & White</i>
+
+15
+00:00:40,306 --> 00:00:41,508
+is provided by
+
+16
+00:00:41,608 --> 00:00:46,679
+Ira and Ineva Reilly Baldwin
+Wisconsin Idea Endowment,
+
+17
+00:00:46,780 --> 00:00:48,415
+DeAtley Family Foundation,
+
+18
+00:00:48,515 --> 00:00:51,484
+Joe and Mary Ellyn
+Sensenbrenner,
+
+19
+00:00:51,584 --> 00:00:53,920
+Lau and Bea Christensen,
+
+20
+00:00:54,020 --> 00:00:55,889
+The Evjue Foundation,
+
+21
+00:00:55,989 --> 00:00:58,324
+the charitable arm
+of <i>The Capital Times,</i>
+
+22
+00:00:58,425 --> 00:01:00,393
+Madison College,
+
+23
+00:01:00,493 --> 00:01:03,229
+National Guardian
+Life Insurance Company,
+
+24
+00:01:03,329 --> 00:01:05,598
+UnityPoint Health -
+Meriter,
+
+25
+00:01:05,698 --> 00:01:08,368
+donors to
+the Focus Fund for Journalism,
+
+26
+00:01:08,468 --> 00:01:11,104
+and Friends
+of PBS Wisconsin.
+
+27
+00:01:12,138 --> 00:01:14,407
+- Hello, I'm PBS Wisconsin
+special projects journalist
+
+28
+00:01:14,507 --> 00:01:15,742
+Murv Seymour.
+
+29
+00:01:15,842 --> 00:01:17,944
+In a series of special reports,
+we take an in-depth look
+
+30
+00:01:18,044 --> 00:01:20,280
+at systemic racism
+here in Wisconsin.
+
+31
+00:01:20,380 --> 00:01:23,016
+Its history across the state
+is painfully complex
+
+32
+00:01:23,116 --> 00:01:25,685
+and opens lots
+of old and new wounds.
+
+33
+00:01:25,785 --> 00:01:28,288
+In this first episode of
+<i>Wisconsin in Black & White,</i>
+
+34
+00:01:28,388 --> 00:01:31,658
+we take a look at history
+and the criminal justice system.
+
+35
+00:01:33,593 --> 00:01:35,929
+- Professor Ion Meyn: There are
+more Black Americans in prison
+
+36
+00:01:36,029 --> 00:01:37,297
+than white Americans right now.
+
+37
+00:01:37,397 --> 00:01:39,265
+That is, and should be,
+completely shocking.
+
+38
+00:01:39,365 --> 00:01:40,533
+It is apartheid.
+
+39
+00:01:43,036 --> 00:01:44,337
+- Noble Wray: It takes a society
+
+40
+00:01:44,437 --> 00:01:46,206
+to look at this
+in a different way.
+
+41
+00:01:47,207 --> 00:01:48,641
+- Secretary Kevin Carr:
+That's a statistic
+
+42
+00:01:48,741 --> 00:01:51,244
+that I don't think any of us
+should be proud of.
+
+43
+00:01:51,344 --> 00:01:52,645
+- Justice Jill Karofsky:
+Oh, my God,
+
+44
+00:01:52,745 --> 00:01:53,913
+this is such a big problem.
+
+45
+00:01:54,013 --> 00:01:58,351
+- Murv: We ask the question,
+"How did we get here?"
+
+46
+00:01:58,451 --> 00:02:00,487
+[door clatters]
+
+47
+00:02:02,322 --> 00:02:05,325
+[twinkling music]
+[typewriter clicking]
+
+48
+00:02:11,164 --> 00:02:14,267
+- Jackson: Systemic racism means
+that within that society,
+
+49
+00:02:14,367 --> 00:02:16,769
+you have factors
+about people's lives
+
+50
+00:02:16,870 --> 00:02:19,472
+that you can predict
+the outcomes of their lives
+
+51
+00:02:19,572 --> 00:02:20,907
+on the day that they're born,
+
+52
+00:02:21,007 --> 00:02:23,576
+based on the racial groups
+that they belong to.
+
+53
+00:02:23,676 --> 00:02:26,546
+- Murv: Reggie Jackson
+educates people about diversity.
+
+54
+00:02:26,646 --> 00:02:29,082
+- Racism has been a part
+of Wisconsin history
+
+55
+00:02:29,182 --> 00:02:31,084
+since it began as a state.
+
+56
+00:02:31,184 --> 00:02:32,585
+I often times joke with people
+
+57
+00:02:32,685 --> 00:02:36,155
+that I call Wisconsin
+"Wississippi"
+
+58
+00:02:36,256 --> 00:02:38,892
+because we generally think
+of racism in the South.
+
+59
+00:02:40,026 --> 00:02:43,129
+- Dr. Christy Clark-Pujara:
+Lincoln opposed
+slavery's expansion,
+
+60
+00:02:44,430 --> 00:02:46,366
+not its existence.
+
+61
+00:02:47,667 --> 00:02:49,669
+- Seymour: Dr. Christy
+Clark-Pujara is an author,
+
+62
+00:02:49,769 --> 00:02:51,471
+and she teaches
+African American history
+
+63
+00:02:51,571 --> 00:02:53,640
+at the University
+of Wisconsin- Madison.
+
+64
+00:02:54,674 --> 00:02:57,443
+- Systemic racism, much of it,
+
+65
+00:02:57,544 --> 00:03:01,281
+is an extension of the creation
+of race-based slavery.
+
+66
+00:03:01,381 --> 00:03:04,751
+And race-based slavery
+was created through law,
+
+67
+00:03:04,851 --> 00:03:07,520
+and that was done
+in the colonial period.
+
+68
+00:03:07,620 --> 00:03:09,489
+- Jesus give you
+some tough love.
+
+69
+00:03:10,490 --> 00:03:15,328
+Racism is huge
+here in Wisconsin,
+
+70
+00:03:15,428 --> 00:03:17,463
+and it's worse
+than it's ever been.
+
+71
+00:03:18,464 --> 00:03:19,999
+Milwaukee is kind of special.
+
+72
+00:03:20,099 --> 00:03:22,902
+This is the Selma of the North.
+
+73
+00:03:23,002 --> 00:03:24,203
+When I go to other places,
+
+74
+00:03:24,304 --> 00:03:25,805
+people don't even know
+that Milwaukee
+
+75
+00:03:25,905 --> 00:03:27,507
+have Black folks living here.
+
+76
+00:03:27,607 --> 00:03:29,275
+Say, "There's Black folks
+in Milwaukee?"
+
+77
+00:03:29,375 --> 00:03:30,710
+Yeah!
+
+78
+00:03:30,810 --> 00:03:34,380
+And they've been oppressed
+like crazy. [laughs]
+
+79
+00:03:34,480 --> 00:03:37,283
+- Not surprisingly, the highest
+demographic representation
+
+80
+00:03:37,383 --> 00:03:38,551
+of African Americans...
+
+81
+00:03:38,651 --> 00:03:40,019
+- Murv: University of Wisconsin
+law professor
+
+82
+00:03:40,119 --> 00:03:41,988
+Ion Meyn teaches
+race and the law,
+
+83
+00:03:42,088 --> 00:03:45,091
+civil rights,
+and wrongful convictions.
+
+84
+00:03:45,191 --> 00:03:47,694
+- White society
+is addicted to racism.
+
+85
+00:03:47,794 --> 00:03:50,096
+- Seymour: He has a lot to say
+about the racial climate
+
+86
+00:03:50,196 --> 00:03:51,731
+in Wisconsin.
+
+87
+00:03:51,831 --> 00:03:53,399
+- I don't know
+what makes Milwaukee
+
+88
+00:03:53,499 --> 00:03:56,836
+the most segregated city
+in the United States.
+
+89
+00:03:56,936 --> 00:03:58,338
+It is.
+
+90
+00:03:58,438 --> 00:04:01,641
+And I don't know what makes
+the practices in Milwaukee
+
+91
+00:04:01,741 --> 00:04:06,279
+generate an overrepresentation
+of Black people in prison
+
+92
+00:04:06,379 --> 00:04:08,247
+so that it's the highest
+in the nation.
+
+93
+00:04:09,248 --> 00:04:13,052
+If you're a Black person,
+Black resident in Wisconsin,
+
+94
+00:04:14,053 --> 00:04:15,455
+you have a 12 times
+higher chance
+
+95
+00:04:15,555 --> 00:04:19,726
+of being incarcerated
+than a white Wisconsinite.
+
+96
+00:04:19,826 --> 00:04:21,928
+- Seymour: History tells us
+the over-policing of Blacks
+
+97
+00:04:22,028 --> 00:04:23,763
+in Wisconsin
+and across the country
+
+98
+00:04:23,863 --> 00:04:26,399
+dates back
+to the end of slavery.
+
+99
+00:04:26,499 --> 00:04:28,568
+- When the 13th Amendment
+to the Constitution
+
+100
+00:04:28,668 --> 00:04:31,571
+was ratified
+in December of 1865,
+
+101
+00:04:31,671 --> 00:04:34,007
+most people never read
+what it says.
+
+102
+00:04:34,107 --> 00:04:37,277
+- It abolishes slavery,
+and then there's a semi-colon,
+
+103
+00:04:37,377 --> 00:04:38,778
+"Except for punishment
+
+104
+00:04:38,878 --> 00:04:41,180
+for those who have been
+found guilty of a felony."
+
+105
+00:04:41,280 --> 00:04:45,852
+- It creates the ability
+for you to be back in slavery
+
+106
+00:04:45,952 --> 00:04:47,120
+in a different form.
+
+107
+00:04:47,220 --> 00:04:48,388
+Something like loitering,
+
+108
+00:04:48,488 --> 00:04:51,057
+which had never been illegal
+before, becomes illegal.
+
+109
+00:04:51,157 --> 00:04:52,525
+- Whistling in public.
+
+110
+00:04:53,793 --> 00:04:56,663
+Like, I mean,
+like that level of nonsense.
+
+111
+00:04:56,763 --> 00:04:59,465
+Walking along a railroad track,
+
+112
+00:04:59,565 --> 00:05:04,537
+not being able to produce
+employment papers on demand.
+
+113
+00:05:04,637 --> 00:05:07,073
+You steal a pig,
+you go to prison for life.
+
+114
+00:05:08,074 --> 00:05:09,409
+- Instead of sending you
+to prison,
+
+115
+00:05:09,509 --> 00:05:11,778
+someone who owns a plantation
+or a mine
+
+116
+00:05:11,878 --> 00:05:14,080
+or some business
+who wants some free labor,
+
+117
+00:05:14,180 --> 00:05:16,449
+they'll be able to come in
+and grab you
+
+118
+00:05:16,549 --> 00:05:18,284
+and put you into that system
+
+119
+00:05:18,384 --> 00:05:19,886
+so that you're
+not gonna go to prison.
+
+120
+00:05:19,986 --> 00:05:22,055
+Now you're gonna go back
+and work for free.
+
+121
+00:05:22,155 --> 00:05:23,556
+- Society says, "Oh, my gosh,
+
+122
+00:05:23,656 --> 00:05:27,326
+Black people have a propensity
+to commit crimes,"
+
+123
+00:05:27,427 --> 00:05:29,195
+versus what was going on,
+
+124
+00:05:29,295 --> 00:05:32,131
+which was they were
+arresting Black people
+
+125
+00:05:32,231 --> 00:05:35,835
+for committing no crime, and
+then sending them to slavery.
+
+126
+00:05:37,337 --> 00:05:38,638
+- Seymour: The small town
+of Appleton
+
+127
+00:05:38,738 --> 00:05:41,140
+was once the center of one
+of the most racist tactics used
+
+128
+00:05:41,240 --> 00:05:44,544
+across the country to keep
+Blacks out of white communities.
+
+129
+00:05:46,079 --> 00:05:49,048
+- Meyn: Appleton doesn't really
+have any Black people,
+
+130
+00:05:49,148 --> 00:05:50,483
+and if you asked people
+in Appleton,
+
+131
+00:05:50,583 --> 00:05:53,052
+it's just because Black people
+didn't wanna move there.
+
+132
+00:05:53,152 --> 00:05:57,123
+Black people lived in Appleton
+before the 1880s,
+
+133
+00:05:57,223 --> 00:06:00,126
+and they attempted to join
+a growing community
+
+134
+00:06:00,226 --> 00:06:02,095
+during the '40s and '50s,
+
+135
+00:06:02,195 --> 00:06:05,264
+but it was a sundown town
+through 1970
+
+136
+00:06:05,364 --> 00:06:06,833
+and enforced by the police.
+
+137
+00:06:07,934 --> 00:06:09,102
+- Seymour: Sundown towns
+were places
+
+138
+00:06:09,202 --> 00:06:10,336
+that didn't allow Blacks
+
+139
+00:06:10,436 --> 00:06:12,305
+and other people of color
+after dark.
+
+140
+00:06:13,306 --> 00:06:15,108
+- Jackson: They were
+all over Wisconsin.
+
+141
+00:06:15,208 --> 00:06:18,244
+- Seymour: Nearly 250 in all,
+according to a database
+
+142
+00:06:18,344 --> 00:06:21,581
+created by Washington, D.C.
+sociologist James Loewen.
+
+143
+00:06:22,915 --> 00:06:25,318
+- Dr. Christy Clark-Pujara:
+So, Black people
+can be there as workers,
+
+144
+00:06:25,418 --> 00:06:27,687
+they can come to fish
+during the day,
+
+145
+00:06:27,787 --> 00:06:29,489
+but you'd better
+be out by night.
+
+146
+00:06:30,490 --> 00:06:33,126
+- Jackson: Some places
+had a horn that would ring
+
+147
+00:06:33,226 --> 00:06:35,728
+in the evening when it was time
+for Black people to get out.
+
+148
+00:06:35,828 --> 00:06:38,598
+Some places literally had signs
+on the side of the roadway
+
+149
+00:06:38,698 --> 00:06:40,600
+that said, you know,
+"After the sun sets,
+
+150
+00:06:40,700 --> 00:06:42,268
+Black people,
+you're not welcome here."
+
+151
+00:06:43,269 --> 00:06:44,337
+- Seymour: About that time,
+
+152
+00:06:44,437 --> 00:06:45,972
+the prison population
+in Wisconsin
+
+153
+00:06:46,072 --> 00:06:49,108
+and everywhere else
+begins to explode.
+
+154
+00:06:49,208 --> 00:06:51,144
+[dramatic trumpet music]
+
+155
+00:06:52,712 --> 00:06:54,046
+- Reporter: Six days of rioting
+
+156
+00:06:54,147 --> 00:06:56,249
+in a Negro section
+of Los Angeles left...
+
+157
+00:06:56,349 --> 00:06:57,450
+- Meyn: After the Watts riot,
+
+158
+00:06:57,550 --> 00:06:59,152
+white people blamed Black people
+for the problem.
+
+159
+00:06:59,252 --> 00:07:03,422
+The response was a call
+for federal funding
+
+160
+00:07:03,523 --> 00:07:07,426
+to provide a more
+robust policing of these areas.
+
+161
+00:07:07,527 --> 00:07:09,762
+We started to see
+this war on crime.
+
+162
+00:07:10,763 --> 00:07:14,534
+- Sec. Kevin Carr:
+I'm aware that the current
+criminal justice system
+
+163
+00:07:14,634 --> 00:07:18,538
+has a disproportionately large
+number of persons of color
+
+164
+00:07:18,638 --> 00:07:20,106
+involved in it.
+
+165
+00:07:20,206 --> 00:07:22,842
+It makes me somewhat
+sensitive to,
+
+166
+00:07:22,942 --> 00:07:26,279
+hopefully, being able
+to address the needs
+
+167
+00:07:26,379 --> 00:07:31,250
+of that population in a way
+that is fair to everyone.
+
+168
+00:07:31,350 --> 00:07:33,152
+- Seymour: Former Madison
+police chief Noble Wray
+
+169
+00:07:33,252 --> 00:07:35,421
+sits on the governor's
+pardon board.
+
+170
+00:07:35,521 --> 00:07:38,257
+- The politics back then
+was tough on crime,
+
+171
+00:07:38,357 --> 00:07:41,594
+tough on drugs, say no to drugs.
+
+172
+00:07:41,694 --> 00:07:46,032
+It was, you know,
+a zero-tolerance approach.
+
+173
+00:07:46,132 --> 00:07:48,701
+- You're not going to hire
+all of these police officers
+
+174
+00:07:48,801 --> 00:07:50,870
+for them to sit around
+and do nothing.
+
+175
+00:07:50,970 --> 00:07:52,271
+- Meyn: It was
+billions of dollars.
+
+176
+00:07:52,371 --> 00:07:53,673
+- Officer 1:
+Open the ####ing door,
+
+177
+00:07:53,773 --> 00:07:55,074
+or I'm gonna break
+the ####ing window.
+
+178
+00:07:55,174 --> 00:07:56,475
+- Officer 2:
+Open the door, man.
+
+179
+00:07:56,576 --> 00:07:59,612
+- Meyn: It was changing the face
+of corrections and policing.
+
+180
+00:07:59,712 --> 00:08:01,247
+- Officer 1: So if
+you cooperate...
+
+181
+00:08:01,347 --> 00:08:04,383
+- All of that money focused
+on those communities of color.
+
+182
+00:08:04,483 --> 00:08:06,886
+- You end up with
+a disproportionate population
+
+183
+00:08:06,986 --> 00:08:09,021
+that are under
+the criminal justice system.
+
+184
+00:08:09,121 --> 00:08:13,292
+- If you live in the quote,
+unquote hood and poor areas,
+
+185
+00:08:13,392 --> 00:08:14,927
+you are policed in a way
+
+186
+00:08:15,027 --> 00:08:18,164
+that people in affluent areas
+are not, right?
+
+187
+00:08:18,264 --> 00:08:20,833
+And so you are just more likely
+to find yourself
+
+188
+00:08:20,933 --> 00:08:22,735
+in front of a judge.
+
+189
+00:08:23,803 --> 00:08:28,241
+- White individuals,
+their cases get dismissed
+
+190
+00:08:29,242 --> 00:08:32,278
+at a rate 50% higher
+than the Black individuals.
+
+191
+00:08:33,613 --> 00:08:35,448
+There's a higher rate
+of sentencing Black individuals
+
+192
+00:08:35,548 --> 00:08:39,518
+for the same crime,
+at every part of the system.
+
+193
+00:08:39,619 --> 00:08:40,920
+By the way,
+there's a higher rate
+
+194
+00:08:41,020 --> 00:08:42,321
+of Black individuals
+for the same thing
+
+195
+00:08:42,421 --> 00:08:45,525
+being sent to a higher level
+of security prison.
+
+196
+00:08:45,625 --> 00:08:48,394
+And then there's a higher rate
+of white people in prison
+
+197
+00:08:48,494 --> 00:08:50,096
+getting good time credits
+than Black people.
+
+198
+00:08:50,196 --> 00:08:52,598
+If you look at every part
+of the system,
+
+199
+00:08:52,698 --> 00:08:54,467
+it doesn't matter
+where you look.
+
+200
+00:08:54,567 --> 00:08:57,770
+You're going to find
+these drivers of disparity.
+
+201
+00:08:58,771 --> 00:09:00,339
+- Seymour: Today,
+former governor Tommy Thompson
+
+202
+00:09:00,439 --> 00:09:02,541
+and others admit
+building more prisons
+
+203
+00:09:02,642 --> 00:09:03,943
+was the wrong approach.
+
+204
+00:09:04,043 --> 00:09:06,545
+Now retired, Thompson
+is a passionate advocate
+
+205
+00:09:06,646 --> 00:09:07,947
+for more educational
+opportunities
+
+206
+00:09:08,047 --> 00:09:09,515
+for those incarcerated.
+
+207
+00:09:09,615 --> 00:09:11,651
+- The increased crime indicated
+
+208
+00:09:11,751 --> 00:09:14,320
+that we needed more prisons
+at the time,
+
+209
+00:09:14,420 --> 00:09:16,489
+and which I accommodated.
+
+210
+00:09:16,589 --> 00:09:18,457
+But every time I did this,
+
+211
+00:09:18,558 --> 00:09:22,061
+I always tried to balance
+on the other side.
+
+212
+00:09:22,161 --> 00:09:23,930
+I was big on welfare reform.
+
+213
+00:09:24,030 --> 00:09:26,399
+I was big
+on workforce development.
+
+214
+00:09:26,499 --> 00:09:28,868
+I was big
+on expanding education.
+
+215
+00:09:30,569 --> 00:09:32,972
+- Domineé Meek:
+In February of 1992,
+
+216
+00:09:33,072 --> 00:09:34,140
+I had been expelled...
+
+217
+00:09:34,240 --> 00:09:35,308
+- Seymour: At age 15,
+
+218
+00:09:35,408 --> 00:09:36,509
+Domineé Meek received
+a life sentence
+
+219
+00:09:36,609 --> 00:09:38,644
+for taking the life
+of Warren Smith, Junior,
+
+220
+00:09:38,744 --> 00:09:40,046
+an innocent bystander.
+
+221
+00:09:41,047 --> 00:09:43,115
+Domineé believes he and other
+Black and brown teens
+
+222
+00:09:43,215 --> 00:09:44,283
+receive harsher sentences
+
+223
+00:09:44,383 --> 00:09:46,152
+compared with whites
+the same age,
+
+224
+00:09:46,252 --> 00:09:47,620
+convicted of the same crime.
+
+225
+00:09:47,720 --> 00:09:49,021
+- Domineé Meek:
+When I was incarcerated,
+
+226
+00:09:49,121 --> 00:09:51,590
+I only met one person
+that was white
+
+227
+00:09:51,691 --> 00:09:54,493
+that was sentenced as a juvenile
+to life in prison.
+
+228
+00:09:55,494 --> 00:09:56,963
+They took Black boys
+
+229
+00:09:59,966 --> 00:10:02,301
+and said that
+"Y'all are Black men."
+
+230
+00:10:08,441 --> 00:10:10,443
+And they punished us like men.
+
+231
+00:10:12,612 --> 00:10:15,081
+They don't do that
+to white boys.
+
+232
+00:10:16,449 --> 00:10:17,617
+Not in the numbers.
+
+233
+00:10:22,855 --> 00:10:24,023
+They gave them help.
+
+234
+00:10:26,592 --> 00:10:29,028
+- In Wisconsin,
+the number of, kind of,
+
+235
+00:10:29,128 --> 00:10:31,697
+criminal referrals
+is three times higher
+
+236
+00:10:31,797 --> 00:10:33,599
+for Black kids than white kids.
+
+237
+00:10:34,600 --> 00:10:36,736
+- You got two or three
+generations of Black parents
+
+238
+00:10:36,836 --> 00:10:38,237
+who have been incarcerated.
+
+239
+00:10:38,337 --> 00:10:40,439
+The majority of the people
+locked up are Black and brown.
+
+240
+00:10:40,539 --> 00:10:43,109
+So when you got
+the majority of us locked up,
+
+241
+00:10:43,209 --> 00:10:45,578
+you can't be a parent
+from prison.
+
+242
+00:10:45,678 --> 00:10:47,046
+So when that child
+looks for that,
+
+243
+00:10:47,146 --> 00:10:49,782
+only place he goes to get it
+is in the streets.
+
+244
+00:10:49,882 --> 00:10:51,484
+So we need father figures
+to step up,
+
+245
+00:10:51,584 --> 00:10:54,920
+somebody to be,
+that I can call
+
+246
+00:10:55,021 --> 00:10:58,190
+at 2 o'clock in the morning
+and say,
+
+247
+00:10:58,290 --> 00:11:00,926
+"Murv, I'm locked up,
+can you come get me?"
+
+248
+00:11:01,027 --> 00:11:03,262
+Or "Murv, I'm scared,
+can you come get me?"
+
+249
+00:11:03,362 --> 00:11:05,865
+Or "Murv,"
+and when I disappoint Murv,
+
+250
+00:11:05,965 --> 00:11:07,099
+that still
+is gonna love me
+
+251
+00:11:07,199 --> 00:11:09,168
+like Murv would love
+his own children.
+
+252
+00:11:10,870 --> 00:11:12,538
+- Seymour: In 2020,
+Domineé walked out
+
+253
+00:11:12,638 --> 00:11:16,142
+of Oakhill Correctional
+Institution after 28 years.
+
+254
+00:11:16,242 --> 00:11:18,010
+He says he doesn't feel free.
+
+255
+00:11:19,045 --> 00:11:20,680
+- When I left prison
+in September,
+
+256
+00:11:24,884 --> 00:11:26,819
+one hole was filled,
+but one wasn't.
+
+257
+00:11:26,919 --> 00:11:30,790
+Warren can never come back
+and hug his mama,
+
+258
+00:11:30,890 --> 00:11:32,224
+hug his baby girl.
+
+259
+00:11:33,492 --> 00:11:36,095
+I live my happiness,
+and I live this life,
+
+260
+00:11:36,195 --> 00:11:39,498
+but I never forget about Warren.
+
+261
+00:11:40,933 --> 00:11:45,137
+The goal is to prevent
+another Domineé
+
+262
+00:11:45,237 --> 00:11:46,972
+from killing another Warren.
+
+263
+00:11:47,973 --> 00:11:49,275
+- Seymour: Domineé
+is a former student
+
+264
+00:11:49,375 --> 00:11:50,743
+of Odyssey Beyond Bars,
+
+265
+00:11:50,843 --> 00:11:53,379
+a college jumpstart program
+at Oakhill.
+
+266
+00:11:53,479 --> 00:11:54,547
+Peter Moreno runs it
+
+267
+00:11:54,647 --> 00:11:56,649
+on behalf of the
+University of Wisconsin,
+
+268
+00:11:56,749 --> 00:11:58,751
+out of four institutions
+in the state.
+
+269
+00:11:59,752 --> 00:12:00,920
+- We've learned
+through experience
+
+270
+00:12:01,020 --> 00:12:03,456
+that long prison sentences,
+
+271
+00:12:03,556 --> 00:12:05,624
+while they may be appropriate
+for certain crimes,
+
+272
+00:12:05,724 --> 00:12:07,893
+are not appropriate
+for a lot of crimes.
+
+273
+00:12:07,993 --> 00:12:09,795
+And long prison sentences,
+
+274
+00:12:09,895 --> 00:12:12,698
+combined with a lack
+of programming in the prisons,
+
+275
+00:12:12,798 --> 00:12:14,100
+can be especially harmful
+
+276
+00:12:14,200 --> 00:12:17,636
+because we're keeping people
+in an environment
+
+277
+00:12:17,737 --> 00:12:19,305
+where they're unable to learn,
+
+278
+00:12:19,405 --> 00:12:22,074
+unable to grow,
+unable to socialize,
+
+279
+00:12:22,174 --> 00:12:24,743
+and then we're letting them
+go back to their communities,
+
+280
+00:12:24,844 --> 00:12:26,946
+expecting them to do well.
+
+281
+00:12:27,046 --> 00:12:28,747
+- Seymour: Moreno encourages
+a closer look
+
+282
+00:12:28,848 --> 00:12:30,249
+at the conditions
+of neighborhoods
+
+283
+00:12:30,349 --> 00:12:31,817
+and fixing problems
+leading to people
+
+284
+00:12:31,917 --> 00:12:33,853
+entering the criminal justice
+system.
+
+285
+00:12:33,953 --> 00:12:37,590
+- We know how to deal
+with many of these issues.
+
+286
+00:12:37,690 --> 00:12:40,526
+- Seymour: With the recidivism
+rate of just over 31%,
+
+287
+00:12:40,626 --> 00:12:42,228
+Wray says there are
+four support systems
+
+288
+00:12:42,328 --> 00:12:44,964
+proven to help close
+the sometimes-revolving door
+
+289
+00:12:45,064 --> 00:12:46,432
+back to prison.
+
+290
+00:12:46,532 --> 00:12:48,834
+- Do you have a place to live
+when you get out,
+
+291
+00:12:48,934 --> 00:12:51,704
+and is that place solid,
+does it reinforce,
+
+292
+00:12:51,804 --> 00:12:53,072
+does it support you?
+
+293
+00:12:53,172 --> 00:12:55,608
+Two, do you have employment,
+which is big.
+
+294
+00:12:55,708 --> 00:12:58,878
+Three, do you have the people
+around you that support you
+
+295
+00:12:58,978 --> 00:13:02,915
+and that will help you in terms
+of doing the right things,
+
+296
+00:13:03,015 --> 00:13:04,383
+making the right decisions?
+
+297
+00:13:04,483 --> 00:13:06,952
+And the fourth one is treatment.
+
+298
+00:13:07,052 --> 00:13:08,554
+- Wisconsin should be
+less worried about
+
+299
+00:13:08,654 --> 00:13:11,357
+getting a bad rap
+and more worried
+
+300
+00:13:11,457 --> 00:13:17,463
+about improving the lives
+of the people in this state
+
+301
+00:13:17,563 --> 00:13:20,733
+who live
+in our communities of color.
+
+302
+00:13:20,833 --> 00:13:23,502
+- Seymour: In 2016, Supreme
+Court Justice Jill Karofsky
+
+303
+00:13:23,602 --> 00:13:24,770
+took part in a course called
+
+304
+00:13:24,870 --> 00:13:27,339
+"Justified Anger: Black History
+for a New Day."
+
+305
+00:13:27,439 --> 00:13:29,975
+The program was run by the
+Madison organization Nehemiah,
+
+306
+00:13:30,075 --> 00:13:32,645
+which focuses on strengthening
+the African American community
+
+307
+00:13:32,745 --> 00:13:33,979
+in Wisconsin.
+
+308
+00:13:34,079 --> 00:13:35,447
+Justice Karofsky says
+the course
+
+309
+00:13:35,548 --> 00:13:37,716
+on racial disparities
+in the criminal justice system
+
+310
+00:13:37,816 --> 00:13:40,419
+gave her a new understanding
+of how, at times,
+
+311
+00:13:40,519 --> 00:13:41,787
+the criminal justice system
+
+312
+00:13:41,887 --> 00:13:43,989
+unfairly impacts
+people of color.
+
+313
+00:13:44,089 --> 00:13:48,928
+- This country was founded
+by white men
+
+314
+00:13:49,028 --> 00:13:51,664
+who were well-intentioned
+
+315
+00:13:51,764 --> 00:13:55,901
+and who created a system of laws
+and the Constitution
+
+316
+00:13:56,001 --> 00:14:01,307
+that was built
+on the idea of freedom.
+
+317
+00:14:01,407 --> 00:14:05,044
+But back in the late 1700s,
+
+318
+00:14:05,144 --> 00:14:08,914
+we know that they didn't mean
+freedom for all people.
+
+319
+00:14:09,014 --> 00:14:12,251
+Because of that,
+it has been the white majority
+
+320
+00:14:12,351 --> 00:14:15,721
+who has been in control
+of so much of this country.
+
+321
+00:14:15,821 --> 00:14:21,126
+Business, of government,
+of the financial world.
+
+322
+00:14:21,227 --> 00:14:24,163
+It is gonna need to be
+leaders in those areas
+
+323
+00:14:24,263 --> 00:14:27,366
+that are going to have to help
+make the change
+
+324
+00:14:27,466 --> 00:14:29,168
+that so many of us
+wanna see.
+
+325
+00:14:30,169 --> 00:14:31,370
+- Seymour: Justice Karofsky says
+
+326
+00:14:31,470 --> 00:14:33,305
+inspiration from attending
+"Justified Anger"
+
+327
+00:14:33,405 --> 00:14:36,041
+led her to bring the Nehemiah
+anti-racism trainings
+
+328
+00:14:36,141 --> 00:14:37,710
+to other judges across the state
+
+329
+00:14:37,810 --> 00:14:40,713
+in the form of intense,
+one-day sessions.
+
+330
+00:14:40,813 --> 00:14:42,114
+- Do you think that we have
+
+331
+00:14:42,214 --> 00:14:44,383
+too much emphasis
+on race these days?
+
+332
+00:14:44,483 --> 00:14:45,884
+- No.
+
+333
+00:14:45,985 --> 00:14:49,855
+Most Supreme Court justices
+don't do interviews like this.
+
+334
+00:14:49,955 --> 00:14:53,559
+The reason I am doing this
+interview and I agreed to do it
+
+335
+00:14:53,659 --> 00:14:58,964
+is because I think, and I
+believe, and I know, and I see
+
+336
+00:14:59,064 --> 00:15:01,133
+that it is a problem
+in our state,
+
+337
+00:15:01,233 --> 00:15:04,603
+and maybe if I stand up
+and sit here,
+
+338
+00:15:04,703 --> 00:15:07,106
+as uncomfortable
+as it may be for me,
+
+339
+00:15:07,206 --> 00:15:11,944
+that that may help
+be part of the change.
+
+340
+00:15:12,044 --> 00:15:13,545
+One of the ways we can do that
+
+341
+00:15:13,646 --> 00:15:16,649
+is to try to reach out
+to our colleagues of color,
+
+342
+00:15:16,749 --> 00:15:19,218
+to mentor them,
+to learn from them
+
+343
+00:15:19,318 --> 00:15:21,954
+because their experience
+is very, very rich
+
+344
+00:15:22,054 --> 00:15:23,956
+and could be different
+than ours.
+
+345
+00:15:24,056 --> 00:15:27,760
+And then, to help them succeed,
+should they wanna run for judge,
+
+346
+00:15:27,860 --> 00:15:30,562
+or should they wanna ask
+for an appointment.
+
+347
+00:15:32,431 --> 00:15:34,233
+- Seymour: Secretary Carr says
+he sees a shift
+
+348
+00:15:34,333 --> 00:15:36,869
+from simply locking people up
+for public safety
+
+349
+00:15:36,969 --> 00:15:39,705
+to providing more treatment,
+more education,
+
+350
+00:15:39,805 --> 00:15:41,307
+more trauma-based care.
+
+351
+00:15:42,308 --> 00:15:46,312
+- We have started
+to rely more on alternatives
+
+352
+00:15:46,412 --> 00:15:50,149
+to revocations,
+such as short-term sanctions
+
+353
+00:15:50,249 --> 00:15:54,186
+and community-based programming,
+and for instance,
+
+354
+00:15:54,286 --> 00:15:59,925
+like drug treatment referral
+for minor possession cases
+
+355
+00:16:00,025 --> 00:16:02,928
+as opposed to sending
+that person back to prison.
+
+356
+00:16:03,929 --> 00:16:07,232
+- Each of us needs to figure out
+what is it that we can do.
+
+357
+00:16:07,333 --> 00:16:10,736
+If it's only one thing,
+then it's only one thing.
+
+358
+00:16:13,405 --> 00:16:15,874
+- Alex: We really wanted to have
+a brick-and-mortar space,
+
+359
+00:16:15,974 --> 00:16:17,676
+like, in the heart of the city
+
+360
+00:16:17,776 --> 00:16:19,945
+where people could
+come together.
+
+361
+00:16:20,045 --> 00:16:21,380
+- Seymour: Short Stack Eatery
+in Madison
+
+362
+00:16:21,480 --> 00:16:23,415
+serves up
+a lot more than food.
+
+363
+00:16:23,515 --> 00:16:25,951
+- Alex: Gosh, as white folks,
+we have so much to learn.
+
+364
+00:16:26,051 --> 00:16:27,286
+[bell dings]
+
+365
+00:16:27,386 --> 00:16:29,488
+- Seymour: Its owner says
+their spot serves as an example
+
+366
+00:16:29,588 --> 00:16:31,090
+of how to help equalize
+what they consider
+
+367
+00:16:31,190 --> 00:16:34,193
+the uneven intersections
+of race and inequality.
+
+368
+00:16:35,260 --> 00:16:37,563
+- Alex Lindenmeyer: We're
+definitely unapologetically
+
+369
+00:16:39,164 --> 00:16:42,868
+trying to become less and less
+racist every day. [laughs]
+
+370
+00:16:42,968 --> 00:16:44,236
+That's our goal.
+
+371
+00:16:44,336 --> 00:16:47,406
+We figure if we can unravel
+some of our racist tendencies
+
+372
+00:16:47,506 --> 00:16:50,876
+and indoctrinations,
+everybody can.
+
+373
+00:16:51,877 --> 00:16:53,145
+- Seymour: At her restaurant,
+
+374
+00:16:53,245 --> 00:16:55,547
+Lindenmeyer's job applications
+look different.
+
+375
+00:16:55,647 --> 00:16:58,717
+There is no box to check
+if you have a felony conviction.
+
+376
+00:16:58,817 --> 00:17:01,720
+- The fact that we don't have
+a box on our application,
+
+377
+00:17:01,820 --> 00:17:03,222
+and we don't do
+background checks,
+
+378
+00:17:03,322 --> 00:17:05,824
+and we don't do drug testing,
+and all those things.
+
+379
+00:17:05,924 --> 00:17:08,827
+- Seymour: For years, they have
+also routinely sent its managers
+
+380
+00:17:08,927 --> 00:17:12,398
+to the Nehemiah's nine-week
+"Justified Anger" course.
+
+381
+00:17:12,498 --> 00:17:15,534
+- We have huge, huge systems
+to figure out
+
+382
+00:17:15,634 --> 00:17:17,603
+how to disassemble
+and reassemble,
+
+383
+00:17:17,703 --> 00:17:20,072
+and so it's gonna be
+lifelong work.
+
+384
+00:17:20,172 --> 00:17:22,875
+- They said 92%
+of our community
+
+385
+00:17:22,975 --> 00:17:26,512
+didn't even know that
+there was a mayoral election.
+
+386
+00:17:26,612 --> 00:17:28,781
+- Alex: Black folks
+can't do it alone.
+
+387
+00:17:28,881 --> 00:17:29,982
+They can't do it without us.
+
+388
+00:17:30,082 --> 00:17:32,418
+We're the one
+causing the violence.
+
+389
+00:17:32,518 --> 00:17:34,653
+- Stop running people over here
+out in these streets.
+
+390
+00:17:34,753 --> 00:17:36,455
+Stop shooting folks, man.
+
+391
+00:17:36,555 --> 00:17:38,590
+Yeah, they need to fix it.
+
+392
+00:17:38,690 --> 00:17:40,592
+We ain't gonna fix that, man.
+
+393
+00:17:40,692 --> 00:17:42,027
+We're the hated ones.
+
+394
+00:17:43,028 --> 00:17:44,663
+[gentle music]
+
+395
+00:17:45,798 --> 00:17:47,132
+- We continue
+our reporting on race
+
+396
+00:17:47,232 --> 00:17:49,001
+and the criminal justice
+system in Wisconsin.
+
+397
+00:17:49,101 --> 00:17:51,437
+We are here at Short Stack
+Eatery in Madison,
+
+398
+00:17:51,537 --> 00:17:54,173
+and we are joined by the owner
+of Short Stack Eatery,
+
+399
+00:17:54,273 --> 00:17:57,109
+Alex Lindenmeyer,
+and we've also got Dr. Alex Gee
+
+400
+00:17:57,209 --> 00:17:58,911
+of Nehemiah's
+"Justified Anger" project,
+
+401
+00:17:59,011 --> 00:18:00,746
+and Carl Fields,
+who is with EXPO,
+
+402
+00:18:00,846 --> 00:18:03,849
+which stands for EX-
+incarcerated People Organizing,
+
+403
+00:18:03,949 --> 00:18:06,351
+and he's also representing
+Wisdom, a faith-based group
+
+404
+00:18:06,452 --> 00:18:07,953
+that operates out of the state
+of Wisconsin.
+
+405
+00:18:08,053 --> 00:18:09,555
+Alex, I wanna start with you.
+
+406
+00:18:10,622 --> 00:18:12,257
+You mentioned,
+during our pre-interview,
+
+407
+00:18:12,357 --> 00:18:14,960
+that you felt like
+Wisconsin business owners
+
+408
+00:18:15,060 --> 00:18:17,696
+could do more to help
+impact the disparity
+
+409
+00:18:17,796 --> 00:18:19,531
+that we see in the
+criminal justice system.
+
+410
+00:18:19,631 --> 00:18:21,133
+What do you think
+they can learn
+
+411
+00:18:21,233 --> 00:18:22,935
+from some of the things
+that you're doing here?
+
+412
+00:18:23,035 --> 00:18:25,737
+And I'd love to hear what you
+guys have to say about it, too.
+
+413
+00:18:25,838 --> 00:18:27,840
+- People that are
+justice-involved
+
+414
+00:18:27,940 --> 00:18:29,441
+have so many things
+that they're dealing with.
+
+415
+00:18:29,541 --> 00:18:32,044
+So employers need to internally
+
+416
+00:18:32,144 --> 00:18:34,413
+start having
+the conversation about
+
+417
+00:18:34,513 --> 00:18:36,648
+what the criminal justice system
+even looks like now.
+
+418
+00:18:36,748 --> 00:18:37,883
+If you're not justice-involved,
+
+419
+00:18:37,983 --> 00:18:39,318
+or you don't have
+a family member,
+
+420
+00:18:39,418 --> 00:18:41,954
+or you don't have an employee
+that's justice-involved,
+
+421
+00:18:42,955 --> 00:18:44,656
+it's designed on purpose
+for you to not care,
+
+422
+00:18:44,756 --> 00:18:46,158
+for you to not know.
+
+423
+00:18:46,258 --> 00:18:48,794
+And so employers really need
+to get educated internally
+
+424
+00:18:48,894 --> 00:18:50,129
+about what's going on
+
+425
+00:18:50,229 --> 00:18:52,130
+and what these barriers are
+that people are up against,
+
+426
+00:18:52,231 --> 00:18:54,333
+and then figure out how
+they can set up support systems
+
+427
+00:18:54,433 --> 00:18:56,368
+within their culture
+and within their organization
+
+428
+00:18:56,468 --> 00:18:57,970
+to make sure people
+get what they need.
+
+429
+00:18:58,070 --> 00:19:00,639
+- Yeah, we know that
+you purposefully hire folks
+
+430
+00:19:00,739 --> 00:19:01,974
+that do have barriers.
+
+431
+00:19:03,408 --> 00:19:05,978
+Carl, how does that help folks
+that are transitioning?
+
+432
+00:19:06,078 --> 00:19:08,480
+- To know that
+there are companies
+
+433
+00:19:08,580 --> 00:19:11,783
+that are sticking
+to what society intended
+
+434
+00:19:11,884 --> 00:19:13,752
+for criminal justice
+to be is huge,
+
+435
+00:19:13,852 --> 00:19:16,088
+and that is tangible
+to say, "Yeah,
+
+436
+00:19:16,188 --> 00:19:17,990
+"oh, you paid your dues,
+come on.
+
+437
+00:19:18,090 --> 00:19:20,292
+"We, not only will we like
+to work with you,
+
+438
+00:19:20,392 --> 00:19:21,793
+"but we'd be honored to
+
+439
+00:19:21,894 --> 00:19:23,862
+"because you got something
+you wanna show,
+
+440
+00:19:23,962 --> 00:19:25,063
+you got something
+you wanna prove."
+
+441
+00:19:25,163 --> 00:19:26,498
+And we're also
+creating opportunities
+
+442
+00:19:26,598 --> 00:19:29,935
+that that's a real job,
+you know, opportunity
+
+443
+00:19:30,035 --> 00:19:32,704
+to give to somebody who is
+really in need of that.
+
+444
+00:19:32,804 --> 00:19:35,908
+- And Doctor, your organization
+runs a re-entry program?
+
+445
+00:19:36,008 --> 00:19:37,509
+- Dr. Alex Gee:
+It does; it does.
+
+446
+00:19:37,609 --> 00:19:42,047
+- And how do you see businesses
+being able to impact things?
+
+447
+00:19:42,147 --> 00:19:45,517
+- If we want to attract large
+businesses to this community,
+
+448
+00:19:45,617 --> 00:19:47,653
+where again,
+there's low unemployment,
+
+449
+00:19:47,753 --> 00:19:49,788
+we have to help people
+who are in this community,
+
+450
+00:19:49,888 --> 00:19:53,191
+wanting to work, willing
+to work, to become employed.
+
+451
+00:19:53,292 --> 00:19:56,028
+So one of the things that we do
+through our re-entry program
+
+452
+00:19:56,128 --> 00:19:58,497
+is we help to find jobs
+for men and women,
+
+453
+00:19:58,597 --> 00:20:00,098
+particularly men,
+with our programming,
+
+454
+00:20:00,198 --> 00:20:01,633
+to find jobs, you know.
+
+455
+00:20:01,733 --> 00:20:03,268
+My vice president for re-entry,
+
+456
+00:20:03,368 --> 00:20:04,803
+a gentleman named
+Anthony Cooper,
+
+457
+00:20:04,903 --> 00:20:08,874
+has placed over 1,000 men over
+the past eight or nine years.
+
+458
+00:20:08,974 --> 00:20:11,343
+That's significant because
+when you come out of prison,
+
+459
+00:20:11,443 --> 00:20:14,379
+and you have stable employment,
+you can have stable housing,
+
+460
+00:20:14,479 --> 00:20:16,848
+which means you can live
+a stable life in the community,
+
+461
+00:20:16,949 --> 00:20:20,886
+and it drastically reduces
+the temptation to recidivize.
+
+462
+00:20:20,986 --> 00:20:24,089
+So we have a responsibility
+to our own state's economy
+
+463
+00:20:24,189 --> 00:20:26,158
+and to the well-being
+of good people.
+
+464
+00:20:26,258 --> 00:20:28,393
+We need them in order
+for our economy to be stronger
+
+465
+00:20:28,493 --> 00:20:29,561
+in this community.
+
+466
+00:20:29,661 --> 00:20:31,563
+- I would love to hear
+what you folks think
+
+467
+00:20:31,663 --> 00:20:32,764
+are some of the
+biggest challenges
+
+468
+00:20:32,864 --> 00:20:33,932
+facing our criminal justice
+system.
+
+469
+00:20:34,032 --> 00:20:35,867
+- You know, when we talk about,
+you know,
+
+470
+00:20:35,968 --> 00:20:38,470
+alternatives to whether it be
+a deferment program
+
+471
+00:20:38,570 --> 00:20:40,072
+through the court on pretrial,
+
+472
+00:20:40,172 --> 00:20:43,542
+or during incarceration,
+or post-incarceration,
+
+473
+00:20:44,543 --> 00:20:46,845
+those programs,
+those options that come up
+
+474
+00:20:46,945 --> 00:20:50,315
+are always met
+with a zero margin of error.
+
+475
+00:20:50,415 --> 00:20:51,984
+And that is so problematic to me
+
+476
+00:20:52,084 --> 00:20:54,519
+because the current system
+and what it produces
+
+477
+00:20:54,620 --> 00:20:58,724
+is not held to any sort
+of standard on that level,
+
+478
+00:20:58,824 --> 00:21:02,861
+but in fact, does have
+a low effectiveness rate.
+
+479
+00:21:02,961 --> 00:21:07,532
+But we can't seem to take some
+chances to try something else
+
+480
+00:21:07,633 --> 00:21:11,770
+because it's not politically
+advantageous always.
+
+481
+00:21:11,870 --> 00:21:15,707
+It's not classy; it's not sexy.
+
+482
+00:21:15,807 --> 00:21:18,577
+- What role do you think
+our federal government
+
+483
+00:21:18,677 --> 00:21:21,113
+and our state government,
+what role do you think they play
+
+484
+00:21:21,213 --> 00:21:23,949
+in affecting the
+criminal justice system
+
+485
+00:21:24,049 --> 00:21:25,217
+here in the state?
+
+486
+00:21:25,317 --> 00:21:27,185
+- I think that these
+governmental agencies
+
+487
+00:21:27,285 --> 00:21:28,920
+need to really own up
+
+488
+00:21:29,021 --> 00:21:30,455
+to the fact that
+this criminal system
+
+489
+00:21:30,555 --> 00:21:33,225
+is really producing what
+it was designed to produce,
+
+490
+00:21:33,325 --> 00:21:34,760
+this ugly, ugly cycle.
+
+491
+00:21:34,860 --> 00:21:36,528
+It needs to be called out
+and dismantled
+
+492
+00:21:36,628 --> 00:21:38,063
+so we can build something
+that's equitable
+
+493
+00:21:38,163 --> 00:21:40,699
+and that really
+does rehabilitate.
+
+494
+00:21:40,799 --> 00:21:43,035
+- The history
+of how systems were built
+
+495
+00:21:43,135 --> 00:21:44,803
+and what they were built for,
+
+496
+00:21:44,903 --> 00:21:48,206
+that plays out, continues
+to play out even to this day,
+
+497
+00:21:48,306 --> 00:21:49,708
+a hundred-plus years later,
+
+498
+00:21:49,808 --> 00:21:53,378
+and that is a weight on any
+person who enters the system.
+
+499
+00:21:53,478 --> 00:21:56,548
+As an ex-knucklehead myself,
+turned professional,
+
+500
+00:21:56,648 --> 00:22:00,652
+I messed up in life,
+I made some poor choices,
+
+501
+00:22:00,752 --> 00:22:04,589
+but no one anywhere
+in the criminal justice system
+
+502
+00:22:04,690 --> 00:22:07,492
+told me that felonies
+were gonna be forever.
+
+503
+00:22:07,592 --> 00:22:11,063
+I've seen that the barriers
+just continue,
+
+504
+00:22:11,163 --> 00:22:13,632
+seen that no matter what I do
+
+505
+00:22:13,732 --> 00:22:16,234
+or how much of a great effort
+I put forward,
+
+506
+00:22:16,334 --> 00:22:21,640
+society's still allowed to
+socially acceptably mistreat me.
+
+507
+00:22:21,740 --> 00:22:24,676
+- You could buy someone a house
+and send them to college
+
+508
+00:22:24,776 --> 00:22:26,311
+for what it costs, you know,
+
+509
+00:22:26,411 --> 00:22:28,113
+at least put a down payment
+on a house,
+
+510
+00:22:28,213 --> 00:22:29,314
+for what it costs
+to incarcerate.
+
+511
+00:22:29,414 --> 00:22:30,916
+So what are we
+really trying to do?
+
+512
+00:22:31,016 --> 00:22:32,984
+We have the money;
+why are we locking people up
+
+513
+00:22:33,085 --> 00:22:35,387
+when we could use resources
+or redirect them
+
+514
+00:22:35,487 --> 00:22:37,522
+to really help people
+out of a hole?
+
+515
+00:22:37,622 --> 00:22:42,627
+- I learned in my reporting the
+term 'crimeless revocations.'
+
+516
+00:22:42,728 --> 00:22:44,396
+I'd love to get you to,
+you know,
+
+517
+00:22:44,496 --> 00:22:47,699
+let our viewers know
+what it exactly means
+
+518
+00:22:47,799 --> 00:22:52,738
+and how it leads and feeds
+the pipeline to prison.
+
+519
+00:22:52,838 --> 00:22:55,240
+- The working definition
+of a crimeless revocation
+
+520
+00:22:55,340 --> 00:22:57,075
+is placing a person into prison
+
+521
+00:22:57,175 --> 00:23:00,278
+or placing a person
+back into incarceration
+
+522
+00:23:00,379 --> 00:23:01,913
+for not having
+committed a new crime,
+
+523
+00:23:02,013 --> 00:23:05,383
+but for a technical violation
+or rules violation of some kind.
+
+524
+00:23:05,484 --> 00:23:08,553
+- The way that plays out
+specifically is perhaps
+
+525
+00:23:08,653 --> 00:23:10,956
+you bought a car and didn't
+get it cleared with your agent.
+
+526
+00:23:11,056 --> 00:23:12,357
+- Alex: Yeah,
+you used a computer.
+
+527
+00:23:12,457 --> 00:23:13,592
+- You used a computer.
+
+528
+00:23:13,692 --> 00:23:15,927
+You got married
+and didn't ask for permission.
+
+529
+00:23:16,027 --> 00:23:17,996
+I know that
+those are some extreme things,
+
+530
+00:23:18,096 --> 00:23:20,165
+but I know folks who have
+feared for their lives
+
+531
+00:23:20,265 --> 00:23:22,934
+or their freedom for doing
+things just like that.
+
+532
+00:23:23,034 --> 00:23:24,169
+But just think about this,
+
+533
+00:23:24,269 --> 00:23:26,171
+the crazy numbers,
+to Alex's point,
+
+534
+00:23:26,271 --> 00:23:29,708
+of people in prison
+are folks who have returned
+
+535
+00:23:29,808 --> 00:23:31,376
+on technicalities.
+
+536
+00:23:31,476 --> 00:23:32,844
+- We look at states like Oregon,
+
+537
+00:23:32,944 --> 00:23:34,045
+we look at states
+like Washington,
+
+538
+00:23:34,146 --> 00:23:37,082
+that are putting huge dollars
+into programs
+
+539
+00:23:37,182 --> 00:23:39,584
+of figuring out how to get
+parents things they need
+
+540
+00:23:39,684 --> 00:23:40,752
+while they're locked up,
+
+541
+00:23:40,852 --> 00:23:42,154
+figuring out how
+to get families reunited
+
+542
+00:23:42,254 --> 00:23:43,488
+while folks are locked up,
+
+543
+00:23:43,588 --> 00:23:45,690
+figuring how to get families
+that have somebody locked up
+
+544
+00:23:45,791 --> 00:23:47,225
+the resources they need.
+
+545
+00:23:48,226 --> 00:23:50,729
+And our state has a lot
+of catching up to do, for sure.
+
+546
+00:23:50,829 --> 00:23:54,099
+- Minnesota has a comparable
+demographic to Wisconsin,
+
+547
+00:23:54,199 --> 00:23:57,602
+but they don't incarcerate
+nearly as much as we do.
+
+548
+00:23:57,702 --> 00:23:59,104
+It really is big business.
+
+549
+00:23:59,204 --> 00:24:01,439
+That's not just cliché;
+it's really big business.
+
+550
+00:24:01,540 --> 00:24:06,044
+- Another learning process
+I went through in this reporting
+
+551
+00:24:06,144 --> 00:24:08,480
+is I learned about language,
+and I learned that
+
+552
+00:24:08,580 --> 00:24:11,183
+I'm guilty of saying some things
+that, you know,
+
+553
+00:24:11,283 --> 00:24:14,319
+aren't humanizing people.
+
+554
+00:24:14,419 --> 00:24:17,189
+How important is
+the language of incarceration?
+
+555
+00:24:17,289 --> 00:24:22,594
+- When we're talking about
+felons or convicts or inmates,
+
+556
+00:24:22,694 --> 00:24:24,596
+you know, last I checked,
+I was a person,
+
+557
+00:24:24,696 --> 00:24:26,431
+and I continue to be that.
+
+558
+00:24:26,531 --> 00:24:27,833
+And so person-first language
+
+559
+00:24:27,933 --> 00:24:30,168
+is something
+that we've been driving on
+
+560
+00:24:30,268 --> 00:24:32,470
+in this work that we do
+for quite some time.
+
+561
+00:24:32,571 --> 00:24:35,440
+- It's the language that
+helps us to reinforce barriers.
+
+562
+00:24:35,540 --> 00:24:36,708
+"This person can't be trusted,
+
+563
+00:24:36,808 --> 00:24:38,210
+"I don't want you
+around my family,
+
+564
+00:24:38,310 --> 00:24:41,046
+you can't come to my church,
+you can't work at my job,"
+
+565
+00:24:41,146 --> 00:24:44,149
+so it begins
+with even the language.
+
+566
+00:24:44,249 --> 00:24:45,917
+And again, what it conjures
+in our minds
+
+567
+00:24:46,017 --> 00:24:48,019
+about what this person
+is capable of,
+
+568
+00:24:48,119 --> 00:24:49,354
+but when you use
+those terminologies,
+
+569
+00:24:49,454 --> 00:24:52,357
+you don't really think that
+they're really ex or former.
+
+570
+00:24:52,457 --> 00:24:53,925
+It's just you did some time,
+
+571
+00:24:54,025 --> 00:24:55,427
+but you're still
+in that same place,
+
+572
+00:24:55,527 --> 00:24:57,495
+and that's why
+we keep that same title.
+
+573
+00:24:57,596 --> 00:24:59,097
+We just put ex in front of it.
+
+574
+00:24:59,197 --> 00:25:02,634
+- I have employees that go
+to UW who are 19 and white,
+
+575
+00:25:02,734 --> 00:25:05,637
+and I have employees
+who are 45 on paper,
+
+576
+00:25:05,737 --> 00:25:09,574
+and we have some disparities,
+some differences,
+
+577
+00:25:09,674 --> 00:25:11,109
+and if we actually
+wanna figure out
+
+578
+00:25:11,209 --> 00:25:13,712
+how to make this a safe place
+for everybody to work,
+
+579
+00:25:13,812 --> 00:25:16,081
+it's a lot of internal
+conversation about things like,
+
+580
+00:25:16,181 --> 00:25:18,850
+"Hey, you can't say convict,
+
+581
+00:25:18,950 --> 00:25:22,020
+you can't say felon,
+here's why."
+
+582
+00:25:22,120 --> 00:25:24,189
+We gotta figure out
+how we got here.
+
+583
+00:25:24,289 --> 00:25:26,191
+I can preach at you
+all this stuff
+
+584
+00:25:26,291 --> 00:25:27,859
+about the lingo
+and the language,
+
+585
+00:25:27,959 --> 00:25:30,095
+and why it's ineffective
+or what have you,
+
+586
+00:25:30,195 --> 00:25:31,796
+but until people
+have a basis
+
+587
+00:25:31,897 --> 00:25:34,266
+or an understanding
+of how we ended up here,
+
+588
+00:25:35,934 --> 00:25:37,469
+it's a moot point.
+
+589
+00:25:37,569 --> 00:25:39,471
+- And Dr. Gee,
+how do we get all Wisconsinites
+
+590
+00:25:39,571 --> 00:25:41,339
+to get vested on this?
+
+591
+00:25:42,440 --> 00:25:44,242
+- I don't even know
+if that's my expectation,
+
+592
+00:25:44,342 --> 00:25:47,012
+but if I can have an impact
+on employers
+
+593
+00:25:47,112 --> 00:25:48,246
+and their new employees,
+
+594
+00:25:48,346 --> 00:25:51,583
+or individuals who want
+to make a difference.
+
+595
+00:25:51,683 --> 00:25:53,985
+When you invest in people
+who wanna make a difference,
+
+596
+00:25:54,085 --> 00:25:55,987
+you trust
+in a ripple effect.
+
+597
+00:25:56,087 --> 00:25:57,389
+But I've learned
+that if I want
+
+598
+00:25:57,489 --> 00:25:59,090
+to live a healthier
+and longer life,
+
+599
+00:25:59,190 --> 00:26:00,892
+I can't keep beating my head
+against the wall
+
+600
+00:26:00,992 --> 00:26:03,094
+for people who wanna
+argue these points.
+
+601
+00:26:03,194 --> 00:26:05,330
+I need to take the time
+to invest in people
+
+602
+00:26:05,430 --> 00:26:07,933
+who wanna be allies,
+who wanna speak out,
+
+603
+00:26:08,033 --> 00:26:10,101
+and who want to make sure
+that everyone
+
+604
+00:26:10,201 --> 00:26:12,904
+has judicial justice
+in their lives.
+
+605
+00:26:13,004 --> 00:26:14,706
+And so I try to invest
+in the people
+
+606
+00:26:14,806 --> 00:26:16,508
+who want to be
+a part of the change
+
+607
+00:26:16,608 --> 00:26:18,710
+and hope that,
+at some point,
+
+608
+00:26:18,810 --> 00:26:20,211
+we will have an impact
+on Wisconsin,
+
+609
+00:26:20,312 --> 00:26:21,947
+but I don't go after
+the whole state.
+
+610
+00:26:22,047 --> 00:26:24,015
+I just try to really
+work with the people
+
+611
+00:26:24,115 --> 00:26:25,684
+who want to get it.
+
+612
+00:26:25,784 --> 00:26:27,285
+- We're gonna have
+to leave it there.
+
+613
+00:26:27,385 --> 00:26:29,120
+Thank you all for being here;
+Dr. Gee.
+
+614
+00:26:29,220 --> 00:26:30,288
+- My pleasure.
+
+615
+00:26:30,388 --> 00:26:31,456
+- Mr. Fields.
+- Sir.
+
+616
+00:26:31,556 --> 00:26:32,624
+- Alex Lindenmeyer,
+
+617
+00:26:32,724 --> 00:26:34,225
+on behalf of PBS Wisconsin
+and our crew,
+
+618
+00:26:34,326 --> 00:26:36,294
+we appreciate you
+for providing a space for us
+
+619
+00:26:36,394 --> 00:26:37,762
+to have this
+important conversation.
+
+620
+00:26:37,862 --> 00:26:38,930
+- My pleasure.
+
+621
+00:26:39,030 --> 00:26:41,032
+- And we thank you folks
+for joining us, too.
+
+622
+00:26:42,167 --> 00:26:47,939
+[somber music]
+
+623
+00:26:48,039 --> 00:26:49,941
+In this episode
+of <i>Wisconsin in Black & White,</i>
+
+624
+00:26:50,041 --> 00:26:51,610
+we took a look
+at the history
+
+625
+00:26:51,710 --> 00:26:53,278
+of race and education
+in this state.
+
+626
+00:26:53,378 --> 00:26:56,214
+Educators and students weigh in
+on longtime challenges
+
+627
+00:26:56,314 --> 00:26:58,216
+Black and brown students face
+in the classrooms
+
+628
+00:26:58,316 --> 00:26:59,551
+throughout Wisconsin,
+
+629
+00:26:59,651 --> 00:27:01,152
+and we hear about
+the work being done
+
+630
+00:27:01,252 --> 00:27:02,887
+to increase opportunity
+
+631
+00:27:02,988 --> 00:27:05,357
+and put all students
+on equal footing.
+
+632
+00:27:05,457 --> 00:27:06,958
+[children laughing]
+
+633
+00:27:07,058 --> 00:27:08,626
+[teacher sounds out letter 'D']
+- Children: Oh.
+
+634
+00:27:08,727 --> 00:27:11,429
+<i>- Look at how Black students are</i>
+<i>doing.</i>
+
+635
+00:27:11,529 --> 00:27:15,133
+It is... terrible.
+
+636
+00:27:15,233 --> 00:27:18,303
+[gentle, somber music]
+
+637
+00:27:22,307 --> 00:27:24,576
+- Whatever efforts there have
+been by the federal government
+
+638
+00:27:24,676 --> 00:27:27,112
+to create integrated schools
+have not worked.
+
+639
+00:27:33,351 --> 00:27:35,253
+- Education is the conduit
+to freedom.
+
+640
+00:27:35,353 --> 00:27:37,589
+- We have a lot more work
+to do.
+
+641
+00:27:37,689 --> 00:27:38,790
+- Murv Seymour: Wisconsin.
+
+642
+00:27:38,890 --> 00:27:40,692
+- We're a microcosm
+of the nation.
+
+643
+00:27:40,792 --> 00:27:42,227
+- We want to create change.
+
+644
+00:27:42,327 --> 00:27:43,895
+- Seymour: A conversation
+about race and education
+
+645
+00:27:43,995 --> 00:27:45,063
+in this state.
+
+646
+00:27:45,163 --> 00:27:47,132
+- It is a complex one.
+
+647
+00:27:47,232 --> 00:27:51,903
+We've never given full
+education access to everyone.
+
+648
+00:27:52,003 --> 00:27:54,806
+- Seymour:
+Author and retired University of
+Wisconsin Education Professor,
+
+649
+00:27:54,906 --> 00:27:57,242
+Dr. Gloria Ladson-Billings,
+travels the world
+
+650
+00:27:57,342 --> 00:28:00,779
+learning, teaching, and
+training people about education.
+
+651
+00:28:00,879 --> 00:28:03,848
+- It's Thomas Jefferson
+who says,
+
+652
+00:28:03,948 --> 00:28:07,986
+"Listen, we are not gonna be
+able to maintain a democracy
+
+653
+00:28:08,086 --> 00:28:12,724
+unless the common folks
+are educated."
+
+654
+00:28:12,824 --> 00:28:16,127
+- It goes all the way
+to the Wisconsin Supreme Court.
+
+655
+00:28:16,227 --> 00:28:17,529
+- Seymour:
+Dr. Christy Clark-Pujara
+
+656
+00:28:17,629 --> 00:28:19,431
+is a UW-Madison
+history professor,
+
+657
+00:28:19,531 --> 00:28:23,034
+and also works with the
+Madison Organization, Nehemiah.
+
+658
+00:28:23,134 --> 00:28:24,803
+She's an instructor
+in its Justified Anger
+
+659
+00:28:24,903 --> 00:28:27,172
+"Black History
+for a New Day" course.
+
+660
+00:28:27,272 --> 00:28:28,873
+Nehemiah focuses
+on strengthening
+
+661
+00:28:28,973 --> 00:28:31,009
+the African American community
+in Wisconsin.
+
+662
+00:28:31,109 --> 00:28:32,977
+The nine-week course
+teaches people
+
+663
+00:28:33,078 --> 00:28:35,780
+about race, history,
+and justice.
+
+664
+00:28:35,880 --> 00:28:38,349
+She and Ladson-Billings help
+explain why the playing field
+
+665
+00:28:38,450 --> 00:28:40,819
+of education began to take shape
+
+666
+00:28:40,919 --> 00:28:42,554
+out of balance
+across the country,
+
+667
+00:28:42,654 --> 00:28:45,356
+including here in Wisconsin.
+
+668
+00:28:45,457 --> 00:28:48,827
+- Dr. Christy Clark-Pujara:
+The laws against
+teaching enslaved people to read
+
+669
+00:28:48,927 --> 00:28:51,463
+actually come into play
+
+670
+00:28:51,563 --> 00:28:54,432
+after the founding
+of the nation,
+
+671
+00:28:54,532 --> 00:28:58,503
+in response to
+enslaved people
+
+672
+00:28:58,603 --> 00:29:00,872
+doing things
+like forging fake passes.
+
+673
+00:29:00,972 --> 00:29:02,907
+- Seymour: Written by
+their owners,
+
+674
+00:29:03,007 --> 00:29:05,477
+passes were required for
+slaves to leave the plantation
+
+675
+00:29:05,577 --> 00:29:07,178
+for extra work or errands.
+
+676
+00:29:07,278 --> 00:29:10,115
+- When we're talking
+about access to education,
+
+677
+00:29:10,215 --> 00:29:15,186
+post-slavery, you just have
+cities, states,
+
+678
+00:29:15,286 --> 00:29:17,856
+and counties
+
+679
+00:29:17,956 --> 00:29:21,226
+not investing
+in the education
+
+680
+00:29:21,326 --> 00:29:23,628
+of Black people,
+who are taxpayers.
+
+681
+00:29:23,728 --> 00:29:26,131
+They would have
+inferior school buildings,
+
+682
+00:29:26,231 --> 00:29:31,002
+inferior materials, inferior
+books, or notebooks, right?
+
+683
+00:29:31,102 --> 00:29:32,737
+The teachers
+were paid less.
+
+684
+00:29:32,837 --> 00:29:36,341
+And so, it was
+an active disinvestment.
+
+685
+00:29:36,441 --> 00:29:38,676
+My father was
+functionally illiterate.
+
+686
+00:29:38,776 --> 00:29:40,512
+His family was poor,
+
+687
+00:29:40,612 --> 00:29:43,915
+and he was sharecropping cotton
+most of his life,
+
+688
+00:29:44,015 --> 00:29:48,286
+and his labor was essential
+to his family's survival,
+
+689
+00:29:48,386 --> 00:29:52,657
+and the school that
+he could attend was underfunded.
+
+690
+00:29:52,757 --> 00:29:54,292
+- Seymour: During the
+civil rights era,
+
+691
+00:29:54,392 --> 00:29:56,461
+Milwaukee was
+the epicenter of protests,
+
+692
+00:29:56,561 --> 00:29:57,629
+demanding compliance
+
+693
+00:29:57,729 --> 00:29:59,898
+to end continued segregation
+in schools.
+
+694
+00:29:59,998 --> 00:30:02,700
+- We tend to think about
+the Civil Rights Movement,
+
+695
+00:30:02,800 --> 00:30:05,270
+like the institution of slavery,
+
+696
+00:30:05,370 --> 00:30:09,841
+as something that is uniquely
+Southern, and it was not.
+
+697
+00:30:09,941 --> 00:30:11,376
+- Seymour:
+While the US Supreme Court's
+
+698
+00:30:11,476 --> 00:30:13,444
+<i>Brown versus</i>
+<i>the Board of Education</i> ruling
+
+699
+00:30:13,545 --> 00:30:14,779
+in the late 1950s
+
+700
+00:30:14,879 --> 00:30:17,182
+ordered all US schools
+to desegregate,
+
+701
+00:30:17,282 --> 00:30:19,083
+Milwaukee and other parts
+of the state,
+
+702
+00:30:19,184 --> 00:30:23,121
+like much of the nation,
+didn't do so for decades.
+
+703
+00:30:23,221 --> 00:30:27,525
+- The schools in Milwaukee
+are not in line
+
+704
+00:30:27,625 --> 00:30:31,563
+with <i>Brown versus the Board</i>
+<i>of Education</i> until 1979.
+
+705
+00:30:31,663 --> 00:30:34,432
+- Reggie Jackson:
+The city of Milwaukee's
+public school system decided,
+
+706
+00:30:34,532 --> 00:30:36,234
+"Well, we're gonna
+build new schools,
+
+707
+00:30:36,334 --> 00:30:38,336
+but we're gonna build them
+on the south side,
+
+708
+00:30:38,436 --> 00:30:40,872
+which is primarily
+the white part of town, right?"
+
+709
+00:30:40,972 --> 00:30:43,441
+- The schools that Black people
+have access to
+
+710
+00:30:43,541 --> 00:30:46,511
+were severely underfunded.
+
+711
+00:30:46,611 --> 00:30:49,447
+- Ion Meyn: What you saw
+in Black communities
+
+712
+00:30:49,547 --> 00:30:52,984
+was a continual kind of
+decline in the tax base,
+
+713
+00:30:53,084 --> 00:30:55,720
+and the ability to
+support public education
+
+714
+00:30:55,820 --> 00:30:57,088
+in those communities.
+
+715
+00:30:57,188 --> 00:30:58,890
+- Seymour: A declining
+tax base
+
+716
+00:30:58,990 --> 00:31:01,459
+due to declining property
+values in housing like this
+
+717
+00:31:01,559 --> 00:31:02,694
+in Milwaukee.
+
+718
+00:31:02,794 --> 00:31:06,397
+- Housing policy
+is education policy.
+
+719
+00:31:06,497 --> 00:31:08,766
+You go to the schools
+in your neighborhood,
+
+720
+00:31:08,866 --> 00:31:13,438
+and we tend to fund schools
+
+721
+00:31:13,538 --> 00:31:15,640
+through property taxes.
+
+722
+00:31:15,740 --> 00:31:18,376
+Better than 60%
+of Black and brown kids
+
+723
+00:31:18,476 --> 00:31:20,645
+still go
+to segregated schools.
+
+724
+00:31:20,745 --> 00:31:22,614
+- Seymour: Schools in
+the Milwaukee metro area
+
+725
+00:31:22,714 --> 00:31:24,749
+are more segregated
+for Black and white students
+
+726
+00:31:24,849 --> 00:31:27,218
+than any other metro area
+of the country.
+
+727
+00:31:27,318 --> 00:31:29,053
+That's comparing
+Milwaukee schools
+
+728
+00:31:29,153 --> 00:31:30,388
+to those
+in the surrounding counties
+
+729
+00:31:30,488 --> 00:31:33,891
+of Ozaukee, Washington,
+and Waukesha.
+
+730
+00:31:33,992 --> 00:31:36,494
+- Whatever efforts there have
+been by the federal government
+
+731
+00:31:36,594 --> 00:31:39,163
+to create integrated
+schools have not worked.
+
+732
+00:31:39,264 --> 00:31:40,565
+- There are many white children
+
+733
+00:31:40,665 --> 00:31:42,200
+who go to all-white districts,
+
+734
+00:31:42,300 --> 00:31:44,769
+and nobody says, "Oh, this is
+a segregated district."
+
+735
+00:31:44,869 --> 00:31:47,338
+They say, "This is
+a good district."
+
+736
+00:31:47,438 --> 00:31:50,341
+If you look at performance,
+
+737
+00:31:50,441 --> 00:31:51,676
+Black and brown kids
+
+738
+00:31:51,776 --> 00:31:53,177
+continue to lag.
+
+739
+00:31:53,278 --> 00:31:55,647
+- Seymour: Those students test
+below white students in math,
+
+740
+00:31:55,747 --> 00:31:57,148
+in the early grades,
+
+741
+00:31:57,248 --> 00:31:58,816
+and it's not just math.
+
+742
+00:31:58,916 --> 00:32:02,320
+- It speeds
+over a hundred miles an hour.
+
+743
+00:32:02,420 --> 00:32:03,721
+- Seymour: If there's
+one indicator
+
+744
+00:32:03,821 --> 00:32:05,490
+of how students will perform...
+
+745
+00:32:05,590 --> 00:32:07,325
+- Woman: Reading proficiency
+is important
+
+746
+00:32:07,425 --> 00:32:08,760
+across the races.
+
+747
+00:32:08,860 --> 00:32:11,562
+- Seymour: ...It's their ability
+to read by 3rd grade,
+
+748
+00:32:11,663 --> 00:32:14,032
+and state assessments show
+that just one year later
+
+749
+00:32:14,132 --> 00:32:15,433
+in the 4th grade,
+
+750
+00:32:15,533 --> 00:32:18,836
+reading scores for Black and
+Hispanic students also lag.
+
+751
+00:32:18,937 --> 00:32:20,972
+- The most revolutionary
+thing we could do
+
+752
+00:32:21,072 --> 00:32:22,907
+is teach these kids
+how to read.
+
+753
+00:32:23,007 --> 00:32:24,108
+Whoa!
+
+754
+00:32:24,208 --> 00:32:25,410
+[leaf blower humming]
+
+755
+00:32:25,510 --> 00:32:27,412
+- Seymour: But educators
+across Wisconsin are working
+
+756
+00:32:27,512 --> 00:32:29,147
+to reverse these trends.
+
+757
+00:32:29,247 --> 00:32:31,282
+At One City grade
+school in Madison,
+
+758
+00:32:31,382 --> 00:32:33,451
+the focus on reading is key.
+
+759
+00:32:33,551 --> 00:32:35,420
+- Yeah! It kind
+of continues on.
+
+760
+00:32:35,520 --> 00:32:37,221
+- Seymour: 3rd grade teacher,
+Kirsty Blattner
+
+761
+00:32:37,322 --> 00:32:39,357
+teaches reading skills
+at this public charter
+
+762
+00:32:39,457 --> 00:32:41,125
+where more than
+80% of the students
+
+763
+00:32:41,225 --> 00:32:43,928
+are Black, Hispanic,
+or multiracial.
+
+764
+00:32:44,028 --> 00:32:45,663
+Blattner is passionate
+about making sure
+
+765
+00:32:45,763 --> 00:32:48,433
+her students embrace reading.
+
+766
+00:32:48,533 --> 00:32:51,502
+- Kirsty Blattner: I have a deep
+passion for helping scholars
+
+767
+00:32:51,602 --> 00:32:53,037
+that are struggling
+academically.
+
+768
+00:32:53,137 --> 00:32:54,439
+If you have a scholar
+
+769
+00:32:54,539 --> 00:32:57,709
+that doesn't feel confident
+and comfortable with reading,
+
+770
+00:32:57,809 --> 00:33:00,078
+then they'll find other ways
+
+771
+00:33:00,178 --> 00:33:01,512
+to sort of mask that.
+
+772
+00:33:01,612 --> 00:33:03,581
+Because no one wants to be seen
+as not knowing.
+
+773
+00:33:03,681 --> 00:33:06,484
+Instead of, "I can't do this,
+<i>I can't do this yet."</i>
+
+774
+00:33:06,584 --> 00:33:08,519
+Instead of,
+"I'm not good at this."
+
+775
+00:33:08,619 --> 00:33:10,021
+<i>"What are you good at?</i>
+
+776
+00:33:10,121 --> 00:33:11,756
+<i>Would you like</i>
+<i>to be good at this?"</i>
+
+777
+00:33:11,856 --> 00:33:15,493
+- Sara Shaw: America has trouble
+talking about race, period.
+
+778
+00:33:15,593 --> 00:33:17,195
+- Seymour: Sara Shaw
+researches education
+
+779
+00:33:17,295 --> 00:33:19,897
+for a nonprofit think
+tank out of Milwaukee,
+
+780
+00:33:19,997 --> 00:33:22,233
+called the Wisconsin
+Policy Forum.
+
+781
+00:33:22,333 --> 00:33:25,470
+- There's a trope
+in literacy circles that
+
+782
+00:33:25,570 --> 00:33:28,806
+before 3rd grade, students are
+learning how to read.
+
+783
+00:33:28,906 --> 00:33:30,274
+And after 3rd grade,
+
+784
+00:33:30,375 --> 00:33:32,543
+students are
+reading to be able to learn.
+
+785
+00:33:32,643 --> 00:33:34,879
+Think of how many
+of your daily activities
+
+786
+00:33:34,979 --> 00:33:36,147
+become more difficult.
+
+787
+00:33:36,247 --> 00:33:38,216
+Everything from reading
+street signs, to menus,
+
+788
+00:33:38,316 --> 00:33:40,785
+to engaging in the legal system,
+
+789
+00:33:40,885 --> 00:33:42,687
+or going to the doctor's office.
+
+790
+00:33:42,787 --> 00:33:44,989
+- Education is the
+conduit to freedom.
+
+791
+00:33:45,089 --> 00:33:47,525
+- Seymour: From grade school
+achievement to high school
+
+792
+00:33:47,625 --> 00:33:49,861
+where one superintendent
+can boast the benefits
+
+793
+00:33:49,961 --> 00:33:51,429
+of a diverse student body.
+
+794
+00:33:51,529 --> 00:33:53,598
+- Tremayne Clardy:
+We're approximately
+35% students of color here
+
+795
+00:33:53,698 --> 00:33:54,999
+in the Verona Area
+School District.
+
+796
+00:33:55,099 --> 00:33:56,234
+We celebrate diversity here
+
+797
+00:33:56,334 --> 00:33:57,468
+in the Verona Area
+School District,
+
+798
+00:33:57,568 --> 00:34:00,471
+and we understand
+that a diverse clientele
+
+799
+00:34:00,571 --> 00:34:01,739
+in the students
+that we serve
+
+800
+00:34:01,839 --> 00:34:04,342
+allows us to be
+a better district.
+
+801
+00:34:04,442 --> 00:34:06,010
+- Seymour: Inside
+the district's signature
+
+802
+00:34:06,110 --> 00:34:10,214
+$150 million high school,
+Verona Area
+school superintendent
+
+803
+00:34:10,314 --> 00:34:11,883
+Dr. Tremayne Clardy
+is straightforward
+
+804
+00:34:11,983 --> 00:34:13,951
+about his commitment
+and obligation
+
+805
+00:34:14,051 --> 00:34:16,120
+to create equity for
+all students in his district,
+
+806
+00:34:16,220 --> 00:34:18,623
+especially those
+that are Black and brown.
+
+807
+00:34:18,723 --> 00:34:20,858
+- It is our responsibility
+to move barriers
+
+808
+00:34:20,958 --> 00:34:22,860
+but never, never
+lowering expectations.
+
+809
+00:34:22,960 --> 00:34:24,695
+- Seymour: While recent
+statewide data
+
+810
+00:34:24,796 --> 00:34:26,464
+shows a gap
+in the graduation rates
+
+811
+00:34:26,564 --> 00:34:28,466
+of Black and brown students
+compared to white students,
+
+812
+00:34:28,566 --> 00:34:30,401
+Dr. Clardy and other educators
+
+813
+00:34:30,501 --> 00:34:32,270
+believe the difference in
+achievement
+
+814
+00:34:32,370 --> 00:34:33,504
+has less to do with performance,
+
+815
+00:34:33,604 --> 00:34:35,506
+and more to do
+with something else.
+
+816
+00:34:35,606 --> 00:34:36,674
+- It's opportunity.
+
+817
+00:34:36,774 --> 00:34:37,975
+It's definitely not skill.
+
+818
+00:34:38,075 --> 00:34:39,544
+It's not intellect.
+
+819
+00:34:39,644 --> 00:34:41,946
+There's not any other
+internal barrier
+
+820
+00:34:42,046 --> 00:34:43,748
+on behalf of
+our Black and brown students.
+
+821
+00:34:43,848 --> 00:34:45,249
+It is purely about access.
+
+822
+00:34:45,349 --> 00:34:48,085
+- Seymour: Opportunity and
+access are why this school
+
+823
+00:34:48,186 --> 00:34:52,457
+has windows in place of walls,
+and wide-open common spaces.
+
+824
+00:34:52,557 --> 00:34:54,559
+- We are modeling, you know,
+other students seeing
+
+825
+00:34:54,659 --> 00:34:55,993
+that collaborative process.
+
+826
+00:34:56,093 --> 00:34:57,695
+We set up our
+furniture that way.
+
+827
+00:34:57,795 --> 00:34:59,297
+We set up the classroom
+structure that day,
+
+828
+00:34:59,397 --> 00:35:01,833
+because you know the power
+of peer-to-peer interaction,
+
+829
+00:35:01,933 --> 00:35:04,302
+and what that means
+to strengthening education.
+
+830
+00:35:04,402 --> 00:35:06,237
+- Carri: What is that thing
+that's in you?
+
+831
+00:35:06,337 --> 00:35:08,606
+- Seymour: Meet guidance
+counselor Carri Hale.
+
+832
+00:35:08,706 --> 00:35:09,774
+- There's no typical day
+
+833
+00:35:09,874 --> 00:35:11,476
+in the world
+of a high school counselor.
+
+834
+00:35:11,576 --> 00:35:14,612
+- Seymour: In the spirit
+of strengthening education,
+
+835
+00:35:14,712 --> 00:35:16,814
+in 2018, the district sent her,
+and every other teacher
+
+836
+00:35:16,914 --> 00:35:18,116
+to the Nehemiah Justified Anger
+
+837
+00:35:18,216 --> 00:35:20,151
+"Black History
+for a New Day" course.
+
+838
+00:35:20,251 --> 00:35:23,754
+- We really had to get
+to the root and heart
+
+839
+00:35:23,855 --> 00:35:26,090
+of the history of the systems
+that have caused
+
+840
+00:35:26,190 --> 00:35:27,625
+barriers that
+we're trying to dismantle.
+
+841
+00:35:27,725 --> 00:35:28,793
+- Seymour: For Carri Hale...
+
+842
+00:35:28,893 --> 00:35:29,994
+- It just fed me.
+
+843
+00:35:30,094 --> 00:35:31,796
+- Seymour: ...the course
+has been life changing.
+
+844
+00:35:31,896 --> 00:35:34,265
+- It's just grown in me
+over the years,
+
+845
+00:35:34,365 --> 00:35:36,868
+and I realized at that time,
+there was so much I didn't know.
+
+846
+00:35:36,968 --> 00:35:39,704
+It benefits me as an educator
+so that when I'm working
+
+847
+00:35:39,804 --> 00:35:41,305
+with a student
+who doesn't look like me
+
+848
+00:35:41,405 --> 00:35:43,274
+or their family
+speaks another language,
+
+849
+00:35:43,374 --> 00:35:44,542
+whatever it might be,
+
+850
+00:35:44,642 --> 00:35:46,511
+that I can
+respect them and value them,
+
+851
+00:35:46,611 --> 00:35:48,513
+and see them, and honor them
+for who they are
+
+852
+00:35:48,613 --> 00:35:49,747
+in this space we're in.
+
+853
+00:35:49,847 --> 00:35:51,149
+- Gerald Montgomery:
+Well, I definitely struggled
+
+854
+00:35:51,249 --> 00:35:53,518
+trying to figure out who I was,
+just like everybody else.
+
+855
+00:35:53,618 --> 00:35:55,586
+- Seymour: Senior Gerald
+Montgomery says attending
+
+856
+00:35:55,686 --> 00:35:56,988
+this diverse high school
+
+857
+00:35:57,088 --> 00:35:59,090
+has made him more
+culturally aware than ever.
+
+858
+00:35:59,190 --> 00:36:01,692
+- When I came here, it was
+kind of like a cultural shock,
+
+859
+00:36:01,792 --> 00:36:04,896
+seeing not too many faces
+looking like me.
+
+860
+00:36:04,996 --> 00:36:06,964
+- Seymour: It's one of
+the reasons Gerald got involved
+
+861
+00:36:07,064 --> 00:36:08,799
+with the school's Black
+student union group...
+
+862
+00:36:08,900 --> 00:36:11,402
+- It's just more of, like,
+celebrating Black culture.
+
+863
+00:36:11,502 --> 00:36:12,904
+- Seymour: ...which anyone
+can join.
+
+864
+00:36:13,004 --> 00:36:16,240
+- The first BSU year, it was,
+like, small, like, 10 people,
+
+865
+00:36:16,340 --> 00:36:19,443
+when I was a freshman,
+and now it's like 80.
+
+866
+00:36:19,544 --> 00:36:22,180
+And just seeing like that
+group of Black folks around me,
+
+867
+00:36:22,280 --> 00:36:25,249
+I feel like that really helps
+keeping, like, that balance
+
+868
+00:36:25,349 --> 00:36:27,652
+of me going through school
+and everyday life.
+
+869
+00:36:27,752 --> 00:36:29,654
+- Seymour: Gerald says
+he plans to go to college.
+
+870
+00:36:29,754 --> 00:36:32,323
+If he goes to a University
+of Wisconsin school,
+
+871
+00:36:32,423 --> 00:36:34,859
+he'll be one of
+a few Black students doing so.
+
+872
+00:36:34,959 --> 00:36:37,562
+Enrollment numbers
+show that in 1975,
+
+873
+00:36:37,662 --> 00:36:40,298
+just 2.5% of students
+were Black.
+
+874
+00:36:40,398 --> 00:36:43,034
+Nearly 50 years later,
+their numbers in 2022
+
+875
+00:36:43,134 --> 00:36:46,737
+still make up just
+2.9% of enrollment law.
+
+876
+00:36:46,837 --> 00:36:48,573
+While Professor Ion Meyn
+believes the numbers
+
+877
+00:36:48,673 --> 00:36:49,840
+should mirror the demographics
+
+878
+00:36:49,941 --> 00:36:53,444
+of the nation's Black population
+of about 14%.
+
+879
+00:36:53,544 --> 00:36:56,681
+- If that gets to 3%,
+is that progress?
+
+880
+00:36:56,781 --> 00:37:00,017
+No.
+
+881
+00:37:00,117 --> 00:37:01,752
+We're not close to progress.
+
+882
+00:37:01,852 --> 00:37:04,722
+We're not close to even
+reckoning with our problem.
+
+883
+00:37:04,822 --> 00:37:07,625
+- Seymour: The UW System lists
+diversity as a core value,
+
+884
+00:37:07,725 --> 00:37:09,527
+and its five-year plan calls
+
+885
+00:37:09,627 --> 00:37:14,599
+for boosting African American
+enrollment to 15% by 2028.
+
+886
+00:37:14,699 --> 00:37:17,535
+- Dr. Equan Burrows:
+College is a aspiration
+
+887
+00:37:17,635 --> 00:37:20,238
+that is not afforded to all.
+
+888
+00:37:20,338 --> 00:37:22,540
+It's our honor to serve
+
+889
+00:37:22,640 --> 00:37:26,811
+and be one of the only
+majority-minority institutions
+
+890
+00:37:26,911 --> 00:37:28,613
+in the state of Wisconsin.
+
+891
+00:37:28,713 --> 00:37:30,748
+- Seymour: Dr. Equan Burrows
+is the dean of students
+
+892
+00:37:30,848 --> 00:37:32,817
+at Milwaukee Area
+Technical College,
+
+893
+00:37:32,917 --> 00:37:35,319
+where more than half
+the full-time student population
+
+894
+00:37:35,419 --> 00:37:36,988
+are minorities.
+
+895
+00:37:37,088 --> 00:37:39,624
+- It's important that we
+level that playing field.
+
+896
+00:37:39,724 --> 00:37:41,892
+Look forward to
+being the mentors.
+
+897
+00:37:41,993 --> 00:37:43,494
+- Seymour: Dr. Burrows
+runs a mentoring program
+
+898
+00:37:43,594 --> 00:37:44,962
+with about
+a hundred Black male students
+
+899
+00:37:45,062 --> 00:37:46,764
+called
+the Men of Color Initiative.
+
+900
+00:37:46,864 --> 00:37:49,767
+- The goals are
+to educate and empower students.
+
+901
+00:37:49,867 --> 00:37:51,802
+- Seymour: The program
+hopes to give students
+
+902
+00:37:51,902 --> 00:37:54,272
+like Jeremiah Crawford a
+better chance to finish college
+
+903
+00:37:54,372 --> 00:37:56,274
+and keep pace
+with other students
+
+904
+00:37:56,374 --> 00:37:57,942
+who eventually
+gain their bachelor's degree.
+
+905
+00:37:58,042 --> 00:37:59,176
+- Just kind of depends on...
+
+906
+00:37:59,276 --> 00:38:01,045
+- Jeremiah: I've always wanted
+to go to college.
+
+907
+00:38:01,145 --> 00:38:03,547
+My home life was a shambles.
+
+908
+00:38:03,648 --> 00:38:05,983
+It was rough
+having a father on drugs.
+
+909
+00:38:06,083 --> 00:38:07,385
+- Seymour: If that
+wasn't enough.
+
+910
+00:38:07,485 --> 00:38:09,654
+- Jeremiah Crawford: High school
+was a point where I started
+
+911
+00:38:09,754 --> 00:38:11,989
+to retreat into myself.
+
+912
+00:38:12,089 --> 00:38:13,290
+- Seymour: Jeremiah
+has something else
+
+913
+00:38:13,391 --> 00:38:15,226
+that makes learning and life
+more difficult.
+
+914
+00:38:15,326 --> 00:38:17,028
+- Jeremiah: My sickle cell
+stood in the way.
+
+915
+00:38:17,128 --> 00:38:18,629
+- Seymour: He copes
+with the blood disorder
+
+916
+00:38:18,729 --> 00:38:20,097
+sickle cell anemia.
+
+917
+00:38:20,197 --> 00:38:22,700
+- The last thing that you
+wanna do is pick up a book,
+
+918
+00:38:22,800 --> 00:38:24,502
+and my illness
+would just take over.
+
+919
+00:38:24,602 --> 00:38:27,571
+The Men of Color give us
+an opportunity to meet,
+
+920
+00:38:27,672 --> 00:38:30,041
+and share our emotions
+and our feelings,
+
+921
+00:38:30,141 --> 00:38:31,375
+and struggles we're having.
+
+922
+00:38:31,475 --> 00:38:33,177
+- Seymour: When it comes to
+reading...
+
+923
+00:38:33,277 --> 00:38:35,780
+- It's a skill that
+a lot of people are missing
+
+924
+00:38:35,880 --> 00:38:37,214
+in this day and age.
+
+925
+00:38:37,314 --> 00:38:39,150
+- Seymour: Jeremiah
+knows its importance.
+
+926
+00:38:39,250 --> 00:38:40,384
+Every day he says he does...
+
+927
+00:38:40,484 --> 00:38:42,920
+- About an hour to two hours
+of reading.
+
+928
+00:38:43,020 --> 00:38:45,156
+I would set an alarm
+for 15 minutes.
+
+929
+00:38:45,256 --> 00:38:47,858
+Read, stop reading,
+take a break.
+
+930
+00:38:47,958 --> 00:38:50,494
+- Seymour:
+He agrees with experts
+like Dr. Ladson-Billings
+
+931
+00:38:50,594 --> 00:38:53,431
+who say, reading about
+things you like
+
+932
+00:38:53,531 --> 00:38:54,932
+organically leads
+to more reading.
+
+933
+00:38:55,032 --> 00:38:57,268
+- If you like self-help books,
+you should look for that.
+
+934
+00:38:57,368 --> 00:38:59,470
+If you want to learn
+how to work on a car,
+
+935
+00:38:59,570 --> 00:39:00,871
+you should read
+those type of books.
+
+936
+00:39:00,971 --> 00:39:02,673
+- I think that's really good;
+I liked it.
+
+937
+00:39:02,773 --> 00:39:04,341
+- Seymour: Hitting the books
+is often new
+
+938
+00:39:04,442 --> 00:39:07,111
+for a population
+that schools can leave behind.
+
+939
+00:39:07,211 --> 00:39:10,214
+People whose incarceration
+cut learning short.
+
+940
+00:39:10,314 --> 00:39:12,116
+An innovative program
+hopes to change that.
+
+941
+00:39:12,216 --> 00:39:13,784
+- There are many,
+many justifications
+
+942
+00:39:13,884 --> 00:39:15,820
+for higher education in prison.
+
+943
+00:39:15,920 --> 00:39:17,922
+- You opened up a really
+important conversation.
+
+944
+00:39:18,022 --> 00:39:20,091
+- Seymour: This college
+classroom is inside a prison.
+
+945
+00:39:20,191 --> 00:39:22,993
+Odyssey Beyond Bars
+conducts this college-level
+
+946
+00:39:23,094 --> 00:39:25,596
+English composition course
+at Racine Correctional
+
+947
+00:39:25,696 --> 00:39:27,631
+and three other prisons
+across the state,
+
+948
+00:39:27,732 --> 00:39:30,134
+on behalf
+of the University of Wisconsin.
+
+949
+00:39:30,234 --> 00:39:32,136
+- Peter: It transforms
+how they look at their lives.
+
+950
+00:39:32,236 --> 00:39:34,772
+Virtually all of our students
+have reported to us
+
+951
+00:39:34,872 --> 00:39:36,507
+at the end of the class
+
+952
+00:39:36,607 --> 00:39:37,975
+that the
+experience in Odyssey
+
+953
+00:39:38,075 --> 00:39:40,344
+has made them want to
+take more college classes.
+
+954
+00:39:40,444 --> 00:39:41,946
+There are people in prison
+
+955
+00:39:42,046 --> 00:39:45,182
+who look around and think,
+
+956
+00:39:45,282 --> 00:39:47,418
+"I don't ever want
+to be back here again,
+
+957
+00:39:47,518 --> 00:39:50,855
+"and I want to do something
+about my life
+
+958
+00:39:50,955 --> 00:39:52,556
+that ensures that I don't."
+
+959
+00:39:52,656 --> 00:39:55,192
+- I gave the, quote
+commencement speech
+
+960
+00:39:55,292 --> 00:39:57,394
+at Oakwood Correctional Center.
+
+961
+00:39:57,495 --> 00:39:59,663
+- Seymour: Each time,
+Dr. Ladson-Billing says,
+
+962
+00:39:59,764 --> 00:40:01,465
+she'd ask one question.
+
+963
+00:40:01,565 --> 00:40:06,270
+- "Raise your hand
+if you were ever suspended?"
+
+964
+00:40:06,370 --> 00:40:11,442
+I've never had less than
+100% of the hands go up.
+
+965
+00:40:13,778 --> 00:40:17,181
+[gentle poignant music]
+
+966
+00:40:19,016 --> 00:40:20,785
+- Seymour: Suspensions
+and expulsions from high school
+
+967
+00:40:20,885 --> 00:40:22,286
+can lead to what
+has been called,
+
+968
+00:40:22,386 --> 00:40:24,088
+"the school-to-prison pipeline,"
+
+969
+00:40:24,188 --> 00:40:26,290
+and at the very least,
+disrupt graduation,
+
+970
+00:40:26,390 --> 00:40:27,825
+and college attainment.
+
+971
+00:40:27,925 --> 00:40:30,795
+- Now the prisons
+are having to go back and say,
+
+972
+00:40:30,895 --> 00:40:33,764
+"Listen, let's make sure
+you get the education
+
+973
+00:40:33,864 --> 00:40:35,232
+you should have gotten."
+
+974
+00:40:35,332 --> 00:40:38,102
+- Seymour: If fixing
+the opportunity gap
+
+975
+00:40:38,202 --> 00:40:40,104
+for Black and brown students
+is a puzzle,
+
+976
+00:40:40,204 --> 00:40:41,939
+another important piece of it
+
+977
+00:40:42,039 --> 00:40:43,274
+is the shortage
+of minority teachers.
+
+978
+00:40:43,374 --> 00:40:45,309
+- They talked about
+how my dad would move out,
+
+979
+00:40:45,409 --> 00:40:46,577
+and how me and my sister...
+
+980
+00:40:46,677 --> 00:40:49,480
+- Our students want and deserve
+to see someone
+
+981
+00:40:49,580 --> 00:40:51,348
+that looks like them.
+
+982
+00:40:51,448 --> 00:40:53,818
+- Seymour: For his part,
+Superintendent Clardy is proud
+
+983
+00:40:53,918 --> 00:40:56,287
+of his efforts in his district
+to diversify its staff
+
+984
+00:40:56,387 --> 00:40:59,457
+with people like Kabby Hong,
+Teacher of the Year.
+
+985
+00:40:59,557 --> 00:41:01,592
+- And then, if you look
+at this paragraph.
+
+986
+00:41:01,692 --> 00:41:05,196
+For so many kids of color,
+
+987
+00:41:05,296 --> 00:41:06,363
+they've never had
+
+988
+00:41:06,464 --> 00:41:08,732
+a teacher of color.
+
+989
+00:41:08,833 --> 00:41:11,202
+A lot of the university programs
+are not diverse.
+
+990
+00:41:11,302 --> 00:41:14,505
+So if your feeder pool
+of teacher applicants
+
+991
+00:41:14,605 --> 00:41:15,706
+is not diverse,
+
+992
+00:41:15,806 --> 00:41:17,174
+then, of course,
+you're not gonna have
+
+993
+00:41:17,274 --> 00:41:19,143
+a diverse
+teaching workforce.
+
+994
+00:41:19,243 --> 00:41:22,313
+- Seymour: In 2020, researchers
+at the Wisconsin Policy Forum
+
+995
+00:41:22,413 --> 00:41:25,049
+took an extensive look
+into the racial diversity
+
+996
+00:41:25,149 --> 00:41:27,985
+of Wisconsin teachers, and
+the student-to-teacher pipeline.
+
+997
+00:41:28,085 --> 00:41:29,720
+The takeaway...
+- I want you to...
+
+998
+00:41:29,820 --> 00:41:32,256
+- Sara: [exhaling]
+We have a lot more work to do.
+
+999
+00:41:32,356 --> 00:41:33,791
+- Seymour: Shaw says, ideally...
+
+1000
+00:41:33,891 --> 00:41:36,427
+- That the diversity of the
+student body would be reflected
+
+1001
+00:41:36,527 --> 00:41:39,129
+in the diversity of
+the teacher population.
+
+1002
+00:41:39,230 --> 00:41:41,699
+- Seymour: While almost one
+third of students in Wisconsin
+
+1003
+00:41:41,799 --> 00:41:44,969
+are students of color, only
+about 6% of their teachers are,
+
+1004
+00:41:45,069 --> 00:41:47,238
+and many don't stay.
+
+1005
+00:41:47,338 --> 00:41:49,573
+- Teachers of color who come
+into the workforce are leaving
+
+1006
+00:41:49,673 --> 00:41:51,909
+at a faster rate
+than our white teachers.
+
+1007
+00:41:52,009 --> 00:41:53,244
+- Okay?
+
+1008
+00:41:53,344 --> 00:41:55,412
+- Seymour: Many educators
+say a diverse teaching staff
+
+1009
+00:41:55,513 --> 00:41:58,415
+positively impacts all students
+in a lot of different ways.
+
+1010
+00:41:58,515 --> 00:42:01,118
+- We see positive impacts
+across everything
+
+1011
+00:42:01,218 --> 00:42:02,820
+from student motivation
+
+1012
+00:42:02,920 --> 00:42:06,490
+to strong student-teacher
+relationships,
+
+1013
+00:42:06,590 --> 00:42:10,828
+to absenteeism, graduation rates
+and going on to college.
+
+1014
+00:42:10,928 --> 00:42:13,931
+- When you look
+at the educational inequities,
+
+1015
+00:42:14,031 --> 00:42:16,333
+I think it is
+just intrinsically tied
+
+1016
+00:42:16,433 --> 00:42:18,535
+to the inequities
+that are in society,
+
+1017
+00:42:18,636 --> 00:42:20,404
+but it's gonna take
+policy changes--
+
+1018
+00:42:20,504 --> 00:42:21,572
+not just talk.
+
+1019
+00:42:21,672 --> 00:42:24,041
+- For his part,
+Verona Superintendent Clardy
+
+1020
+00:42:24,141 --> 00:42:26,810
+is moving beyond talking
+and taking action.
+
+1021
+00:42:26,911 --> 00:42:28,479
+- I'm not a worrier;
+I'm a doer.
+
+1022
+00:42:28,579 --> 00:42:30,514
+And so we're about
+doing the work.
+
+1023
+00:42:32,216 --> 00:42:33,284
+- We continue our reporting
+
+1024
+00:42:33,384 --> 00:42:34,652
+on race and education
+
+1025
+00:42:34,752 --> 00:42:36,787
+in the state of Wisconsin
+here from the campus
+
+1026
+00:42:36,887 --> 00:42:38,455
+of the University of Wisconsin
+in Madison.
+
+1027
+00:42:38,555 --> 00:42:39,790
+Here to continue
+the conversation,
+
+1028
+00:42:39,890 --> 00:42:41,392
+we're joined by Dr. Alex Gee
+
+1029
+00:42:41,492 --> 00:42:44,361
+from the Nehemiah Center
+for Urban Leadership
+and Development.
+
+1030
+00:42:44,461 --> 00:42:47,164
+Mr. Kaleem Caire, Superintendent
+of One City Schools
+
+1031
+00:42:47,264 --> 00:42:48,532
+here in Madison,
+
+1032
+00:42:48,632 --> 00:42:50,935
+and Dr. Courtney Bell,
+who is the director
+
+1033
+00:42:51,035 --> 00:42:53,203
+of the Wisconsin Center
+for Educational Research.
+
+1034
+00:42:53,304 --> 00:42:56,307
+As I've traveled and talked
+to folks across the state
+
+1035
+00:42:56,407 --> 00:42:57,975
+about this issue,
+
+1036
+00:42:58,075 --> 00:42:59,977
+I get the sense
+that it's a very touchy subject.
+
+1037
+00:43:00,077 --> 00:43:01,412
+Is there something to that?
+
+1038
+00:43:01,512 --> 00:43:03,948
+- Race is a touchy subject
+in the United States.
+
+1039
+00:43:04,048 --> 00:43:07,885
+I think, when we think
+about systemic racism,
+
+1040
+00:43:07,985 --> 00:43:10,254
+which exists in education,
+
+1041
+00:43:10,354 --> 00:43:12,723
+we think about these sort
+of interlocking layers
+
+1042
+00:43:12,823 --> 00:43:14,091
+of systems and policies, right?
+
+1043
+00:43:14,191 --> 00:43:15,893
+So, you only need
+to think about
+
+1044
+00:43:15,993 --> 00:43:17,728
+how do we draw
+the district boundary,
+
+1045
+00:43:17,828 --> 00:43:19,697
+and the way that interacts
+with the neighborhoods,
+
+1046
+00:43:19,797 --> 00:43:22,933
+the neighborhood
+attendance zone,
+
+1047
+00:43:23,033 --> 00:43:25,803
+the teachers
+the school can attract,
+
+1048
+00:43:25,903 --> 00:43:28,272
+the outcomes that then wind up
+in that neighborhood,
+
+1049
+00:43:28,372 --> 00:43:29,773
+that those
+are interlocking systems.
+
+1050
+00:43:29,873 --> 00:43:34,745
+So, it is contentious, I think
+partly because people do care,
+
+1051
+00:43:34,845 --> 00:43:36,547
+but the persistent inequalities
+are hard to look at
+
+1052
+00:43:36,647 --> 00:43:37,881
+in this state,
+in particular.
+
+1053
+00:43:37,982 --> 00:43:40,084
+- Dr. Gee, why are people
+afraid to talk about this?
+
+1054
+00:43:40,184 --> 00:43:41,752
+- Because I think
+it's difficult
+
+1055
+00:43:41,852 --> 00:43:43,220
+to face up to the culpability.
+
+1056
+00:43:43,320 --> 00:43:46,890
+We like to quote statistics,
+but we don't really want
+
+1057
+00:43:46,991 --> 00:43:48,926
+to look at our ownership
+in the problem
+
+1058
+00:43:49,026 --> 00:43:50,928
+or why we've allowed
+it to persist.
+
+1059
+00:43:51,028 --> 00:43:54,999
+In educational services systems,
+
+1060
+00:43:55,099 --> 00:43:57,201
+we want to fight
+against racism,
+
+1061
+00:43:57,301 --> 00:43:59,303
+but when we don't
+properly address it,
+
+1062
+00:43:59,403 --> 00:44:01,171
+the educational systems
+themselves
+
+1063
+00:44:01,271 --> 00:44:02,840
+become breeding grounds
+for racism.
+
+1064
+00:44:02,940 --> 00:44:05,709
+And I think we just like
+to pass the buck
+
+1065
+00:44:05,809 --> 00:44:08,545
+to someone else without
+taking full responsibility.
+
+1066
+00:44:08,645 --> 00:44:11,315
+- I think they're both
+absolutely spot on,
+
+1067
+00:44:11,415 --> 00:44:14,118
+but I also think that
+we have divorced ourselves
+
+1068
+00:44:14,218 --> 00:44:16,553
+from the problem.
+
+1069
+00:44:16,653 --> 00:44:19,857
+That it is not only something
+that I'm embarrassed
+
+1070
+00:44:19,957 --> 00:44:21,658
+or don't want to be culpable in,
+
+1071
+00:44:21,759 --> 00:44:26,764
+but it's been persistent
+for so long,
+
+1072
+00:44:27,765 --> 00:44:30,300
+and if I know about it,
+I'm tired of hearing of it,
+
+1073
+00:44:30,401 --> 00:44:32,336
+and so, it brings me down.
+
+1074
+00:44:32,436 --> 00:44:33,937
+I've heard people say that,
+like,
+
+1075
+00:44:34,038 --> 00:44:37,174
+"I can't focus on the problem
+'cause it just brings me down.
+
+1076
+00:44:37,274 --> 00:44:38,575
+"'Cause it's like
+we've not solved it,
+
+1077
+00:44:38,676 --> 00:44:39,977
+it's not gonna be solved."
+
+1078
+00:44:40,077 --> 00:44:42,012
+And so, I think
+there's a lot of hopelessness.
+
+1079
+00:44:42,112 --> 00:44:45,749
+I also think that we also
+live in a state that,
+
+1080
+00:44:45,849 --> 00:44:48,185
+by and large, has been
+privileged for a very long time,
+
+1081
+00:44:48,285 --> 00:44:50,354
+particularly in the area
+where we are in Madison.
+
+1082
+00:44:50,454 --> 00:44:53,457
+And so, when you're privileged,
+and things are going okay,
+
+1083
+00:44:53,557 --> 00:44:56,060
+and you don't have to
+focus on the issue,
+
+1084
+00:44:56,160 --> 00:44:58,395
+you act like it doesn't exist.
+
+1085
+00:44:58,495 --> 00:45:00,197
+- But this lack of success
+that we're seeing,
+
+1086
+00:45:00,297 --> 00:45:02,933
+is it more to blame
+on the teachers,
+
+1087
+00:45:03,033 --> 00:45:05,502
+or is it more to blame
+on students?
+
+1088
+00:45:05,602 --> 00:45:09,173
+- I think there's enough blame
+to go around, actually.
+
+1089
+00:45:09,273 --> 00:45:12,443
+But I think, if we ignore
+the systemic issues,
+
+1090
+00:45:12,543 --> 00:45:17,147
+and only point fingers to the
+parents, the students, teachers,
+
+1091
+00:45:17,247 --> 00:45:18,649
+not look
+at the larger issue,
+
+1092
+00:45:18,749 --> 00:45:21,985
+I think we continue just
+to kick the can down the road.
+
+1093
+00:45:22,086 --> 00:45:25,923
+And so, I think we have to
+look at really how we got here.
+
+1094
+00:45:26,023 --> 00:45:28,759
+I think what makes it
+even more difficult is
+
+1095
+00:45:28,859 --> 00:45:31,428
+that education has been deemed
+the great equalizer.
+
+1096
+00:45:31,528 --> 00:45:33,997
+Education is what brings you
+into the mainstream,
+
+1097
+00:45:34,098 --> 00:45:35,766
+and it keeps you from being
+discriminated against.
+
+1098
+00:45:35,866 --> 00:45:37,301
+It keeps you from being poor.
+
+1099
+00:45:37,401 --> 00:45:39,470
+And when that system
+that's meant to elevate us
+
+1100
+00:45:39,570 --> 00:45:41,004
+is keeping certain people down
+
+1101
+00:45:41,105 --> 00:45:43,207
+it's the antithesis
+to what we think
+
+1102
+00:45:43,307 --> 00:45:44,675
+of when we think
+about education.
+
+1103
+00:45:44,775 --> 00:45:46,076
+And then,
+we have to really begin
+
+1104
+00:45:46,176 --> 00:45:47,845
+to ask ourselves
+real tough questions.
+
+1105
+00:45:47,945 --> 00:45:49,680
+But we're trying
+to educate children
+
+1106
+00:45:49,780 --> 00:45:51,749
+in a system, in a world,
+in a reality
+
+1107
+00:45:51,849 --> 00:45:54,751
+where there's
+so much brokenness and pain,
+
+1108
+00:45:54,852 --> 00:45:56,386
+and disregard
+for who they are,
+
+1109
+00:45:56,487 --> 00:45:58,222
+their pain, and their culture.
+
+1110
+00:45:58,322 --> 00:46:00,224
+So, I think we really need
+an overhaul
+
+1111
+00:46:00,324 --> 00:46:02,593
+in how we even look at
+what education means for us.
+
+1112
+00:46:02,693 --> 00:46:05,462
+- And we know a lot of times
+we find solutions looking
+
+1113
+00:46:05,562 --> 00:46:07,197
+at other communities,
+other school districts,
+
+1114
+00:46:07,297 --> 00:46:08,765
+things like that.
+
+1115
+00:46:08,866 --> 00:46:13,570
+Dr. Bell, we know you work
+across the world, the country,
+
+1116
+00:46:13,670 --> 00:46:15,139
+looking at different ways
+people do research
+
+1117
+00:46:15,239 --> 00:46:16,807
+to solve these kinds of issues.
+
+1118
+00:46:16,907 --> 00:46:19,143
+Is there any district
+out there anywhere
+
+1119
+00:46:19,243 --> 00:46:23,547
+that's doing things well in
+terms of addressing these issues
+
+1120
+00:46:23,647 --> 00:46:25,783
+with Black and brown
+students falling behind?
+
+1121
+00:46:25,883 --> 00:46:27,918
+- You know there
+are success cases.
+
+1122
+00:46:28,018 --> 00:46:32,156
+My colleague
+Gudiel R. Crosthwaite
+is the superintendent
+
+1123
+00:46:32,256 --> 00:46:35,926
+in Lynwood Unified,
+which is in LA.
+
+1124
+00:46:36,026 --> 00:46:38,095
+They have
+community-based schools.
+
+1125
+00:46:38,195 --> 00:46:42,132
+They have colleagues of color,
+professionals of color
+
+1126
+00:46:42,232 --> 00:46:43,967
+in those school buildings.
+
+1127
+00:46:44,067 --> 00:46:47,604
+Not <i>only</i> colleagues of color,
+but some.
+
+1128
+00:46:47,704 --> 00:46:49,406
+They are committed.
+
+1129
+00:46:49,506 --> 00:46:51,475
+They believe
+that all those kids can learn.
+
+1130
+00:46:51,575 --> 00:46:53,844
+They have tons of AP courses
+in those high schools.
+
+1131
+00:46:53,944 --> 00:46:56,647
+They are starting
+with early Pre-K.
+
+1132
+00:46:56,747 --> 00:46:58,882
+And so, they hold them tight,
+
+1133
+00:46:58,982 --> 00:47:00,617
+and they treat them
+with dignity,
+
+1134
+00:47:00,717 --> 00:47:03,120
+and those families with
+dignity the whole way up.
+
+1135
+00:47:03,220 --> 00:47:04,988
+- Now Kaleem, you've built
+a pretty unique environment
+
+1136
+00:47:05,088 --> 00:47:06,190
+in One City.
+
+1137
+00:47:06,290 --> 00:47:08,125
+What are some of the things
+that you're doing
+
+1138
+00:47:08,225 --> 00:47:10,027
+that you feel like
+other districts can learn from?
+
+1139
+00:47:10,127 --> 00:47:11,528
+- Well, there's
+quite a few things.
+
+1140
+00:47:11,628 --> 00:47:14,064
+First and foremost, it's
+the number of our young people
+
+1141
+00:47:14,164 --> 00:47:17,601
+that are coming to us who
+are so far behind academically.
+
+1142
+00:47:17,701 --> 00:47:19,469
+Doesn't matter
+the grade level that they're at,
+
+1143
+00:47:19,570 --> 00:47:20,837
+but it's even more depressing
+
+1144
+00:47:20,938 --> 00:47:23,941
+when they come to you in 9th
+and 10th grade and who have a...
+
+1145
+00:47:24,041 --> 00:47:26,677
+We have a third of our kids
+are at the--
+
+1146
+00:47:26,777 --> 00:47:29,613
+somewhere between 1st and 4th
+grade level in math and reading.
+
+1147
+00:47:29,713 --> 00:47:32,516
+It's like you just pass them
+along to 9th and 10th grade
+
+1148
+00:47:32,616 --> 00:47:35,819
+without intervening to address
+their real core challenges.
+
+1149
+00:47:35,919 --> 00:47:38,689
+First six to eight weeks,
+we get to know our kids.
+
+1150
+00:47:38,789 --> 00:47:40,891
+Then we pivot
+'cause we see where they're at.
+
+1151
+00:47:40,991 --> 00:47:42,559
+We test 'em, we look
+at what they're,
+
+1152
+00:47:42,659 --> 00:47:44,194
+how they interact in school,
+
+1153
+00:47:44,294 --> 00:47:46,296
+how they show up
+as students every day.
+
+1154
+00:47:46,396 --> 00:47:49,233
+And two hours in the morning
+students are in math.
+
+1155
+00:47:49,333 --> 00:47:51,702
+Two hours in the afternoon,
+they're in language arts,
+
+1156
+00:47:51,802 --> 00:47:53,337
+and it's not just
+instruction all day.
+
+1157
+00:47:53,437 --> 00:47:55,672
+The first part of that
+is instruction at their level.
+
+1158
+00:47:55,772 --> 00:47:57,874
+And then we bring in tutors
+that we've trained.
+
+1159
+00:47:57,975 --> 00:48:00,010
+We've trained
+over 50 tutors to come in,
+
+1160
+00:48:00,110 --> 00:48:02,779
+and work with them one-on-one,
+no more than one-on-two
+
+1161
+00:48:02,879 --> 00:48:05,048
+to help them
+to get up to grade levels.
+
+1162
+00:48:05,148 --> 00:48:08,819
+So we have a personalized
+learning environment for them
+
+1163
+00:48:08,919 --> 00:48:10,320
+so we can move them forward.
+
+1164
+00:48:10,420 --> 00:48:12,623
+So we won't be passing
+kids in our school forward
+
+1165
+00:48:12,723 --> 00:48:14,925
+to 9th and 10th grade
+who aren't ready to be there.
+
+1166
+00:48:15,025 --> 00:48:18,228
+- Dr. Gee, you've got one
+superpower I'm gonna give you
+
+1167
+00:48:18,328 --> 00:48:19,630
+to fix this problem.
+
+1168
+00:48:19,730 --> 00:48:21,098
+What are you gonna do with it?
+
+1169
+00:48:21,198 --> 00:48:23,400
+- We've got to really embed
+the importance
+
+1170
+00:48:23,500 --> 00:48:24,901
+of helping students to...
+
+1171
+00:48:25,002 --> 00:48:26,770
+and I'll speak specifically
+to our work
+
+1172
+00:48:26,870 --> 00:48:29,773
+with African American children
+
+1173
+00:48:29,873 --> 00:48:32,776
+with really understanding
+and appreciating the culture.
+
+1174
+00:48:32,876 --> 00:48:35,579
+You know, if we were to
+go back in time 60 years ago,
+
+1175
+00:48:35,679 --> 00:48:37,314
+we would not be having
+this conversation.
+
+1176
+00:48:37,414 --> 00:48:39,116
+Black people were going to
+
+1177
+00:48:39,216 --> 00:48:41,518
+historically Black
+colleges and universities.
+
+1178
+00:48:41,618 --> 00:48:43,854
+Building historically Black
+colleges and universities,
+
+1179
+00:48:43,954 --> 00:48:46,256
+building churches
+and businesses,
+
+1180
+00:48:46,356 --> 00:48:49,593
+highly successful educationally
+with integration.
+
+1181
+00:48:49,693 --> 00:48:50,994
+And one of my mentors,
+
+1182
+00:48:51,094 --> 00:48:52,596
+and she probably
+has mentored all of us,
+
+1183
+00:48:52,696 --> 00:48:53,997
+Dr. Gloria
+Ladson-Billings has always said,
+
+1184
+00:48:54,097 --> 00:48:55,966
+"But, Alex, remember,
+with integration,
+
+1185
+00:48:56,066 --> 00:48:58,735
+30,000 Black teachers
+lost their jobs
+
+1186
+00:48:58,835 --> 00:49:01,672
+'cause they did not,
+they were not integrated."
+
+1187
+00:49:01,772 --> 00:49:02,973
+- Seymour: That's right.
+
+1188
+00:49:03,073 --> 00:49:04,441
+- Black students were,
+Black teachers weren't,
+
+1189
+00:49:04,541 --> 00:49:07,244
+and many of them
+became domestics.
+
+1190
+00:49:07,344 --> 00:49:10,013
+And so, we have to understand
+that this is somewhat new.
+
+1191
+00:49:10,113 --> 00:49:11,715
+Because again, 60 years ago,
+we weren't saying,
+
+1192
+00:49:11,815 --> 00:49:13,183
+"How do we educate
+our Black children?"
+
+1193
+00:49:13,283 --> 00:49:14,785
+We were probably asking,
+"How do we vote?"
+
+1194
+00:49:14,885 --> 00:49:16,286
+But Black children
+were becoming
+
+1195
+00:49:16,386 --> 00:49:18,789
+dentists and doctors
+and nurses and professors,
+
+1196
+00:49:18,889 --> 00:49:20,390
+and then something happened.
+
+1197
+00:49:20,490 --> 00:49:23,727
+So my superpower would be,
+let's get them in places
+
+1198
+00:49:23,827 --> 00:49:26,063
+where teachers can relate
+to them, understand them,
+
+1199
+00:49:26,163 --> 00:49:30,734
+celebrate them, and where they
+see themselves in textbooks.
+
+1200
+00:49:30,834 --> 00:49:32,336
+I came to Madison advanced
+in 2nd grade,
+
+1201
+00:49:32,436 --> 00:49:34,738
+but I had a Black teacher
+in 1st grade who told me
+
+1202
+00:49:34,838 --> 00:49:36,740
+I was gonna be the president
+of the United States.
+
+1203
+00:49:36,840 --> 00:49:39,042
+She's 102 years old,
+and we're still pen pals.
+
+1204
+00:49:39,142 --> 00:49:41,111
+We're talking is if
+we have to fix Black children.
+
+1205
+00:49:41,211 --> 00:49:42,713
+What we have to
+really ask ourselves is,
+
+1206
+00:49:42,813 --> 00:49:44,314
+"How are we
+breaking Black children?"
+
+1207
+00:49:44,414 --> 00:49:47,284
+- So, we know most parts
+of Wisconsin
+
+1208
+00:49:47,384 --> 00:49:50,220
+have a very tiny population
+of students of color,
+
+1209
+00:49:50,320 --> 00:49:51,688
+if any at all.
+
+1210
+00:49:51,788 --> 00:49:54,291
+So when you talk about the folks
+that sit at home right now,
+
+1211
+00:49:54,391 --> 00:49:56,093
+and say, "This has
+nothing to do with me."
+
+1212
+00:49:56,193 --> 00:49:59,963
+How do we get those
+folks to have a stake
+
+1213
+00:50:00,063 --> 00:50:02,032
+in this game to
+make things better?
+
+1214
+00:50:02,132 --> 00:50:04,434
+- I'd like to go back to
+something that was said earlier
+
+1215
+00:50:04,534 --> 00:50:06,403
+about the function
+of education in,
+
+1216
+00:50:06,503 --> 00:50:08,205
+and I'll say, a democracy.
+
+1217
+00:50:08,305 --> 00:50:11,975
+This affects all of us,
+every single one of us,
+
+1218
+00:50:12,075 --> 00:50:13,577
+no matter what
+our racial background is,
+
+1219
+00:50:13,677 --> 00:50:15,112
+no matter where we live.
+
+1220
+00:50:15,212 --> 00:50:16,813
+If we do not have democracy,
+
+1221
+00:50:16,913 --> 00:50:18,615
+that functions with civility,
+
+1222
+00:50:18,715 --> 00:50:22,185
+where people can consider
+issues of science
+
+1223
+00:50:22,285 --> 00:50:26,523
+in the public domain of policy
+around all manner of things:
+
+1224
+00:50:26,623 --> 00:50:27,991
+housing, power, you name it,
+
+1225
+00:50:28,091 --> 00:50:30,627
+all the things,
+social services, farm subsidies,
+
+1226
+00:50:30,727 --> 00:50:32,028
+whatever it may be.
+
+1227
+00:50:32,129 --> 00:50:33,764
+We need an educated citizenry.
+
+1228
+00:50:33,864 --> 00:50:35,499
+That's what the country
+was founded on.
+
+1229
+00:50:35,599 --> 00:50:37,934
+So for me,
+this is about all of us.
+
+1230
+00:50:38,035 --> 00:50:41,071
+These are all of our children;
+this is our country.
+
+1231
+00:50:41,171 --> 00:50:42,906
+- And I would say
+America's at risk.
+
+1232
+00:50:43,006 --> 00:50:47,344
+If you produce children
+who lack an interest,
+
+1233
+00:50:47,444 --> 00:50:49,980
+and passion to solve the big
+problems of today and tomorrow,
+
+1234
+00:50:50,080 --> 00:50:52,449
+who's gonna be there
+to solve them?
+
+1235
+00:50:52,549 --> 00:50:55,886
+We have to focus on education
+and make it, I believe,
+
+1236
+00:50:55,986 --> 00:50:57,621
+our number one priority
+in this country.
+
+1237
+00:50:57,721 --> 00:50:59,923
+And if we want a country
+that's not divided,
+
+1238
+00:51:00,023 --> 00:51:03,660
+we also have to have
+a education that unifies people
+
+1239
+00:51:03,760 --> 00:51:05,262
+rather than divides them.
+
+1240
+00:51:05,362 --> 00:51:07,998
+And so if we do those things,
+we'll succeed.
+
+1241
+00:51:08,098 --> 00:51:11,868
+If not, you know, our demise
+is we already have signs
+
+1242
+00:51:11,968 --> 00:51:13,336
+of what
+it will look like.
+
+1243
+00:51:13,437 --> 00:51:15,138
+- If we don't learn
+how to work together,
+
+1244
+00:51:15,238 --> 00:51:16,873
+and work for and with,
+be educated by,
+
+1245
+00:51:16,973 --> 00:51:19,676
+and educating people
+who don't look like us,
+
+1246
+00:51:19,776 --> 00:51:21,344
+we can't fool
+ourselves in thinking
+
+1247
+00:51:21,445 --> 00:51:22,746
+that we're ready
+for a global market,
+
+1248
+00:51:22,846 --> 00:51:24,981
+that we want to compete
+in the global market.
+
+1249
+00:51:25,082 --> 00:51:27,851
+And so,
+we can't boast of having
+
+1250
+00:51:27,951 --> 00:51:30,287
+world-class
+school districts or universities
+
+1251
+00:51:30,387 --> 00:51:32,255
+if we don't know
+how to talk to people
+
+1252
+00:51:32,355 --> 00:51:34,758
+who are from our own state
+who look different.
+
+1253
+00:51:34,858 --> 00:51:37,594
+And so, I think we have to own
+the broader problem.
+
+1254
+00:51:37,694 --> 00:51:40,430
+Otherwise, we can't boast
+in producing people
+
+1255
+00:51:40,530 --> 00:51:43,233
+who can compete internationally
+for jobs,
+
+1256
+00:51:43,333 --> 00:51:44,901
+or awards, or opportunities.
+
+1257
+00:51:45,001 --> 00:51:47,237
+- Seymour: We'll have
+to leave it there, Dr. Gee.
+
+1258
+00:51:47,337 --> 00:51:48,305
+Thank you, sir.
+- My pleasure.
+
+1259
+00:51:48,405 --> 00:51:49,639
+- Kaleem Caire, thank you.
+- Thank you.
+
+1260
+00:51:49,739 --> 00:51:51,641
+- Dr. Courtney Bell,
+we appreciate you.
+
+1261
+00:51:51,741 --> 00:51:54,244
+And we thank you folks at home
+for joining us as well.
+
+1262
+00:51:54,344 --> 00:51:56,346
+[gentle, poignant music]
+
+1263
+00:52:35,018 --> 00:52:38,088
+- Announcer: Funding for
+<i>Wisconsin in Black & White</i>
+
+1264
+00:52:38,188 --> 00:52:39,389
+is provided by
+
+1265
+00:52:39,489 --> 00:52:43,393
+Ira and Ineva Reilly Baldwin
+Wisconsin Idea Endowment,
+
+1266
+00:52:43,493 --> 00:52:46,296
+DeAtley Family Foundation.
+
+1267
+00:52:46,396 --> 00:52:48,999
+Joe and Mary Ellyn
+Sensenbrenner.
+
+1268
+00:52:49,099 --> 00:52:51,668
+Lau and Bea Christensen.
+
+1269
+00:52:51,768 --> 00:52:53,603
+The Evjue Foundation,
+
+1270
+00:52:53,703 --> 00:52:55,839
+the charitable arm
+of <i>The Capital Times,</i>
+
+1271
+00:52:55,939 --> 00:52:57,774
+Madison College,
+
+1272
+00:52:57,874 --> 00:53:01,344
+National Guardian
+Life Insurance Company,
+
+1273
+00:53:01,444 --> 00:53:03,480
+UnityPoint Health -
+Meriter,
+
+1274
+00:53:03,580 --> 00:53:06,416
+donors to
+the Focus Fund for Journalism,
+
+1275
+00:53:06,516 --> 00:53:08,485
+and Friends
+of PBS Wisconsin.
