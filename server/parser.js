@@ -1,41 +1,45 @@
 const fs = require('fs');
 const captions = require('node-captions');
 
-function sccToSrt(sccFilePath, srtFilePath, callback) {
+//callback function for scc to srt conversion in node-captions
+function sccToSrt(sccFilePath, callback) {
     captions.scc.read(sccFilePath, {}, function (err, data) {
         if (err) {
             return callback(err);
         }
         const srtData = captions.srt.generate(captions.scc.toJSON(data));
-        fs.writeFile(srtFilePath, srtData, (err) => {
-            if (err) {
-                return callback(err);
-            }
-            console.log('SRT file has been saved.');
-            callback(null, srtFilePath);
-        });
+        callback(null, srtData);
     });
 }
 
-function srtToHtml(inputFile, outputFile) {
-    fs.readFile(inputFile, 'utf8', (err, data) => {
-        if (err) {
-            console.error("Error reading file:", err);
-            return;
-        }
+//main function to convert scc/srt to html
+function ToHtml(inputFile, outputFile) {
+    const fileExtension = inputFile.split('.').pop();
 
-        const captions = parseSrtData(data);
-
-        fs.writeFile(outputFile, captions, 'utf8', (err) => {
+    if (fileExtension === 'scc') {
+        sccToSrt(inputFile, (err, srtData) => {
             if (err) {
-                console.error("Error writing file:", err);
+                console.error("Error converting SCC to SRT:", err);
                 return;
             }
-            console.log('HTML File has been saved.');
+            const htmlData = parseSrtData(srtData);
+            writeToFile(outputFile, htmlData);
         });
-    });
+    } else if (fileExtension === 'srt') {
+        fs.readFile(inputFile, 'utf8', (err, srtData) => {
+            if (err) {
+                console.error("Error reading file:", err);
+                return;
+            }
+            const htmlData = parseSrtData(srtData);
+            writeToFile(outputFile, htmlData);
+        });
+    } else {
+        console.error("Unsupported file format.");
+    }
 }
 
+//helper function to parse srt data
 function parseSrtData(srtData) {
     const blocks = srtData.split(/\r?\n\r?\n/);
 
@@ -105,20 +109,22 @@ function parseSrtData(srtData) {
     return formattedText;
 }
 
+function writeToFile(outputFile, data) {
+    fs.writeFile(outputFile, data, 'utf8', (err) => {
+        if (err) {
+            console.error("Error writing file:", err);
+            return;
+        }
+        console.log('HTML file has been saved.');
+    });
+}
 
-// test usage
+// test usage srt
 const inputFile_srt = "2BAW0101HDST.srt";
 const outputFile_srt = "sample1_srt.html";
-srtToHtml(inputFile_srt, outputFile_srt);
+ToHtml(inputFile_srt, outputFile_srt);
 
-// test usage
+// test usage scc
 const inputFile_scc = "2BAW0101HDST.scc";
-const intermedFile_srt = "2BAW0101HDST_copy.srt";
 const outputFile_scc = "sample1_scc.html";
-sccToSrt(inputFile_scc, intermedFile_srt, (err, srtFilePath) => {
-    if (err) {
-        console.error("Error converting SCC to SRT:", err);
-        return;
-    }
-    srtToHtml(srtFilePath, outputFile_scc);
-});
+ToHtml(inputFile_scc, outputFile_scc);
