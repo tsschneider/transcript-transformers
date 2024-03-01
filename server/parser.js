@@ -72,13 +72,13 @@ function parseSrtData(srtData) {
 
             // Append line to current dialogue
             if (isNewSentence) {
-                currentDialogue += line.replace(/(?<!\b(?:Mr|Mrs|Ms|Dr|Prof|Sr|Jr|St)\.)\.\s/g, '.<br><br>') + ' ';
+                currentDialogue += line.replace(/(?<!\b(?:Mr|Mrs|Ms|Dr|Prof|Sr|Jr|St)\.)([.?!])\s/g, '$1<br><br>') + ' ';
             } else {
                 currentDialogue += line + ' ';
             }
 
             // Check if it's the end of the sentence
-            if (line.endsWith('.')) {
+            if (/[\.\?!]$/.test(line)) {
                 formattedText += `${currentDialogue.trim()}<br><br>`;
                 currentDialogue = '';
                 isNewSentence = false;
@@ -104,6 +104,7 @@ function parseSrtData(srtData) {
 
     return formattedText;
 }
+
 
 // test usage
 const inputFile_srt = "2BAW0101HDST.srt";
