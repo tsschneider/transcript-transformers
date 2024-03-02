@@ -11,8 +11,10 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
+    "bootstrap": "^5.3.3",
     "express": "^4.18.2",
-    "node-captions": "^0.4.6"
+    "node-captions": "^0.4.6",
+    "react-bootstrap": "^2.10.1"
   },
   "proxy": "http://localhost:3001"
 }
