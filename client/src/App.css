@@ -32,16 +32,15 @@
 }
 
 .MainComponent {
-  width: 200px; 
-  height: 200px; 
+  width: 1000px; 
+  height: 700px; 
   background-color: #C8CDFF; 
-  border-radius: 10px; 
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+  border-radius: 40px; 
+  padding: 50px; 
+}
+
+.OptionButton {
+  background-color: #06C776; 
 }
 
 
