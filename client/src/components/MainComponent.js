@@ -6,7 +6,9 @@ import { MdFileUpload } from 'react-icons/md';
 
 const MainComponent = () => {
   const languageOptions = ['English', 'Spanish'];
-  const styleOptions = ['News 1', 'Documentary 2', 'Jerry 3'];
+  const styleOptions = ['News', 'Video'];
+  const fileTypeOptions = ['HTML', 'txt'];
+  const verbatimOptions = ['Yes', 'No'];
 
   const { getRootProps, getInputProps } = useDropzone({
     accept: '.scc, .srt',
@@ -20,8 +22,12 @@ const MainComponent = () => {
     <div className="MainComponent">
       <h1>Upload a File (.scc or .srt)</h1>
       <h4>Options:</h4>
-      <OptionButton name="Select Language" options={languageOptions} />
-      <OptionButton name="Select Style" options={styleOptions} />
+      <div className="options-container">
+        <OptionButton name="Select Language" options={languageOptions} />
+        <OptionButton name="Select Style" options={styleOptions} />
+        <OptionButton name="Select Output File Type" options={fileTypeOptions} />
+        <OptionButton name="Verbatim" options={verbatimOptions} />
+      </div>
       <div {...getRootProps({ className: 'dropzone' })}>
         <input {...getInputProps()} />
         <MdFileUpload size="24px" />

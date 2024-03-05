@@ -11,3 +11,9 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+.options-container {
+  display: flex;
+  justify-content: space-around; /* This will space your buttons evenly */
+  flex-wrap: wrap; /* This allows the buttons to wrap to the next line on smaller screens */
+}

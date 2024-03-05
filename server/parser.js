@@ -13,17 +13,17 @@ function sccToSrt(sccFilePath, callback) {
 }
 
 //main function to convert scc/srt to html
-function ToHtml(inputFile, outputFile) {
+function parse(inputFile, isHTML, isVerbatim) {
     const fileExtension = inputFile.split('.').pop();
-
+    const outputFile = inputFile.replace(/\.[^/.]+$/, '') + (isHTML ? '.html' : '.txt');
     if (fileExtension === 'scc') {
         sccToSrt(inputFile, (err, srtData) => {
             if (err) {
                 console.error("Error converting SCC to SRT:", err);
                 return;
             }
-            const htmlData = parseSrtData(srtData);
-            writeToFile(outputFile, htmlData);
+            const htmlData = parseSrtData(srtData, isVerbatim);
+            writeToFile(outputFile, htmlData, isHTML);
         });
     } else if (fileExtension === 'srt') {
         fs.readFile(inputFile, 'utf8', (err, srtData) => {
@@ -31,16 +31,24 @@ function ToHtml(inputFile, outputFile) {
                 console.error("Error reading file:", err);
                 return;
             }
-            const htmlData = parseSrtData(srtData);
-            writeToFile(outputFile, htmlData);
+            const htmlData = parseSrtData(srtData, isVerbatim);
+            writeToFile(outputFile, htmlData, isHTML);
         });
     } else {
         console.error("Unsupported file format.");
     }
 }
 
+function filterFillerWords(text) {
+    const fillerWordsRegex = /\b(uhm|uh|hmm)\b/gi;
+    text = text.replace(fillerWordsRegex, '');
+    text = text.replace('gonna', 'going to');
+    text = text.replace('wanna', 'want to');
+    return text;
+}
+
 //helper function to parse srt data
-function parseSrtData(srtData) {
+function parseSrtData(srtData, isVerbatim) {
     const blocks = srtData.split(/\r?\n\r?\n/);
 
     let formattedText = '';
@@ -53,6 +61,12 @@ function parseSrtData(srtData) {
         if (lines.length < 3) return;
 
         lines.slice(2).forEach(line => {
+
+            // Remove filler words and replace gonna/wanna if not verbatim
+            if (!isVerbatim) {
+                line = filterFillerWords(line);
+            }
+
             // Handle standalone descriptions in square brackets
             if (line.startsWith('[') && line.endsWith(']')) {
                 if (currentDialogue) {
@@ -109,7 +123,19 @@ function parseSrtData(srtData) {
     return formattedText;
 }
 
-function writeToFile(outputFile, data) {
+function writeToFile(outputFile, data, isHTML) {
+    if (!isHTML) {
+        data = data.replace(/<br>/g, '\n');
+        data = data.replace(/<.*?>/g, '');
+        fs.writeFile(outputFile, data, 'utf8', (err) => {
+            if (err) {
+                console.error("Error writing file:", err);
+                return;
+            }
+            console.log('Text file has been saved.');
+        });
+        return;
+    }
     fs.writeFile(outputFile, data, 'utf8', (err) => {
         if (err) {
             console.error("Error writing file:", err);
@@ -119,12 +145,17 @@ function writeToFile(outputFile, data) {
     });
 }
 
+let verbatim = true;
+let html = true;
+
 // test usage srt
-const inputFile_srt = "2BAW0101HDST.srt";
-const outputFile_srt = "sample1_srt.html";
-ToHtml(inputFile_srt, outputFile_srt);
+// const inputFile_srt = "2BAW0101HDST.srt";
+// parse(inputFile_srt, html, verbatim);
 
 // test usage scc
-const inputFile_scc = "2BAW0101HDST.scc";
-const outputFile_scc = "sample1_scc.html";
-ToHtml(inputFile_scc, outputFile_scc);
+let inputFile = "2BAW0101HDST.scc";
+parse(inputFile, html, verbatim);
+// test usage txt
+html = false;
+verbatim = false;
+parse(inputFile, html, verbatim);
