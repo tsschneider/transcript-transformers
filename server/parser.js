@@ -1,5 +1,25 @@
 const fs = require('fs');
 const captions = require('node-captions');
+const path = require('path');
+const express = require('express');
+const multer = require('multer');
+const router = express.Router();
+
+const storage = multer.memoryStorage();
+const upload = multer({ storage: storage });
+
+router.post('/api/upload', upload.single('file'), (req, res) => {
+    console.log("connected");
+    const filePath = req.file.path;
+    const isHTML = req.body.isHTML === 'true'; // Convert string to boolean
+    const isVerbatim = req.body.isVerbatim === 'true'; // Convert string to boolean
+  
+    // Call the parser function with the file path and options
+    const parsedData = parse(filePath, isHTML, isVerbatim);
+  
+    // Return the parsed data to the front end
+    res.json({ parsedData });
+  });
 
 //callback function for scc to srt conversion in node-captions
 function sccToSrt(sccFilePath, callback) {
@@ -144,6 +164,9 @@ function writeToFile(outputFile, data, isHTML) {
         console.log('HTML file has been saved.');
     });
 }
+
+module.exports = router;
+
 
 let verbatim = true;
 let html = true;

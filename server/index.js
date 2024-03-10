@@ -17,9 +17,13 @@ app.get("/api", (req, res) => {
 app.get('*', (req, res) => {
     res.sendFile(path.resolve(__dirname, '../client/build', 'index.html'));
 });
-  
+
+const fileUploadRouter = require('./parser.js');
+app.use('/api/upload', fileUploadRouter);
+
 app.listen(PORT, () => {
     console.log(`Server listening on ${PORT}`);
 });
+
 
 

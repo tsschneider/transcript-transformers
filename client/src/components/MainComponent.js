@@ -1,8 +1,9 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import '../App.css';
 import OptionButton from './OptionButton';
 import { useDropzone } from 'react-dropzone';
 import { MdFileUpload } from 'react-icons/md';
+
 
 const MainComponent = () => {
   const languageOptions = ['English', 'Spanish'];
@@ -14,6 +15,17 @@ const MainComponent = () => {
     accept: '.scc, .srt',
     onDrop: (acceptedFiles) => {
       // Handle file processing here
+      const fileExtension = acceptedFiles[0].name.split('.').pop();
+      if(fileExtension === 'srt') {
+        fetch('/api/upload', {
+          method: "POST",
+          body: acceptedFiles[0],
+        })
+        .then(res => res.json())
+        .then(data => {
+            console.log(data);
+        })
+      }
       console.log(acceptedFiles);
     },
   });
