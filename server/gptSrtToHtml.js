@@ -13,7 +13,7 @@ const app = express();
 const port = 3001;
 
 // Replace 'your_api_key_here' with your actual OpenAI API key.
-const apiKey = 'your_api_key_here';
+const apiKey = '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';
 
 // Define an endpoint to handle POST requests to '/convert-srt-to-html'.
 // This endpoint expects a file to be uploaded with the request.
