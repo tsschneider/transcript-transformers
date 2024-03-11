@@ -1,10 +1,14 @@
-import React from 'react';
+import React, { useState } from 'react';
 import '../App.css';
 import OptionButton from './OptionButton';
 import { useDropzone } from 'react-dropzone';
 import { MdFileUpload } from 'react-icons/md';
+import DownloadButton from './DownloadButton';
+import PreviewButton from './PreviewButton';
 
 const MainComponent = () => {
+  const [uploadedFile, setUploadedFile] = useState(null);
+
   const languageOptions = ['English', 'Spanish'];
   const styleOptions = ['News', 'Video'];
   const fileTypeOptions = ['HTML', 'txt'];
@@ -13,8 +17,8 @@ const MainComponent = () => {
   const { getRootProps, getInputProps } = useDropzone({
     accept: '.scc, .srt',
     onDrop: (acceptedFiles) => {
-      // Handle file processing here
       console.log(acceptedFiles);
+      setUploadedFile(acceptedFiles[0]);
     },
   });
 
@@ -32,6 +36,10 @@ const MainComponent = () => {
         <input {...getInputProps()} />
         <MdFileUpload size="24px" />
         <p>Drag and drop or click here to upload your file (max 2MB)</p>
+      </div>
+      <div className="options-container">
+        <PreviewButton uploadedFile={uploadedFile} />
+        <DownloadButton uploadedFile={uploadedFile} />
       </div>
     </div>
   );
