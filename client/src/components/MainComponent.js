@@ -34,13 +34,15 @@ const MainComponent = () => {
       </div>
       <div {...getRootProps({ className: 'dropzone' })}>
         <input {...getInputProps()} />
-        <MdFileUpload size="24px" />
+        <MdFileUpload size="100px" />
         <p>Drag and drop or click here to upload your file (max 2MB)</p>
       </div>
-      <div className="options-container">
-        <PreviewButton uploadedFile={uploadedFile} />
-        <DownloadButton uploadedFile={uploadedFile} />
-      </div>
+      {uploadedFile && (
+        <div className="buttons-container">
+          <PreviewButton uploadedFile={uploadedFile} />
+          <DownloadButton uploadedFile={uploadedFile} />
+        </div>
+      )}
     </div>
   );
 };
