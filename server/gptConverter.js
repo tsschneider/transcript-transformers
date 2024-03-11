@@ -31,7 +31,7 @@ app.post('/convert-srt-to-html', upload.single('file'), async (req, res) => {
             model: "gpt-3.5-turbo", // Specify the model. Adjust the model as necessary based on your use case.
             messages: [{
                 role: "system",
-                content: "Parse the following SRT content and convert it into HTML format."
+                content: "Parse the following SRT content and convert it into HTML format. Use HTML styling to format the content as necessary."
             }, {
                 role: "user",
                 content: srtContent // Include the SRT content read from the file.
