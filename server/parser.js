@@ -70,10 +70,10 @@ function parseSrtData(srtData, isVerbatim) {
             // Handle standalone descriptions in square brackets
             if (line.startsWith('[') && line.endsWith(']')) {
                 if (currentDialogue) {
-                    formattedText += `${currentDialogue.trim()}<br><br>`;
+                    formattedText += `${currentDialogue.trim()}<br><br>\n\n`;
                     currentDialogue = '';
                 }
-                formattedText += `<em>${line}</em><br><br>`;
+                formattedText += `<em>${line}</em><br><br>\n\n`;
                 previousSpeaker = '';
                 isNewSentence = false;
                 return;
@@ -82,7 +82,7 @@ function parseSrtData(srtData, isVerbatim) {
             // Check for new sentence starting with a hyphen
             if (line.startsWith('-') && !line.match(/^- (.*?):/)) {
                 if (currentDialogue) {
-                    formattedText += `${currentDialogue.trim()}<br><br>`;
+                    formattedText += `${currentDialogue.trim()}<br><br>\n\n`;
                     currentDialogue = '';
                 }
                 isNewSentence = true;
@@ -90,14 +90,14 @@ function parseSrtData(srtData, isVerbatim) {
 
             // Append line to current dialogue
             if (isNewSentence) {
-                currentDialogue += line.replace(/(?<!\b(?:Mr|Mrs|Ms|Dr|Prof|Sr|Jr|St)\.)([.?!])\s/g, '$1<br><br>') + ' ';
+                currentDialogue += line.replace(/(?<!\b(?:Mr|Mrs|Ms|Dr|Prof|Sr|Jr|St)\.)([.?!])\s/g, '$1<br><br>\n\n') + ' ';
             } else {
                 currentDialogue += line + ' ';
             }
 
             // Check if it's the end of the sentence
             if (/[\.\?!]$/.test(line)) {
-                formattedText += `${currentDialogue.trim()}<br><br>`;
+                formattedText += `${currentDialogue.trim()}<br><br>\n\n`;
                 currentDialogue = '';
                 isNewSentence = false;
             }
@@ -117,7 +117,7 @@ function parseSrtData(srtData, isVerbatim) {
 
     // Add the final dialogue to the formatted text
     if (currentDialogue) {
-        formattedText += `${currentDialogue.trim()}<br><br>`;
+        formattedText += `${currentDialogue.trim()}<br><br>\n\n`;
     }
 
     return formattedText;
@@ -125,7 +125,8 @@ function parseSrtData(srtData, isVerbatim) {
 
 function writeToFile(outputFile, data, isHTML) {
     if (!isHTML) {
-        data = data.replace(/<br>/g, '\n');
+        data = data.replace('\n\n', '');
+        //data = data.replace(/<br>/g, '\n');
         data = data.replace(/<.*?>/g, '');
         fs.writeFile(outputFile, data, 'utf8', (err) => {
             if (err) {

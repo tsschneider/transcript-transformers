@@ -23,4 +23,16 @@ code {
   justify-content: flex-end;
   gap: 30px; /* Adds some space between the buttons */
   padding-top: 10px;
+  padding-right: 35px;
+}
+.preview-window {
+  width: 90%;      /* Adjust the width as needed */
+  max-width: 1000px;
+  height: 800px;   /* Set a fixed height */
+  overflow: auto;  /* Enables scrolling if content overflows */
+  /* Additional styling */
+}
+.content-container {
+  word-wrap: break-word;
+  white-space: pre-wrap; /* If you need to preserve whitespace and line breaks */
 }

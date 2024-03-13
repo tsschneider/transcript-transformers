@@ -26,13 +26,15 @@ const PreviewButton = ({ uploadedFile }) => {
             <Button variant="success" onClick={handlePreview}>
                 Preview
             </Button>
-            <Modal show={showPreview} onHide={handleClose}>
+            <Modal show={showPreview} onHide={handleClose} size="xl">
                 <Modal.Header closeButton>
                     <Modal.Title>Preview</Modal.Title>
                 </Modal.Header>
                 <Modal.Body>
                     {fileContent ? (
-                        <pre>{fileContent}</pre>
+                        <div class="preview-window">
+                        <pre class='content-container'>{fileContent}</pre>
+                        </div>
                     ) : (
                         <p>No file uploaded</p>
                     )}
