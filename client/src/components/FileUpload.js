@@ -5,6 +5,7 @@ import '../App.css';
 
 const FileUpload = ({ onFileUploaded, isHTML, isVerbatim }) => {
   const [uploadedFile, setUploadedFile] = useState(null);
+  
 
   const { getRootProps, getInputProps, isDragActive } = useDropzone({
     accept: '.scc, .srt',
@@ -13,8 +14,8 @@ const FileUpload = ({ onFileUploaded, isHTML, isVerbatim }) => {
 
       const formData = new FormData();
       formData.append('file', file);
-      formData.append('isHTML', true);
-      formData.append('isVerbatim', true);
+      formData.append('isHTML', isHTML);
+      formData.append('isVerbatim', isVerbatim);
 
       setUploadedFile(file);
       onFileUploaded(file);
@@ -27,14 +28,10 @@ const FileUpload = ({ onFileUploaded, isHTML, isVerbatim }) => {
         if (!response.ok) {
             throw new Error('Failed to parse file');
         }
-        return response.blob();
+        return response.text();
     })
-    .then(parsedFileBlob => {
-        // Create a URL for the blob object
-        const parsedFileURL = URL.createObjectURL(parsedFileBlob);
-        
-        // Open the URL in a new tab or window for the user to download
-        window.open(parsedFileURL);
+    .then(parsedFileContent => {
+      onFileUploaded(parsedFileContent);
     })
     .catch(error => {
         console.error('Error parsing file:', error);

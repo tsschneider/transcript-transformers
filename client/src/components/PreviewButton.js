@@ -2,18 +2,14 @@ import React, { useState } from 'react';
 import Button from 'react-bootstrap/Button';
 import Modal from 'react-bootstrap/Modal';
 
-const PreviewButton = ({ uploadedFile }) => {
+const PreviewButton = ({ parsedFileContent }) => {
     const [showPreview, setShowPreview] = useState(false);
     const [fileContent, setFileContent] = useState('');
 
     const handlePreview = () => {
-        setShowPreview(true);
-        if (uploadedFile) {
-            const reader = new FileReader();
-            reader.onload = function(event) {
-                setFileContent(event.target.result);
-            };
-            reader.readAsText(uploadedFile);
+        if (parsedFileContent) {
+            setShowPreview(true);
+            setFileContent(parsedFileContent);
         }
     };
 

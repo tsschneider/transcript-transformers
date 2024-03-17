@@ -19,16 +19,23 @@ function parse(inputFile, isHTML, isVerbatim) {
     return new Promise((resolve, reject) => {
         const fileExtension = inputFile.split('.').pop();
         const outputFile = inputFile.replace(/\.[^/.]+$/, '') + (isHTML ? '.html' : '.txt');
-        
         if (fileExtension === 'scc') {
             sccToSrt(inputFile, (err, srtData) => {
                 if (err) {
                     console.error("Error converting SCC to SRT:", err);
                     reject(err);
                 } else {
-                    const htmlData = parseSrtData(srtData, isVerbatim);
-                    writeFileAsync(outputFile, htmlData, 'utf8')
-                        .then(() => resolve(outputFile))
+                    let data = parseSrtData(srtData, isVerbatim);
+                    if (!isHTML) {
+                        data = data.replace('\n\n', '');
+                        //data = data.replace(/<br>/g, '\n');
+                        data = data.replace(/<.*?>/g, '');
+                    }
+                    writeFileAsync(outputFile, data, 'utf8')
+                        .then(() => {
+                            resolve(outputFile)
+                            console.log('File has been saved:', outputFile);
+                        })
                         .catch(reject);
                 }
             });
@@ -38,9 +45,17 @@ function parse(inputFile, isHTML, isVerbatim) {
                     console.error("Error reading file:", err);
                     reject(err);
                 } else {
-                    const htmlData = parseSrtData(srtData, isVerbatim);
-                    writeFileAsync(outputFile, htmlData, 'utf8')
-                        .then(() => resolve(outputFile))
+                    let data = parseSrtData(srtData, isVerbatim);
+                    if (!isHTML) {
+                        data = data.replace('\n\n', '');
+                        //data = data.replace(/<br>/g, '\n');
+                        data = data.replace(/<.*?>/g, '');
+                    }
+                    writeFileAsync(outputFile, data, 'utf8')
+                        .then(() => {
+                            resolve(outputFile)
+                            console.log('File has been saved:', outputFile);
+                        })
                         .catch(reject);
                 }
             });
@@ -136,28 +151,6 @@ function parseSrtData(srtData, isVerbatim) {
     return formattedText;
 }
 
-function writeToFile(outputFile, data, isHTML) {
-    if (!isHTML) {
-        data = data.replace('\n\n', '');
-        //data = data.replace(/<br>/g, '\n');
-        data = data.replace(/<.*?>/g, '');
-        fs.writeFile(outputFile, data, 'utf8', (err) => {
-            if (err) {
-                console.error("Error writing file:", err);
-                return;
-            }
-            console.log('Text file has been saved.');
-        });
-        return;
-    }
-    fs.writeFile(outputFile, data, 'utf8', (err) => {
-        if (err) {
-            console.error("Error writing file:", err);
-            return;
-        }
-        console.log('HTML file has been saved.');
-    });
-}
 
 module.exports = {
     parse
