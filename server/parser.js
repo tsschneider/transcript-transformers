@@ -1,4 +1,6 @@
 const fs = require('fs');
+const util = require('util');
+const writeFileAsync = util.promisify(fs.writeFile);
 const captions = require('node-captions');
 
 //callback function for scc to srt conversion in node-captions
@@ -14,29 +16,55 @@ function sccToSrt(sccFilePath, callback) {
 
 //main function to convert scc/srt to html
 function parse(inputFile, isHTML, isVerbatim) {
-    const fileExtension = inputFile.split('.').pop();
-    const outputFile = inputFile.replace(/\.[^/.]+$/, '') + (isHTML ? '.html' : '.txt');
-    if (fileExtension === 'scc') {
-        sccToSrt(inputFile, (err, srtData) => {
-            if (err) {
-                console.error("Error converting SCC to SRT:", err);
-                return;
-            }
-            const htmlData = parseSrtData(srtData, isVerbatim);
-            writeToFile(outputFile, htmlData, isHTML);
-        });
-    } else if (fileExtension === 'srt') {
-        fs.readFile(inputFile, 'utf8', (err, srtData) => {
-            if (err) {
-                console.error("Error reading file:", err);
-                return;
-            }
-            const htmlData = parseSrtData(srtData, isVerbatim);
-            writeToFile(outputFile, htmlData, isHTML);
-        });
-    } else {
-        console.error("Unsupported file format.");
-    }
+    return new Promise((resolve, reject) => {
+        const fileExtension = inputFile.split('.').pop();
+        const outputFile = inputFile.replace(/\.[^/.]+$/, '') + (isHTML ? '.html' : '.txt');
+        if (fileExtension === 'scc') {
+            sccToSrt(inputFile, (err, srtData) => {
+                if (err) {
+                    console.error("Error converting SCC to SRT:", err);
+                    reject(err);
+                } else {
+                    let data = parseSrtData(srtData, isVerbatim);
+                    if (!isHTML) {
+                        data = data.replace('\n\n', '');
+                        //data = data.replace(/<br>/g, '\n');
+                        data = data.replace(/<.*?>/g, '');
+                    }
+                    writeFileAsync(outputFile, data, 'utf8')
+                        .then(() => {
+                            resolve(outputFile)
+                            console.log('File has been saved:', outputFile);
+                        })
+                        .catch(reject);
+                }
+            });
+        } else if (fileExtension === 'srt') {
+            fs.readFile(inputFile, 'utf8', (err, srtData) => {
+                if (err) {
+                    console.error("Error reading file:", err);
+                    reject(err);
+                } else {
+                    let data = parseSrtData(srtData, isVerbatim);
+                    if (!isHTML) {
+                        data = data.replace('\n\n', '');
+                        //data = data.replace(/<br>/g, '\n');
+                        data = data.replace(/<.*?>/g, '');
+                    }
+                    writeFileAsync(outputFile, data, 'utf8')
+                        .then(() => {
+                            resolve(outputFile)
+                            console.log('File has been saved:', outputFile);
+                        })
+                        .catch(reject);
+                }
+            });
+        } else {
+            const error = new Error("Unsupported file format.");
+            console.error(error);
+            reject(error);
+        }
+    });
 }
 
 function filterFillerWords(text) {
@@ -123,40 +151,7 @@ function parseSrtData(srtData, isVerbatim) {
     return formattedText;
 }
 
-function writeToFile(outputFile, data, isHTML) {
-    if (!isHTML) {
-        data = data.replace('\n\n', '');
-        //data = data.replace(/<br>/g, '\n');
-        data = data.replace(/<.*?>/g, '');
-        fs.writeFile(outputFile, data, 'utf8', (err) => {
-            if (err) {
-                console.error("Error writing file:", err);
-                return;
-            }
-            console.log('Text file has been saved.');
-        });
-        return;
-    }
-    fs.writeFile(outputFile, data, 'utf8', (err) => {
-        if (err) {
-            console.error("Error writing file:", err);
-            return;
-        }
-        console.log('HTML file has been saved.');
-    });
-}
 
-let verbatim = true;
-let html = true;
-
-// test usage srt
-// const inputFile_srt = "2BAW0101HDST.srt";
-// parse(inputFile_srt, html, verbatim);
-
-// test usage scc
-let inputFile = "2BAW0101HDST.scc";
-parse(inputFile, html, verbatim);
-// test usage txt
-html = false;
-verbatim = false;
-parse(inputFile, html, verbatim);
+module.exports = {
+    parse
+};

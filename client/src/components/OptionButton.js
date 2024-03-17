@@ -1,11 +1,12 @@
 import React, { useState } from 'react';
 import Dropdown from 'react-bootstrap/Dropdown';
 
-const OptionButton = ({ name, options }) => {
+const OptionButton = ({ name, options, onOptionSelect}) => {
     const [selectedOption, setSelectedOption] = useState(null);
 
-    const handleOptionSelect = (option) => {
+    function handleOptionSelect(option) {
         setSelectedOption(option);
+        onOptionSelect(option)
     };
 
     return (

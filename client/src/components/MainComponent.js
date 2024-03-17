@@ -7,10 +7,29 @@ import PreviewButton from './PreviewButton';
 
 const MainComponent = () => {
   const [uploadedFile, setUploadedFile] = useState(null);
+  const [isHTML, setIsHTML] = useState(true);
+  const [isVerbatim, setIsVerbatim] = useState(true);
+  const [fileContent, setFileContent] = useState('');
 
-  const handleFileUpload = (file) => {
-    setUploadedFile(file);
+  function handleParsedFileContent(fileContent){
+    setFileContent(fileContent);
   };
+  function handleFileTypeSelector(fileType){
+    if(fileType === 'txt') {
+      setIsHTML(false);
+    }
+    else{
+      setIsHTML(true);
+    }
+  };
+  function handleVerbatimSelector(verbatimOption){
+    if(verbatimOption === 'No') {
+      setIsVerbatim(false);
+    }
+    else{
+      setIsVerbatim(true);
+    }
+  }
 
   const languageOptions = ['English', 'Spanish'];
   const styleOptions = ['News', 'Video'];
@@ -24,15 +43,15 @@ const MainComponent = () => {
       <div className="options-container">
         <OptionButton name="Select Language" options={languageOptions} />
         <OptionButton name="Select Style" options={styleOptions} />
-        <OptionButton name="Select Output File Type" options={fileTypeOptions} />
-        <OptionButton name="Verbatim" options={verbatimOptions} />
+        <OptionButton name="Select Output File Type" options={fileTypeOptions} onOptionSelect={handleFileTypeSelector}/>
+        <OptionButton name="Verbatim" options={verbatimOptions} onOptionSelect={handleVerbatimSelector}/>
       </div>
       <div>
-        <FileUpload onFileUploaded={handleFileUpload} />
-        {uploadedFile && (
+        <FileUpload onFileUploaded={handleParsedFileContent} isHTML={isHTML} isVerbatim={isVerbatim}/>
+        {fileContent && (
           <>
             <div className="buttons-container">
-              <PreviewButton uploadedFile={uploadedFile} />
+              <PreviewButton parsedFileContent={fileContent} />
               <DownloadButton uploadedFile={uploadedFile} />
             </div>
           </>
