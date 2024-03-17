@@ -1,25 +1,21 @@
 import React, { useState } from 'react';
 import '../App.css';
 import OptionButton from './OptionButton';
-import { useDropzone } from 'react-dropzone';
-import { MdFileUpload } from 'react-icons/md';
+import FileUpload from './FileUpload';
 import DownloadButton from './DownloadButton';
 import PreviewButton from './PreviewButton';
 
 const MainComponent = () => {
-  const [uploadedFile, setUploadedFile] = useState(null); 
+  const [uploadedFile, setUploadedFile] = useState(null);
+
+  const handleFileUpload = (file) => {
+    setUploadedFile(file);
+  };
 
   const languageOptions = ['English', 'Spanish'];
   const styleOptions = ['News', 'Video'];
   const fileTypeOptions = ['HTML', 'txt'];
   const verbatimOptions = ['Yes', 'No'];
-
-  const { getRootProps, getInputProps, isDragActive } = useDropzone({
-    accept: '.scc, .srt',
-    onDrop: (acceptedFiles) => {
-      setUploadedFile(acceptedFiles[0]); 
-    },
-  });
 
   return (
     <div className="MainComponent">
@@ -31,20 +27,17 @@ const MainComponent = () => {
         <OptionButton name="Select Output File Type" options={fileTypeOptions} />
         <OptionButton name="Verbatim" options={verbatimOptions} />
       </div>
-      <div {...getRootProps({ className: `dropzone${isDragActive ? ' active' : ''}` })}>
-        <input {...getInputProps()} />
-        <MdFileUpload size="100px" />
-        <p>Drag and drop or click here to upload your file (max 2MB)</p>
+      <div>
+        <FileUpload onFileUploaded={handleFileUpload} />
+        {uploadedFile && (
+          <>
+            <div className="buttons-container">
+              <PreviewButton uploadedFile={uploadedFile} />
+              <DownloadButton uploadedFile={uploadedFile} />
+            </div>
+          </>
+        )}
       </div>
-      {uploadedFile && (
-        <>
-          <p>Uploaded File: {uploadedFile.name}</p>
-          <div className="buttons-container">
-            <PreviewButton uploadedFile={uploadedFile} />
-            <DownloadButton uploadedFile={uploadedFile} />
-          </div>
-        </>
-      )}
     </div>
   );
 };
