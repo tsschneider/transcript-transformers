@@ -37,14 +37,16 @@
   background-color: #C8CDFF; 
   border-radius: 40px; 
   padding: 50px; 
+  border: 3px solid black; 
 }
+
 
 .OptionButton {
   background-color: #06C776; 
 }
 
 .dropzone {
-  border: 2px dashed #4c9aff;
+  border: 4px dashed #4c58ff;
   border-radius: 30px;
   display: flex;
   align-items: center;
