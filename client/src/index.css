@@ -19,8 +19,13 @@ code {
   display: flex;
   justify-content: flex-end;
   gap: 30px; /* Adds some space between the buttons */
-  padding-top: 10px;
+  padding-left: 400px;
   padding-right: 35px;
+}
+.bottom-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 .preview-window {
   width: 90%;      /* Adjust the width as needed */
