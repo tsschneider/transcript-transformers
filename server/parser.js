@@ -15,7 +15,7 @@ function sccToSrt(sccFilePath, callback) {
 }
 
 //main function to convert scc/srt to html
-function parse(inputFile, isHTML, isVerbatim) {
+function parse(inputFile, isHTML, isVerbatim, isNews) {
     return new Promise((resolve, reject) => {
         const fileExtension = inputFile.split('.').pop();
         const outputFile = inputFile.replace(/\.[^/.]+$/, '') + (isHTML ? '.html' : '.txt');
@@ -25,7 +25,7 @@ function parse(inputFile, isHTML, isVerbatim) {
                     console.error("Error converting SCC to SRT:", err);
                     reject(err);
                 } else {
-                    let data = parseSrtData(srtData, isVerbatim);
+                    let data = parseSrtData(srtData, isVerbatim, isNews);
                     if (!isHTML) {
                         data = data.replace('\n\n', '');
                         //data = data.replace(/<br>/g, '\n');
@@ -45,7 +45,7 @@ function parse(inputFile, isHTML, isVerbatim) {
                     console.error("Error reading file:", err);
                     reject(err);
                 } else {
-                    let data = parseSrtData(srtData, isVerbatim);
+                    let data = parseSrtData(srtData, isVerbatim, isNews);
                     if (!isHTML) {
                         data = data.replace('\n\n', '');
                         //data = data.replace(/<br>/g, '\n');
@@ -76,7 +76,7 @@ function filterFillerWords(text) {
 }
 
 //helper function to parse srt data
-function parseSrtData(srtData, isVerbatim) {
+function parseSrtData(srtData, isVerbatim, isNews) {
     const blocks = srtData.split(/\r?\n\r?\n/);
 
     let formattedText = '';
@@ -136,9 +136,13 @@ function parseSrtData(srtData, isVerbatim) {
                 let speaker = speakerMatch[1].trim();
                 if (speaker !== previousSpeaker) {
                     previousSpeaker = speaker;
+                    if (isNews) {
+                        // Add a new line after the speaker name for 'News' styling
+                        currentDialogue += '<br>';
+                    }
                 }
                 line = line.substring(speakerMatch[0].length).trim();
-                currentDialogue = `<strong>${speaker}</strong>: ${line} `;
+                currentDialogue += `<strong>${speaker}</strong>: ${line} `;
             }
         });
     });

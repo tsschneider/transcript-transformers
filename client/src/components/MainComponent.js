@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import '../App.css';
 import OptionButton from './OptionButton';
 import FileUpload from './FileUpload';
@@ -13,12 +13,15 @@ const MainComponent = () => {
   const [isHTML, setIsHTML] = useState(true);
   const [isVerbatim, setIsVerbatim] = useState(true);
   const [fileContent, setFileContent] = useState('');
-  const [isLoading, setIsLoading] = useState(false); // Loading state
+  const [isLoading, setIsLoading] = useState(false); 
+  const [isNews, setIsNews] = useState(true); 
+  const [language, setLanguage] = useState("English");
 
   function handleParsedFileContent(fileContent){
     setIsLoading(true);
     setFileContent(fileContent);
   };
+
   function handleFileTypeSelector(fileType){
     if(fileType === 'txt') {
       setIsHTML(false);
@@ -27,6 +30,7 @@ const MainComponent = () => {
       setIsHTML(true);
     }
   };
+
   function handleVerbatimSelector(verbatimOption){
     if(verbatimOption === 'No') {
       setIsVerbatim(false);
@@ -34,13 +38,32 @@ const MainComponent = () => {
     else{
       setIsVerbatim(true);
     }
-  }
+  };
+
+  function handleStyleSelector(styleOption){
+    if(styleOption === 'Video') {
+      setIsNews(false);
+    }
+    else {
+      setIsNews(true);    
+    }
+  };
+
+  function handleLanguageSelector(languageOption){
+    if(languageOption === 'English') {
+      setLanguage('English');
+    }
+    else {
+      setLanguage(languageOption);
+    }
+  };
+
   function handleClearFile() {
     setIsLoading(false);
     setUploadedFile(null);
     setFileContent('');
     window.location.reload();
-  }
+  };
 
   const languageOptions = ['English', 'Spanish'];
   const styleOptions = ['News', 'Video'];
@@ -52,13 +75,13 @@ const MainComponent = () => {
       <h1>Upload a File (.scc or .srt)</h1>
       <h4>Options:</h4>
       <div className="options-container">
-        <OptionButton name="Select Language" options={languageOptions} />
-        <OptionButton name="Select Style" options={styleOptions} />
+        <OptionButton name="Select Language" options={languageOptions} onOptionSelect={handleLanguageSelector}/>
+        <OptionButton name="Select Style" options={styleOptions} onOptionSelect={handleStyleSelector}/>
         <OptionButton name="Select Output File Type" options={fileTypeOptions} onOptionSelect={handleFileTypeSelector}/>
         <OptionButton name="Verbatim" options={verbatimOptions} onOptionSelect={handleVerbatimSelector}/>
       </div>
       <div>
-        <FileUpload onFileUploaded={handleParsedFileContent} isHTML={isHTML} isVerbatim={isVerbatim}/>
+        <FileUpload onFileUploaded={handleParsedFileContent} language={language} isHTML={isHTML} isVerbatim={isVerbatim} isNews={isNews}/>
         
         <div className="bottom-section">
           {isLoading && <LoadingAndDoneComponent fileContent={fileContent} />}
