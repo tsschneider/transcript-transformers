@@ -3,7 +3,7 @@ import { useDropzone } from 'react-dropzone';
 import { MdFileUpload } from 'react-icons/md';
 import '../App.css';
 
-const FileUpload = ({ onFileUploaded, language, isHTML, isVerbatim, isNews }) => {
+const FileUpload = ({ uploadFileName, onFileUploaded, language, isHTML, isVerbatim, isNews }) => {
   const [uploadedFile, setUploadedFile] = useState(null);
   
 
@@ -25,6 +25,8 @@ const FileUpload = ({ onFileUploaded, language, isHTML, isVerbatim, isNews }) =>
       formData.append('isNews', isNews);
       setUploadedFile(file);
       onFileUploaded(file);
+      console.log(file.name);
+      uploadFileName(file.name);
 
       fetch('http://localhost:3001/api/parse', {
         method: 'POST',

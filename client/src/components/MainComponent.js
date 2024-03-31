@@ -10,6 +10,7 @@ import LoadingAndDoneComponent from './LoadingAndDoneComponent';
 
 const MainComponent = () => {
   const [uploadedFile, setUploadedFile] = useState(null);
+  const [fileName, setFileName] = useState('');
   const [isHTML, setIsHTML] = useState(true);
   const [isVerbatim, setIsVerbatim] = useState(true);
   const [fileContent, setFileContent] = useState('');
@@ -21,6 +22,11 @@ const MainComponent = () => {
     setIsLoading(true);
     setFileContent(fileContent);
   };
+  
+  function handleFileName(fileName) {
+    setFileName(fileName);
+    console.log(fileName);
+  }
 
   function handleFileTypeSelector(fileType){
     if(fileType === 'txt') {
@@ -81,7 +87,7 @@ const MainComponent = () => {
         <OptionButton name="Verbatim" options={verbatimOptions} onOptionSelect={handleVerbatimSelector}/>
       </div>
       <div>
-        <FileUpload onFileUploaded={handleParsedFileContent} language={language} isHTML={isHTML} isVerbatim={isVerbatim} isNews={isNews}/>
+        <FileUpload uploadFileName={handleFileName} onFileUploaded={handleParsedFileContent} language={language} isHTML={isHTML} isVerbatim={isVerbatim} isNews={isNews}/>
         
         <div className="bottom-section">
           {isLoading && <LoadingAndDoneComponent fileContent={fileContent} />}
@@ -90,7 +96,7 @@ const MainComponent = () => {
             <div className="buttons-container">
               <ClearFileButton onClearFile={handleClearFile} />
               <PreviewButton parsedFileContent={fileContent} />
-              <DownloadButton uploadedFile={uploadedFile} />
+              <DownloadButton fileName={fileName} isHTML={isHTML} />
             </div>
           )}
         </div>
