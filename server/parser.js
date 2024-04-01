@@ -142,7 +142,7 @@ function parseSrtData(srtData, isVerbatim, isNews) {
                     }
                 }
                 line = line.substring(speakerMatch[0].length).trim();
-                currentDialogue += `<strong>${speaker}</strong>: ${line} `;
+                currentDialogue = `<strong>${speaker}</strong>: ${line} `;
             }
         });
     });
