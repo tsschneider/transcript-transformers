@@ -9,7 +9,7 @@ const PreviewButton = ({ parsedFileContent }) => {
     const handlePreview = () => {
         if (parsedFileContent) {
             setShowPreview(true);
-            setFileContent(parsedFileContent);
+            setFileContent(parsedFileContent.trim()); // Trimming white spaces at the start and end
         }
     };
 
@@ -28,8 +28,11 @@ const PreviewButton = ({ parsedFileContent }) => {
                 </Modal.Header>
                 <Modal.Body>
                     {fileContent ? (
-                        <div class="preview-window">
-                        <pre class='content-container'>{fileContent}</pre>
+                        <div className="preview-window">
+                            <div 
+                                className="content-container" 
+                                dangerouslySetInnerHTML={{ __html: fileContent }} 
+                            />
                         </div>
                     ) : (
                         <p>No file uploaded</p>

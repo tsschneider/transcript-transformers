@@ -28,13 +28,13 @@ code {
   justify-content: center;
 }
 .preview-window {
-  width: 90%;      /* Adjust the width as needed */
+  width: 90%;
   max-width: 1000px;
-  height: 800px;   /* Set a fixed height */
-  overflow: auto;  /* Enables scrolling if content overflows */
-  /* Additional styling */
+  height: 800px;
+  overflow: auto;
 }
+
 .content-container {
   word-wrap: break-word;
-  white-space: pre-wrap; /* If you need to preserve whitespace and line breaks */
+  white-space: normal; 
 }
