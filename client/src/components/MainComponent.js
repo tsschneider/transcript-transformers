@@ -11,11 +11,11 @@ import LoadingAndDoneComponent from './LoadingAndDoneComponent';
 const MainComponent = () => {
   const [uploadedFile, setUploadedFile] = useState(null);
   const [fileName, setFileName] = useState('');
-  const [isHTML, setIsHTML] = useState(true);
+  const [parseType, setParseType] = useState('HTML');
   const [isVerbatim, setIsVerbatim] = useState(true);
   const [fileContent, setFileContent] = useState('');
   const [isLoading, setIsLoading] = useState(false); 
-  const [isNews, setIsNews] = useState(true); 
+  const [isNews, setIsNews] = useState(false); 
   const [language, setLanguage] = useState("English");
 
   function handleParsedFileContent(fileContent){
@@ -29,12 +29,7 @@ const MainComponent = () => {
   }
 
   function handleFileTypeSelector(fileType){
-    if(fileType === 'txt') {
-      setIsHTML(false);
-    }
-    else{
-      setIsHTML(true);
-    }
+    setParseType(fileType);
   };
 
   function handleVerbatimSelector(verbatimOption){
@@ -73,7 +68,7 @@ const MainComponent = () => {
 
   const languageOptions = ['English', 'Spanish'];
   const styleOptions = ['News', 'Video'];
-  const fileTypeOptions = ['HTML', 'txt'];
+  const fileTypeOptions = ['HTML', 'TXT', 'JSON'];
   const verbatimOptions = ['Yes', 'No'];
 
   return (
@@ -87,7 +82,7 @@ const MainComponent = () => {
         <OptionButton name="Verbatim" options={verbatimOptions} onOptionSelect={handleVerbatimSelector}/>
       </div>
       <div>
-        <FileUpload uploadFileName={handleFileName} onFileUploaded={handleParsedFileContent} language={language} isHTML={isHTML} isVerbatim={isVerbatim} isNews={isNews}/>
+        <FileUpload uploadFileName={handleFileName} onFileUploaded={handleParsedFileContent} language={language} parseType={parseType} isVerbatim={isVerbatim} isNews={isNews}/>
         
         <div className="bottom-section">
           {isLoading && <LoadingAndDoneComponent fileContent={fileContent} />}
@@ -96,7 +91,7 @@ const MainComponent = () => {
             <div className="buttons-container">
               <ClearFileButton onClearFile={handleClearFile} />
               <PreviewButton parsedFileContent={fileContent} />
-              <DownloadButton fileName={fileName} isHTML={isHTML} />
+              <DownloadButton fileName={fileName} parseType={parseType} />
             </div>
           )}
         </div>
