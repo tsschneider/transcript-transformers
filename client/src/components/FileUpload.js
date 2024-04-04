@@ -23,6 +23,7 @@ const FileUpload = ({ uploadFileName, onFileUploaded, language, isHTML, isVerbat
       formData.append('isHTML', isHTML);
       formData.append('isVerbatim', isVerbatim);
       formData.append('isNews', isNews);
+      formData.append('language', language);
       setUploadedFile(file);
       onFileUploaded(file);
       console.log(file.name);
