@@ -15,47 +15,63 @@ const port = 3001;
 // Replace 'your_api_key_here' with your actual OpenAI API key.
 const apiKey = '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';
 
+// Place this within your existing server file
+
+async function processContentInSegments(content) {
+    const segments = content.split('\n\n'); // Split SRT content into segments.
+    let processedSegments = [];
+
+    for (const segment of segments) {
+        try {
+            // Assuming you have a function to process each segment with the GPT API
+            const response = await axios.post('https://api.openai.com/v1/chat/completions', {
+                model: "gpt-3.5-turbo",
+                messages: [{
+                    role: "system",
+                    content: "Parse the following SRT and convert it into HTML format . Use HTML styling to format the content as necessary."
+                }, {
+                    role: "user",
+                    content: segment // Send each segment to the GPT API
+                }]
+            }, {
+                headers: {
+                    'Authorization': `Bearer ${apiKey}`,
+                    'Content-Type': 'application/json'
+                }
+            });
+
+            const processedContent = response.data.choices[0].message.content;
+            processedSegments.push(processedContent);
+        } catch (error) {
+            console.error('Error processing segment with GPT:', error);
+            // Decide how to handle partial failure. One option: add the original segment.
+            processedSegments.push(segment);
+        }
+    }
+
+    return processedSegments.join('\n\n'); // Reassemble the processed segments.
+}
+
+
+
+
 // Define an endpoint to handle POST requests to '/convert-srt-to-html'.
 // This endpoint expects a file to be uploaded with the request.
 app.post('/convert-srt-to-html', upload.single('file'), async (req, res) => {
-    const srtFilePath = req.file.path; // Access the path of the uploaded SRT file stored by multer.
+    const srtFilePath = req.file.path;
 
     try {
-        // Read the contents of the uploaded SRT file using fs.readFileSync.
-        // This method blocks the execution until the file is read.
-        const srtContent = fs.readFileSync(srtFilePath, 'utf-8');
+        const srtContent = await fs.readFile(srtFilePath, 'utf-8');
+        const processedHtmlContent = await processContentInSegments(srtContent);
 
-        // Prepare and send a POST request to the ChatGPT API to convert the SRT content to HTML.
-        // The request body specifies the model and the messages to be sent to the model.
-        const response = await axios.post('https://api.openai.com/v1/chat/completions', {
-            model: "gpt-3.5-turbo", // Specify the model. Adjust the model as necessary based on your use case.
-            messages: [{
-                role: "system",
-                content: "Parse the following SRT content and convert it into HTML format. Use HTML styling to format the content as necessary."
-            }, {
-                role: "user",
-                content: srtContent // Include the SRT content read from the file.
-            }]
-        }, {
-            headers: {
-                'Authorization': `Bearer ${apiKey}`, // Use your OpenAI API key for authorization.
-                'Content-Type': 'application/json'
-            }
-        });
-
-        // Extract the HTML content from the API response.
-        const htmlContent = response.data.choices[0].message.content;
-
-        // Send the HTML content back to the client.
-        res.send(htmlContent);
+        // Send the processed HTML content back to the client
+        res.send(processedHtmlContent);
     } catch (error) {
-        // Log and return an error message if the conversion fails.
         console.error('An error occurred during file conversion:', error);
         res.status(500).send('Conversion failed');
     } finally {
-        // After processing, delete the uploaded SRT file to clean up the server storage.
-        // This step is optional but recommended to prevent unnecessary storage usage.
-        fs.unlink(srtFilePath, (err) => {
+        // Clean up the uploaded file
+        fs.unlink(srtFilePath, err => {
             if (err) console.error('Error deleting the uploaded file:', err);
         });
     }
