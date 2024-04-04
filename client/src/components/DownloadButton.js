@@ -1,9 +1,9 @@
 import React from 'react';
 import Button from 'react-bootstrap/Button';
 
-const DownloadButton = ({ fileName, isHTML }) => {
+const DownloadButton = ({ fileName, parseType }) => {
     const handleDownload = () => {
-        const outputFile = fileName.replace(/\.[^/.]+$/, '') + (isHTML ? '.html' : '.txt');
+        const outputFile = fileName.replace(/\.[^/.]+$/, '') + '.' + (parseType.toLowerCase());
         fetch(`http://localhost:3001/api/download/${outputFile}`)
             .then(response => {
                 // Check if the response is successful

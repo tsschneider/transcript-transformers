@@ -14,22 +14,30 @@ function sccToSrt(sccFilePath, callback) {
     });
 }
 
-//main function to convert scc/srt to html
-function parse(inputFile, isHTML, isVerbatim, isNews) {
+//main function to convert scc/srt to html/txt/json
+function parse(inputFile, parseType = 'html', isVerbatim, isNews) {
     return new Promise((resolve, reject) => {
         const fileExtension = inputFile.split('.').pop();
-        const outputFile = inputFile.replace(/\.[^/.]+$/, '') + (isHTML ? '.html' : '.txt');
+        parseType = parseType.toLowerCase();
+        const outputFile = inputFile.replace(/\.[^/.]+$/, '') + '.' + (parseType);
         if (fileExtension === 'scc') {
             sccToSrt(inputFile, (err, srtData) => {
                 if (err) {
                     console.error("Error converting SCC to SRT:", err);
                     reject(err);
                 } else {
-                    let data = parseSrtData(srtData, isVerbatim, isNews);
-                    if (!isHTML) {
-                        data = data.replace('\n\n', '');
-                        //data = data.replace(/<br>/g, '\n');
-                        data = data.replace(/<.*?>/g, '');
+                    let data;
+                    switch (parseType) {
+                        case 'txt':
+                            data = parseSrtData(srtData, isVerbatim, isNews);
+                            //data = data.replace(/\n\n/g, '');
+                            data = data.replace(/<.*?>/g, '');
+                            break;
+                        case 'json':
+                            data = parseSrtToJson(srtData);
+                            break;
+                        default:
+                            data = parseSrtData(srtData, isVerbatim, isNews);
                     }
                     writeFileAsync(outputFile, data, 'utf8')
                         .then(() => {
@@ -45,11 +53,18 @@ function parse(inputFile, isHTML, isVerbatim, isNews) {
                     console.error("Error reading file:", err);
                     reject(err);
                 } else {
-                    let data = parseSrtData(srtData, isVerbatim, isNews);
-                    if (!isHTML) {
-                        data = data.replace('\n\n', '');
-                        //data = data.replace(/<br>/g, '\n');
-                        data = data.replace(/<.*?>/g, '');
+                    let data;
+                    switch (parseType) {
+                        case 'txt':
+                            data = parseSrtData(srtData, isVerbatim, isNews);
+                            //data = data.replace(/\n\n/g, '');
+                            data = data.replace(/<.*?>/g, '');
+                            break;
+                        case 'json':
+                            data = parseSrtToJson(srtData);
+                            break;
+                        default:
+                            data = parseSrtData(srtData, isVerbatim, isNews);
                     }
                     writeFileAsync(outputFile, data, 'utf8')
                         .then(() => {
@@ -65,6 +80,24 @@ function parse(inputFile, isHTML, isVerbatim, isNews) {
             reject(error);
         }
     });
+}
+
+//helper function to parse srt data to json (timestamps and text)
+function parseSrtToJson(srtData) {
+    const blocks = srtData.split(/\r?\n\r?\n/);
+    const jsonOutput = [];
+
+    blocks.forEach(block => {
+        const lines = block.split(/\r?\n/);
+        if (lines.length < 3) return;
+
+        const timestamp = lines[1];
+        const text = lines.slice(2).join(' ').trim();
+
+        jsonOutput.push({ timestamp, text });
+    });
+
+    return JSON.stringify(jsonOutput, null, 2);
 }
 
 function filterFillerWords(text) {
@@ -95,13 +128,20 @@ function parseSrtData(srtData, isVerbatim, isNews) {
                 line = filterFillerWords(line);
             }
 
-            // Handle standalone descriptions in square brackets
-            if (line.startsWith('[') && line.endsWith(']')) {
+            // Handle descriptions in square brackets
+            if (line.includes('[') && line.includes(']')) {
+                let index = line.indexOf('[');
                 if (currentDialogue) {
                     formattedText += `${currentDialogue.trim()}<br><br>\n\n`;
                     currentDialogue = '';
                 }
-                formattedText += `<em>${line}</em><br><br>\n\n`;
+                if (index !== 0) {
+                    line = line.replace(/\[(.*?)\]/g, '<br><br>\n\n<em>[$1]</em>');
+                }
+                else {
+                    line = line.replace(/\[(.*?)\]/g, '<em>[$1]</em>');
+                }
+                formattedText += `${line}<br><br>\n\n`;
                 previousSpeaker = '';
                 isNewSentence = false;
                 return;
@@ -116,15 +156,17 @@ function parseSrtData(srtData, isVerbatim, isNews) {
                 isNewSentence = true;
             }
 
-            // Append line to current dialogue
-            if (isNewSentence) {
-                currentDialogue += line.replace(/(?<!\b(?:Mr|Mrs|Ms|Dr|Prof|Sr|Jr|St)\.)([.?!])\s/g, '$1<br><br>\n\n') + ' ';
-            } else {
-                currentDialogue += line + ' ';
+            //if continuation of previous sentence, add a space at the beginning
+            if (line.match(/^[a-z]/) && !line.match(/^- (.*?):/) && !line.startsWith('[') && !line.startsWith('-')) {
+                line = ' ' + line;
             }
 
-            // Check if it's the end of the sentence
-            if (/[\.\?!]$/.test(line)) {
+            // Append line to current dialogue, considering punctuation inside quotations
+            const replacedLine = line.replace(/(?<!\b(?:Mr|Mrs|Ms|Dr|Prof|Sr|Jr|St)\.)([.?!]["”]?)\s/g, '$1<br><br>\n\n');
+            currentDialogue += isNewSentence ? replacedLine : line + ' ';
+
+            // Check if it's the end of the sentence, considering punctuation inside quotations
+            if (/[\.\?!]["”]?\s*$/.test(line)) {
                 formattedText += `${currentDialogue.trim()}<br><br>\n\n`;
                 currentDialogue = '';
                 isNewSentence = false;
@@ -136,13 +178,15 @@ function parseSrtData(srtData, isVerbatim, isNews) {
                 let speaker = speakerMatch[1].trim();
                 if (speaker !== previousSpeaker) {
                     previousSpeaker = speaker;
-                    if (isNews) {
-                        // Add a new line after the speaker name for 'News' styling
-                        currentDialogue += '<br>';
-                    }
                 }
                 line = line.substring(speakerMatch[0].length).trim();
-                currentDialogue = `<strong>${speaker}</strong>: ${line} `;
+                if (isNews) {
+                    // Add a new line after the speaker name for 'News' styling
+                    currentDialogue = `<strong>${speaker}</strong>: <br><br>\n\n${line} `;
+                }
+                else{
+                    currentDialogue = `<strong>${speaker}</strong>: ${line} `;
+                }
             }
         });
     });

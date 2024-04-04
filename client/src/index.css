@@ -30,7 +30,7 @@ code {
 .preview-window {
   width: 90%;
   max-width: 1000px;
-  height: 800px;
+  height: 750px;
   overflow: auto;
 }
 

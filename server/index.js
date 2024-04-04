@@ -39,12 +39,11 @@ app.get("/api", (req, res) => {
 // Handle file upload POST request
 app.post("/api/parse", upload.single('file'),(req, res) => {
     const inputFile = req.file.path;
-    const { isHTML, isVerbatim, isNews } = req.body;
-    const isHTMLBool = (isHTML === "true")
+    const { parseType, isVerbatim, isNews } = req.body;
     const isVerbatimBool = (isVerbatim === "true")
     const isNewsBool = (isNews === "true");
 
-    parser.parse(inputFile, isHTMLBool, isVerbatimBool, isNewsBool)
+    parser.parse(inputFile, parseType, isVerbatimBool, isNewsBool)
         .then(parsedFilePath => {
             const absolutePath = path.resolve(parsedFilePath);
 
