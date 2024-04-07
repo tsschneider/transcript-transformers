@@ -74,7 +74,7 @@ const MainComponent = () => {
   return (
     <div className="MainComponent">
       <h1>Upload a File (.scc or .srt)</h1>
-      <h4>Options:</h4>
+      <h2>Options:</h2>
       <div className="options-container">
         <OptionButton name="Select Language" options={languageOptions} onOptionSelect={handleLanguageSelector}/>
         <OptionButton name="Select Style" options={styleOptions} onOptionSelect={handleStyleSelector}/>

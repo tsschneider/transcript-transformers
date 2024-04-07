@@ -5,7 +5,7 @@ import '../App.css';
 
 const FileUpload = ({ uploadFileName, onFileUploaded, language, parseType, isVerbatim, isNews }) => {
   const [uploadedFile, setUploadedFile] = useState(null);
-  
+
 
   const { getRootProps, getInputProps, isDragActive } = useDropzone({
     accept: '.scc, .srt',
@@ -17,7 +17,7 @@ const FileUpload = ({ uploadFileName, onFileUploaded, language, parseType, isVer
         alert("Please upload a file with .scc or .srt extension.");
         return;
       }
-      
+
       const formData = new FormData();
       formData.append('file', file);
       formData.append('parseType', parseType);
@@ -33,30 +33,31 @@ const FileUpload = ({ uploadFileName, onFileUploaded, language, parseType, isVer
         method: 'POST',
         body: formData
       })
-      .then(response => {
-        if (!response.ok) {
+        .then(response => {
+          if (!response.ok) {
             throw new Error('Failed to parse file');
-        }
-        return response.text();
-    })
-    .then(parsedFileContent => {
-      onFileUploaded(parsedFileContent);
-    })
-    .catch(error => {
-        console.error('Error parsing file:', error);
-    });
+          }
+          return response.text();
+        })
+        .then(parsedFileContent => {
+          onFileUploaded(parsedFileContent);
+        })
+        .catch(error => {
+          console.error('Error parsing file:', error);
+        });
     },
   });
 
   return (
-    <div {...getRootProps({ 
-        className: `dropzone${isDragActive ? ' active' : ''}` 
-      })}>
-      <input {...getInputProps()} />
-      <MdFileUpload size="200px" />
-      <p>{uploadedFile ? `Uploaded file: 📄${uploadedFile.name}` : "Drag and drop or click here to upload your file (max 2MB)"}</p>
+    <div>
+      <label htmlFor="file-upload" className={`dropzone${isDragActive ? ' active' : ''}`}>
+        <input id="file-upload" {...getInputProps()} />
+        <MdFileUpload size="200px" />
+        <p>{uploadedFile ? `Uploaded file: 📄${uploadedFile.name}` : "Drag and drop or click here to upload your file (max 2MB)"}</p>
+      </label>
     </div>
   );
+
 };
 
 export default FileUpload;
