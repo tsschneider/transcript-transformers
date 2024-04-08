@@ -18,14 +18,16 @@ const MainComponent = () => {
   const [isNews, setIsNews] = useState(false); 
   const [language, setLanguage] = useState("English");
 
-  function handleParsedFileContent(fileContent){
+  function handleUploadFile(uploadedFile){
     setIsLoading(true);
-    setFileContent(fileContent);
+    setUploadedFile(uploadedFile);
   };
   
+  function handleTranscribe(fileContent) {
+    setFileContent(fileContent);
+  }
   function handleFileName(fileName) {
     setFileName(fileName);
-    console.log(fileName);
   }
 
   function handleFileTypeSelector(fileType){
@@ -82,7 +84,7 @@ const MainComponent = () => {
         <OptionButton name="Verbatim" options={verbatimOptions} onOptionSelect={handleVerbatimSelector}/>
       </div>
       <div>
-        <FileUpload uploadFileName={handleFileName} onFileUploaded={handleParsedFileContent} language={language} parseType={parseType} isVerbatim={isVerbatim} isNews={isNews}/>
+        <FileUpload uploadFileName={handleFileName} onFileUploaded={handleUploadFile} language={language} parseType={parseType} isVerbatim={isVerbatim} isNews={isNews}/>
         
         <div className="bottom-section">
           {isLoading && <LoadingAndDoneComponent fileContent={fileContent} />}

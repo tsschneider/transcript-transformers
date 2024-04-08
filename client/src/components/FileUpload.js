@@ -17,34 +17,9 @@ const FileUpload = ({ uploadFileName, onFileUploaded, language, parseType, isVer
         alert("Please upload a file with .scc or .srt extension.");
         return;
       }
-
-      const formData = new FormData();
-      formData.append('file', file);
-      formData.append('parseType', parseType);
-      formData.append('isVerbatim', isVerbatim);
-      formData.append('isNews', isNews);
-      formData.append('language', language);
       setUploadedFile(file);
       onFileUploaded(file);
-      console.log(file.name);
       uploadFileName(file.name);
-
-      fetch('http://localhost:3001/api/parse', {
-        method: 'POST',
-        body: formData
-      })
-        .then(response => {
-          if (!response.ok) {
-            throw new Error('Failed to parse file');
-          }
-          return response.text();
-        })
-        .then(parsedFileContent => {
-          onFileUploaded(parsedFileContent);
-        })
-        .catch(error => {
-          console.error('Error parsing file:', error);
-        });
     },
   });
 

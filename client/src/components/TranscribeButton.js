@@ -1,28 +1,43 @@
 import React, { useState } from 'react';
-import axios from 'axios';
 import Button from 'react-bootstrap/Button';
 
-const TranscribeButton = ({ fileKey }) => {
+const TranscribeButton = ({ uploadedFile, onTranscribe, language, isNews, isHTML, isVerbatim }) => {
     const [loading, setLoading] = useState(false);
-    const [error, setError] = useState('');
 
     const handleTranscribeClick = () => {
-        setLoading(true);
-        setError('');
+        if(uploadedFile) {
+            setLoading(true);
 
-        axios.post('/api/transcribe', { 
-            fileKey, 
-        })
-        .then(response => {
-            // Handle the successful transcription here
-            console.log('File transcribed successfully', response);
-            setLoading(false);
-        })
-        .catch(err => {
-            console.error('Error transcribing file:', err);
-            setError('Error transcribing file');
-            setLoading(false);
-        });
+            const formData = new FormData();
+            formData.append('file', uploadedFile);
+            formData.append('language', language);
+            formData.append('isNews', isNews);
+            formData.append('parseType', isHTML);
+            formData.append('isVerbatim', isVerbatim);
+
+            fetch('http://localhost::3001/api/parse', {
+                method: 'POST',
+                body: formData
+            })
+            .then(response => {
+                if(!response.ok) {
+                    throw new Error('Failed to transcribe');
+                }
+                return response.text();
+            })
+            .then(parsedFileContent => {
+                onTranscribe(parsedFileContent);
+                setLoading(false);
+            })
+            .catch(err => {
+                console.error('Error transcribing file:', err);
+                setLoading(false);
+            });
+        }
+        else {
+            alert("Please upload a file with .scc or .srt extension.");
+        }
+        
     };
 
     return (
