@@ -17,15 +17,19 @@ code {
 }
 .buttons-container {
   display: flex;
-  justify-content: flex-end;
-  gap: 30px; /* Adds some space between the buttons */
-  padding-left: 400px;
+  justify-content: cneter;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px; /* Adds some space between the buttons */
+  padding-left: 300px;
   padding-right: 35px;
 }
 .bottom-section {
   display: flex;
   align-items: center;
   justify-content: center;
+  flex-direction: row;
+  gap: 10px;
 }
 .preview-window {
   width: 90%;

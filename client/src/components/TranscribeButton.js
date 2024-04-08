@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import Button from 'react-bootstrap/Button';
 
-const TranscribeButton = ({ uploadedFile, onTranscribe, onStartLoading, language, isNews, isHTML, isVerbatim, disabled }) => {
+const TranscribeButton = ({ uploadedFile, onTranscribe, onStartLoading, language, isNews, parseType, isVerbatim, disabled }) => {
     const [loading, setLoading] = useState(false);
     const [error, setError] = useState(null);
 
@@ -18,7 +18,7 @@ const TranscribeButton = ({ uploadedFile, onTranscribe, onStartLoading, language
             formData.append('file', uploadedFile);
             formData.append('language', language);
             formData.append('isNews', isNews);
-            formData.append('parseType', isHTML ? 'HTML' : 'TXT');
+            formData.append('parseType', parseType);
             formData.append('isVerbatim', isVerbatim);
 
             fetch('http://localhost:3001/api/parse', {

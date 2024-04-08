@@ -68,27 +68,28 @@ const MainComponent = () => {
       <h1>Upload a File (.scc or .srt)</h1>
       <h2>Options:</h2>
       <div className="options-container">
-        <OptionButton name="Select Language" options={languageOptions} onOptionSelect={handleLanguageSelector}/>
-        <OptionButton name="Select Style" options={styleOptions} onOptionSelect={handleStyleSelector}/>
         <OptionButton name="Select Output File Type" options={fileTypeOptions} onOptionSelect={handleFileTypeSelector}/>
+        <OptionButton name="Select Style" options={styleOptions} onOptionSelect={handleStyleSelector}/>
         <OptionButton name="Verbatim" options={verbatimOptions} onOptionSelect={handleVerbatimSelector}/>
+        <OptionButton name="Select Language" options={languageOptions} onOptionSelect={handleLanguageSelector}/>
       </div>
       <FileUpload uploadFileName={handleFileName} onFileUploaded={handleUploadFile} language={language} parseType={parseType} isVerbatim={isVerbatim} isNews={isNews}/>
       
-      {uploadedFile && !isTranscriptionDone && (
-        <TranscribeButton
-          uploadedFile={uploadedFile}
-          onTranscribe={handleTranscribe}
-          onStartLoading={() => setIsLoading(true)}
-          language={language}
-          isNews={isNews}
-          isHTML={parseType === 'HTML'}
-          isVerbatim={isVerbatim}
-        />
-      )}
-
       <div className="bottom-section">
+        
         {isLoading && <LoadingAndDoneComponent fileContent={fileContent} />}
+
+        {uploadedFile && (
+          <TranscribeButton
+            uploadedFile={uploadedFile}
+            onTranscribe={handleTranscribe}
+            onStartLoading={() => setIsLoading(true)}
+            language={language}
+            isNews={isNews}
+            parseType={parseType}
+            isVerbatim={isVerbatim}
+          />
+        )}
         
         {isTranscriptionDone && (
           <div className="buttons-container">
