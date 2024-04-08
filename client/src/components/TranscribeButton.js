@@ -1,26 +1,32 @@
 import React, { useState } from 'react';
 import Button from 'react-bootstrap/Button';
 
-const TranscribeButton = ({ uploadedFile, onTranscribe, language, isNews, isHTML, isVerbatim }) => {
+const TranscribeButton = ({ uploadedFile, onTranscribe, onStartLoading, language, isNews, isHTML, isVerbatim, disabled }) => {
     const [loading, setLoading] = useState(false);
+    const [error, setError] = useState(null);
 
     const handleTranscribeClick = () => {
-        if(uploadedFile) {
+        if (disabled) {
+            return;
+        }
+
+        if (uploadedFile) {
             setLoading(true);
+            onStartLoading(true);
 
             const formData = new FormData();
             formData.append('file', uploadedFile);
             formData.append('language', language);
             formData.append('isNews', isNews);
-            formData.append('parseType', isHTML);
+            formData.append('parseType', isHTML ? 'HTML' : 'TXT');
             formData.append('isVerbatim', isVerbatim);
 
-            fetch('http://localhost::3001/api/parse', {
+            fetch('http://localhost:3001/api/parse', {
                 method: 'POST',
                 body: formData
             })
             .then(response => {
-                if(!response.ok) {
+                if (!response.ok) {
                     throw new Error('Failed to transcribe');
                 }
                 return response.text();
@@ -28,21 +34,22 @@ const TranscribeButton = ({ uploadedFile, onTranscribe, language, isNews, isHTML
             .then(parsedFileContent => {
                 onTranscribe(parsedFileContent);
                 setLoading(false);
+                onStartLoading(false);
             })
             .catch(err => {
                 console.error('Error transcribing file:', err);
+                setError(err.message);
                 setLoading(false);
+                onStartLoading(false);
             });
-        }
-        else {
+        } else {
             alert("Please upload a file with .scc or .srt extension.");
         }
-        
     };
 
     return (
         <div>
-            <Button onClick={handleTranscribeClick} disabled={loading}>
+            <Button onClick={handleTranscribeClick} disabled={disabled || loading}>
                 {loading ? 'Transcribing...' : 'Transcribe File'}
             </Button>
             {error && <p style={{ color: 'red' }}>{error}</p>}

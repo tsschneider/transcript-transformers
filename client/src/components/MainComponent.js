@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useState } from 'react';
 import '../App.css';
 import OptionButton from './OptionButton';
 import FileUpload from './FileUpload';
@@ -6,7 +6,7 @@ import DownloadButton from './DownloadButton';
 import PreviewButton from './PreviewButton';
 import ClearFileButton from './ClearFileButton';
 import LoadingAndDoneComponent from './LoadingAndDoneComponent';
-
+import TranscribeButton from './TranscribeButton'; 
 
 const MainComponent = () => {
   const [uploadedFile, setUploadedFile] = useState(null);
@@ -14,18 +14,22 @@ const MainComponent = () => {
   const [parseType, setParseType] = useState('HTML');
   const [isVerbatim, setIsVerbatim] = useState(true);
   const [fileContent, setFileContent] = useState('');
-  const [isLoading, setIsLoading] = useState(false); 
-  const [isNews, setIsNews] = useState(false); 
+  const [isLoading, setIsLoading] = useState(false);
+  const [isTranscriptionDone, setIsTranscriptionDone] = useState(false); // State to track transcription completion
+  const [isNews, setIsNews] = useState(false);
   const [language, setLanguage] = useState("English");
 
   function handleUploadFile(uploadedFile){
-    setIsLoading(true);
     setUploadedFile(uploadedFile);
+    setIsTranscriptionDone(false); // Reset transcription state
   };
   
   function handleTranscribe(fileContent) {
     setFileContent(fileContent);
+    setIsLoading(false);
+    setIsTranscriptionDone(true); // Set transcription as done
   }
+
   function handleFileName(fileName) {
     setFileName(fileName);
   }
@@ -35,36 +39,22 @@ const MainComponent = () => {
   };
 
   function handleVerbatimSelector(verbatimOption){
-    if(verbatimOption === 'No') {
-      setIsVerbatim(false);
-    }
-    else{
-      setIsVerbatim(true);
-    }
+    setIsVerbatim(verbatimOption === 'Yes');
   };
 
   function handleStyleSelector(styleOption){
-    if(styleOption === 'Video') {
-      setIsNews(false);
-    }
-    else {
-      setIsNews(true);    
-    }
+    setIsNews(styleOption !== 'Video');
   };
 
   function handleLanguageSelector(languageOption){
-    if(languageOption === 'English') {
-      setLanguage('English');
-    }
-    else {
-      setLanguage(languageOption);
-    }
+    setLanguage(languageOption);
   };
 
   function handleClearFile() {
     setIsLoading(false);
     setUploadedFile(null);
     setFileContent('');
+    setIsTranscriptionDone(false);
     window.location.reload();
   };
 
@@ -83,20 +73,30 @@ const MainComponent = () => {
         <OptionButton name="Select Output File Type" options={fileTypeOptions} onOptionSelect={handleFileTypeSelector}/>
         <OptionButton name="Verbatim" options={verbatimOptions} onOptionSelect={handleVerbatimSelector}/>
       </div>
-      <div>
-        <FileUpload uploadFileName={handleFileName} onFileUploaded={handleUploadFile} language={language} parseType={parseType} isVerbatim={isVerbatim} isNews={isNews}/>
+      <FileUpload uploadFileName={handleFileName} onFileUploaded={handleUploadFile} language={language} parseType={parseType} isVerbatim={isVerbatim} isNews={isNews}/>
+      
+      {uploadedFile && !isTranscriptionDone && (
+        <TranscribeButton
+          uploadedFile={uploadedFile}
+          onTranscribe={handleTranscribe}
+          onStartLoading={() => setIsLoading(true)}
+          language={language}
+          isNews={isNews}
+          isHTML={parseType === 'HTML'}
+          isVerbatim={isVerbatim}
+        />
+      )}
+
+      <div className="bottom-section">
+        {isLoading && <LoadingAndDoneComponent fileContent={fileContent} />}
         
-        <div className="bottom-section">
-          {isLoading && <LoadingAndDoneComponent fileContent={fileContent} />}
-          
-          {fileContent && (
-            <div className="buttons-container">
-              <ClearFileButton onClearFile={handleClearFile} />
-              <PreviewButton parsedFileContent={fileContent} />
-              <DownloadButton fileName={fileName} parseType={parseType} />
-            </div>
-          )}
-        </div>
+        {isTranscriptionDone && (
+          <div className="buttons-container">
+            <ClearFileButton onClearFile={handleClearFile} />
+            <PreviewButton parsedFileContent={fileContent} />
+            <DownloadButton fileName={fileName} parseType={parseType} />
+          </div>
+        )}
       </div>
     </div>
   );
