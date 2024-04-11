@@ -15,7 +15,7 @@ function sccToSrt(sccFilePath, callback) {
 }
 
 //main function to convert scc/srt to html/txt/json
-function parse(inputFile, parseType = 'html', isVerbatim, isNews) {
+function parse(inputFile, parseType = 'html', isVerbatim, parseStyle = 'Video') {
     return new Promise((resolve, reject) => {
         const fileExtension = inputFile.split('.').pop();
         parseType = parseType.toLowerCase();
@@ -29,7 +29,7 @@ function parse(inputFile, parseType = 'html', isVerbatim, isNews) {
                     let data;
                     switch (parseType) {
                         case 'txt':
-                            data = parseSrtData(srtData, isVerbatim, isNews);
+                            data = parseSrtData(srtData, isVerbatim, parseStyle);
                             //data = data.replace(/\n\n/g, '');
                             data = data.replace(/<.*?>/g, '');
                             break;
@@ -37,7 +37,10 @@ function parse(inputFile, parseType = 'html', isVerbatim, isNews) {
                             data = parseSrtToJson(srtData);
                             break;
                         default:
-                            data = parseSrtData(srtData, isVerbatim, isNews);
+                            data = parseSrtData(srtData, isVerbatim, parseStyle);
+                            if(parseStyle === 'Compact'){
+                                data = convertToCompactStyle(data);
+                            }
                     }
                     writeFileAsync(outputFile, data, 'utf8')
                         .then(() => {
@@ -56,7 +59,7 @@ function parse(inputFile, parseType = 'html', isVerbatim, isNews) {
                     let data;
                     switch (parseType) {
                         case 'txt':
-                            data = parseSrtData(srtData, isVerbatim, isNews);
+                            data = parseSrtData(srtData, isVerbatim, parseStyle);
                             //data = data.replace(/\n\n/g, '');
                             data = data.replace(/<.*?>/g, '');
                             break;
@@ -64,7 +67,10 @@ function parse(inputFile, parseType = 'html', isVerbatim, isNews) {
                             data = parseSrtToJson(srtData);
                             break;
                         default:
-                            data = parseSrtData(srtData, isVerbatim, isNews);
+                            data = parseSrtData(srtData, isVerbatim, parseStyle);
+                            if(parseStyle === 'Compact'){
+                                data = convertToCompactStyle(data);
+                            }
                     }
                     writeFileAsync(outputFile, data, 'utf8')
                         .then(() => {
@@ -100,6 +106,30 @@ function parseSrtToJson(srtData) {
     return JSON.stringify(jsonOutput, null, 2);
 }
 
+function convertToCompactStyle(htmlContent) {
+    const lines = htmlContent.split('<br><br>\n\n');
+    let compactedContent = '';
+    let paragraphContent = '';
+
+    lines.forEach(line => {
+        if (line.startsWith('<strong>') || line.startsWith('<em>') || line.trim().startsWith('-')) {
+            if (paragraphContent) {
+                compactedContent += `${paragraphContent.trim()}<br><br>\n\n`;
+                paragraphContent = '';
+            }
+            compactedContent += `${line}<br><br>\n\n`;
+        } else {
+            paragraphContent += `${line} `;
+        }
+    });
+
+    if (paragraphContent) {
+        compactedContent += `${paragraphContent.trim()}<br><br>\n\n`;
+    }
+
+    return compactedContent;
+}
+
 function filterFillerWords(text) {
     const fillerWordsRegex = /\b(uhm|uh|hmm)\b/gi;
     text = text.replace(fillerWordsRegex, '');
@@ -109,7 +139,7 @@ function filterFillerWords(text) {
 }
 
 //helper function to parse srt data
-function parseSrtData(srtData, isVerbatim, isNews) {
+function parseSrtData(srtData, isVerbatim, parseStyle) {
     const blocks = srtData.split(/\r?\n\r?\n/);
 
     let formattedText = '';
@@ -157,7 +187,7 @@ function parseSrtData(srtData, isVerbatim, isNews) {
             }
 
             //if continuation of previous sentence, add a space at the beginning
-            if (line.match(/^[a-z]/) && !line.match(/^- (.*?):/) && !line.startsWith('[') && !line.startsWith('-')) {
+            if (line.match(/^[a-zA-Z]/) && !line.match(/^- (.*?):/) && !line.startsWith('[') && !line.startsWith('-')) {
                 line = ' ' + line;
             }
 
@@ -180,7 +210,7 @@ function parseSrtData(srtData, isVerbatim, isNews) {
                     previousSpeaker = speaker;
                 }
                 line = line.substring(speakerMatch[0].length).trim();
-                if (isNews) {
+                if (parseStyle === 'News') {
                     // Add a new line after the speaker name for 'News' styling
                     currentDialogue = `<strong>${speaker}</strong>: <br><br>\n\n${line} `;
                 }

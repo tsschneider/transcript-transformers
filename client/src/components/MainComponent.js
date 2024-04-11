@@ -16,7 +16,7 @@ const MainComponent = () => {
   const [fileContent, setFileContent] = useState('');
   const [isLoading, setIsLoading] = useState(false);
   const [isTranscriptionDone, setIsTranscriptionDone] = useState(false); // State to track transcription completion
-  const [isNews, setIsNews] = useState(false);
+  const [parseStyle, setParseStyle] = useState('Video');
   const [language, setLanguage] = useState("English");
 
   function handleUploadFile(uploadedFile){
@@ -43,7 +43,7 @@ const MainComponent = () => {
   };
 
   function handleStyleSelector(styleOption){
-    setIsNews(styleOption !== 'Video');
+    setParseStyle(styleOption);
   };
 
   function handleLanguageSelector(languageOption){
@@ -59,7 +59,7 @@ const MainComponent = () => {
   };
 
   const languageOptions = ['English', 'Spanish'];
-  const styleOptions = ['News', 'Video'];
+  const styleOptions = ['News', 'Video', 'Compact'];
   const fileTypeOptions = ['HTML', 'TXT', 'JSON'];
   const verbatimOptions = ['Yes', 'No'];
 
@@ -73,7 +73,7 @@ const MainComponent = () => {
         <OptionButton name="Verbatim" options={verbatimOptions} onOptionSelect={handleVerbatimSelector}/>
         <OptionButton name="Select Language" options={languageOptions} onOptionSelect={handleLanguageSelector}/>
       </div>
-      <FileUpload uploadFileName={handleFileName} onFileUploaded={handleUploadFile} language={language} parseType={parseType} isVerbatim={isVerbatim} isNews={isNews}/>
+      <FileUpload uploadFileName={handleFileName} onFileUploaded={handleUploadFile} language={language} parseType={parseType} isVerbatim={isVerbatim} parseStyle={parseStyle}/>
       
       <div className="bottom-section">
         
@@ -85,7 +85,7 @@ const MainComponent = () => {
             onTranscribe={handleTranscribe}
             onStartLoading={() => setIsLoading(true)}
             language={language}
-            isNews={isNews}
+            parseStyle={parseStyle}
             parseType={parseType}
             isVerbatim={isVerbatim}
           />
