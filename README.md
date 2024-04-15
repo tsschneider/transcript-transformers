@@ -2,6 +2,12 @@
 
 ### SCC/SRT to HTML/TXT/JSON automation tool for PBS WI
 
+### PBS Wisconsin:
+- As a public media organization, PBS Wisconsin aims to create media content for all people across Wisconsin. That means ensuring that our content online is accessible to everyone.
+
+### Project Overview:
+- an automated process that takes existing video caption files and converts them into easy-to-read, accessible HTML transcripts.
+
 ### Tech Stack:
 - Backend: Node.js, Express.js
 - Frontend: React.js
