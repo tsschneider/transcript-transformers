@@ -1,6 +1,6 @@
 # Transcript Transformers
 
-# Link to repository
+### Link to repository
 https://github.com/iliyasned/transcript-transformers
 
 ### SCC/SRT to HTML/TXT/JSON automation tool for PBS WI
