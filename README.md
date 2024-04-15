@@ -22,7 +22,7 @@ https://github.com/iliyasned/transcript-transformers
 - Able to parse to HTML, JSON, or text files.
 - OpenAI GPT4.0 integration isn't properly working so no Spanish translation or guideline reference.
 
-### What we would work on next
+### What We Would Work On Next
 - Integration of GPT4.0 to allow Spanish translation and guideline reference.
 - Integrating JSON time stamped files into the HTML preview so user can hover over each sentence and see when it was said within the video.
 
