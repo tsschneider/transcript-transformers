@@ -1,5 +1,8 @@
 # Transcript Transformers
 
+# Link to repository
+https://github.com/iliyasned/transcript-transformers
+
 ### SCC/SRT to HTML/TXT/JSON automation tool for PBS WI
 
 ### PBS Wisconsin:
@@ -7,6 +10,15 @@
 
 ### Project Overview:
 - an automated process that takes existing video caption files and converts them into easy-to-read, accessible HTML / text / JSON transcripts.
+- Project accepts .scc or .srt files only
+- Project takes in caption file from user and sends it to the parser
+- The parser then sends back the transcript to the user to preview, reparse, or download
+
+### What works and What Doesn't
+- The frontend is fully connected to the backend so main features of the app work as expected
+- The parser fully parses caption files as needed based on user's choices
+- Able to parse to HTML, JSON, or text files.
+- OpenAI GPT4.0 integration isn't properly working so no Spanish translation
 
 ### Tech Stack:
 - Backend: Node.js, Express.js
