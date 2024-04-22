@@ -30,11 +30,14 @@ function parse(inputFile, parseType = 'html', isVerbatim, parseStyle = 'Video') 
                     switch (parseType) {
                         case 'txt':
                             data = parseSrtData(srtData, isVerbatim, parseStyle);
-                            //data = data.replace(/\n\n/g, '');
-                            data = data.replace(/<.*?>/g, '');
+                            if(parseStyle === 'Compact'){
+                                data = convertToCompactStyle(data);
+                            }
+                            data = data.replace(/<.*?>/g, '');                            
+                            data = data.replace(/[ ]+/g, ' ');
                             break;
                         case 'json':
-                            data = parseSrtToJson(srtData);
+                            data = parseSrtToJson(srtData, isVerbatim);
                             break;
                         default:
                             data = parseSrtData(srtData, isVerbatim, parseStyle);
@@ -60,11 +63,14 @@ function parse(inputFile, parseType = 'html', isVerbatim, parseStyle = 'Video') 
                     switch (parseType) {
                         case 'txt':
                             data = parseSrtData(srtData, isVerbatim, parseStyle);
-                            //data = data.replace(/\n\n/g, '');
-                            data = data.replace(/<.*?>/g, '');
+                            if(parseStyle === 'Compact'){
+                                data = convertToCompactStyle(data);
+                            }
+                            data = data.replace(/<.*?>/g, '');                            
+                            data = data.replace(/[ ]+/g, ' ');
                             break;
                         case 'json':
-                            data = parseSrtToJson(srtData);
+                            data = parseSrtToJson(srtData, isVerbatim);
                             break;
                         default:
                             data = parseSrtData(srtData, isVerbatim, parseStyle);
@@ -89,7 +95,7 @@ function parse(inputFile, parseType = 'html', isVerbatim, parseStyle = 'Video') 
 }
 
 //helper function to parse srt data to json (timestamps and text)
-function parseSrtToJson(srtData) {
+function parseSrtToJson(srtData, isVerbatim) {
     const blocks = srtData.split(/\r?\n\r?\n/);
     const jsonOutput = [];
 
@@ -98,7 +104,11 @@ function parseSrtToJson(srtData) {
         if (lines.length < 3) return;
 
         const timestamp = lines[1];
-        const text = lines.slice(2).join(' ').trim();
+        let text = lines.slice(2).join(' ').trim();
+
+        if (!isVerbatim) {
+            text = filterFillerWords(text);
+        }
 
         jsonOutput.push({ timestamp, text });
     });
