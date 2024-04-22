@@ -42,3 +42,27 @@ code {
   word-wrap: break-word;
   white-space: normal; 
 }
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.info-button {
+  background-color: transparent; 
+  color: inherit; 
+  border: none;
+  padding: 10px 20px;
+  font-size: 25px;
+  border-radius: 50%; 
+  cursor: pointer;
+  outline: none;
+  transition: color 0.3s, transform 0.3s; 
+  margin-left: auto; 
+}
+
+.info-button:hover {
+  color: #007bff; 
+  transform: scale(1.1); 
+}

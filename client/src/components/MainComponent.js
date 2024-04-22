@@ -6,7 +6,10 @@ import DownloadButton from './DownloadButton';
 import PreviewButton from './PreviewButton';
 import ClearFileButton from './ClearFileButton';
 import LoadingAndDoneComponent from './LoadingAndDoneComponent';
-import TranscribeButton from './TranscribeButton'; 
+import TranscribeButton from './TranscribeButton';
+import { Tooltip, OverlayTrigger } from 'react-bootstrap';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { faGear } from '@fortawesome/free-solid-svg-icons';
 
 const MainComponent = () => {
   const [uploadedFile, setUploadedFile] = useState(null);
@@ -15,19 +18,19 @@ const MainComponent = () => {
   const [isVerbatim, setIsVerbatim] = useState(true);
   const [fileContent, setFileContent] = useState('');
   const [isLoading, setIsLoading] = useState(false);
-  const [isTranscriptionDone, setIsTranscriptionDone] = useState(false); // State to track transcription completion
+  const [isTranscriptionDone, setIsTranscriptionDone] = useState(false);
   const [parseStyle, setParseStyle] = useState('Video');
   const [language, setLanguage] = useState("English");
 
   function handleUploadFile(uploadedFile){
     setUploadedFile(uploadedFile);
-    setIsTranscriptionDone(false); // Reset transcription state
+    setIsTranscriptionDone(false);
   };
   
   function handleTranscribe(fileContent) {
     setFileContent(fileContent);
     setIsLoading(false);
-    setIsTranscriptionDone(true); // Set transcription as done
+    setIsTranscriptionDone(true);
   }
 
   function handleFileName(fileName) {
@@ -63,9 +66,23 @@ const MainComponent = () => {
   const fileTypeOptions = ['HTML', 'TXT', 'JSON'];
   const verbatimOptions = ['Yes', 'No'];
 
+  const readmeTooltip = (
+    <Tooltip id="readme-tooltip">
+      <strong>Transcript Transformers</strong><br />
+      An automated process that takes existing video caption files (.scc or .srt) and converts them into accessible HTML, text, or JSON transcripts. More details at: <a href="https://github.com/iliyasned/transcript-transformers">Repository Link</a>
+    </Tooltip>
+  );
+
   return (
     <div className="MainComponent">
-      <h1>Upload a File (.scc or .srt)</h1>
+      <div className="header">
+        <h1>Upload a File (.scc or .srt)</h1>
+        <OverlayTrigger placement="left" overlay={readmeTooltip} delay={{show :250, hide: 1000}}>
+          <button className="info-button">
+            <FontAwesomeIcon icon={faGear} />
+          </button>
+        </OverlayTrigger>
+      </div>
       <h2>Options:</h2>
       <div className="options-container">
         <OptionButton name="Select Output File Type" options={fileTypeOptions} onOptionSelect={handleFileTypeSelector}/>
