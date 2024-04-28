@@ -222,7 +222,7 @@ function parseSrtData(srtData, isVerbatim, parseStyle) {
                 line = line.substring(speakerMatch[0].length).trim();
                 if (parseStyle === 'News') {
                     // Add a new line after the speaker name for 'News' styling
-                    currentDialogue = `<strong>${speaker}</strong>: <br><br>\n\n${line} `;
+                    currentDialogue = `<strong>${speaker}</strong>: <br>\n${line} `;
                 }
                 else{
                     currentDialogue = `<strong>${speaker}</strong>: ${line} `;

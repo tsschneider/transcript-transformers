@@ -88,7 +88,7 @@ const MainComponent = () => {
         <OptionButton name="Select Output File Type" options={fileTypeOptions} onOptionSelect={handleFileTypeSelector}/>
         <OptionButton name="Select Style" options={styleOptions} onOptionSelect={handleStyleSelector}/>
         <OptionButton name="Verbatim" options={verbatimOptions} onOptionSelect={handleVerbatimSelector}/>
-        <OptionButton name="Select Language" options={languageOptions} onOptionSelect={handleLanguageSelector}/>
+        {/* <OptionButton name="Select Language" options={languageOptions} onOptionSelect={handleLanguageSelector}/> */}
       </div>
       <FileUpload uploadFileName={handleFileName} onFileUploaded={handleUploadFile} language={language} parseType={parseType} isVerbatim={isVerbatim} parseStyle={parseStyle}/>
       
